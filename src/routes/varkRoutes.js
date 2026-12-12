@@ -12,7 +12,7 @@ const {
 
 const router = express.Router();
 
-// Get a specific day question (day=1..21, language=fr|en|ar)
+// Get a specific day question (day=1..21, language=fr|en|ar|de|esp|it|ko|ja|zh|pt|tr|ru)
 router.get('/day', authMiddleware, getVarkQuestion);
 
 // Submit answer for a specific day

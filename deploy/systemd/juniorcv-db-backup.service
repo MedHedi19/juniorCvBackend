@@ -1,0 +1,12 @@
+[Unit]
+Description=JuniorCV MongoDB backup
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+# Set these to the VPS backend user, project directory, and Node executable.
+User=deploy
+WorkingDirectory=/srv/juniorCvBackend
+ExecStart=/usr/bin/node scripts/backupDatabase.js
+UMask=0077

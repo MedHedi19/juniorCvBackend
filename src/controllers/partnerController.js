@@ -12,7 +12,7 @@ const getUsers = async (req, res) => {
   try {
     const users = await User.find()
       .select(
-        'firstName lastName email phone profilePhoto createdAt certificateSentCount certificatePaid domaine speciality'
+        'firstName lastName email phone profilePhoto createdAt certificateSentCount certificatePaid empoweringPaid domaine speciality'
       )
       .sort({ createdAt: -1 })
       .lean();
@@ -80,6 +80,7 @@ const getUsers = async (req, res) => {
         joinDate: user.createdAt,
         certificates: user.certificateSentCount || 0,
         certificatePaid: user.certificatePaid === true,
+        empoweringPaid: user.empoweringPaid === true,
         domaine: user.domaine,
         speciality: user.speciality,
         personality: personality
@@ -148,6 +149,9 @@ const getUserById = async (req, res) => {
         certificatePaid: user.certificatePaid === true,
         certificatePaidAt: user.certificatePaidAt || null,
         certificatePaidNote: user.certificatePaidNote || null,
+        empoweringPaid: user.empoweringPaid === true,
+        empoweringPaidAt: user.empoweringPaidAt || null,
+        empoweringPaidNote: user.empoweringPaidNote || null,
         domaine: user.domaine,
         speciality: user.speciality,
         socialAuth: {
@@ -224,6 +228,60 @@ const updateUserPaymentStatus = async (req, res) => {
     });
   } catch (error) {
     console.error('Partner: Error updating payment status:', error);
+    return res.status(500).json({ message: 'Server error', error: error.message });
+  }
+};
+
+/**
+ * GET /partner/users/:id/empowering-payment
+ * Returns the Empowering Challenge payment status for a partner dashboard user.
+ */
+const getUserEmpoweringPaymentStatus = async (req, res) => {
+  try {
+    const user = await User.findById(req.params.id)
+      .select('empoweringPaid empoweringPaidAt empoweringPaidNote')
+      .lean();
+
+    if (!user) return res.status(404).json({ message: 'User not found' });
+
+    return res.json({
+      empoweringPaid: user.empoweringPaid === true,
+      empoweringPaidAt: user.empoweringPaidAt || null,
+      empoweringPaidNote: user.empoweringPaidNote || null,
+    });
+  } catch (error) {
+    console.error('Partner: Error fetching empowering payment status:', error);
+    return res.status(500).json({ message: 'Server error', error: error.message });
+  }
+};
+
+/**
+ * POST /partner/users/:id/empowering-payment
+ * Sets the Empowering Challenge payment status from the partner dashboard.
+ */
+const updateUserEmpoweringPaymentStatus = async (req, res) => {
+  try {
+    const { paid, note } = req.body || {};
+    if (typeof paid !== 'boolean') {
+      return res.status(400).json({ message: '`paid` must be a boolean' });
+    }
+
+    const user = await User.findById(req.params.id);
+    if (!user) return res.status(404).json({ message: 'User not found' });
+
+    user.empoweringPaid = paid;
+    user.empoweringPaidAt = paid ? new Date() : null;
+    if (note !== undefined) user.empoweringPaidNote = note;
+    await user.save();
+
+    return res.json({
+      success: true,
+      empoweringPaid: user.empoweringPaid,
+      empoweringPaidAt: user.empoweringPaidAt,
+      empoweringPaidNote: user.empoweringPaidNote || null,
+    });
+  } catch (error) {
+    console.error('Partner: Error updating empowering payment status:', error);
     return res.status(500).json({ message: 'Server error', error: error.message });
   }
 };
@@ -367,6 +425,8 @@ module.exports = {
   getUserById,
   getUserPaymentStatus,
   updateUserPaymentStatus,
+  getUserEmpoweringPaymentStatus,
+  updateUserEmpoweringPaymentStatus,
   getUserChallenges,
   getUserQuizProgress,
 };

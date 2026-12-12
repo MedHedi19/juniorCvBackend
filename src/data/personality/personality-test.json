@@ -5,42 +5,72 @@
         "fr": "Quand vous démarrez un nouveau projet, vous préférez",
         "en": "When you start a new project, you prefer",
         "ar": "عندما تبدأ مشروعًا جديدًا، تفضل",
-        "de": "When you start a new project, you prefer",
-        "esp": "When you start a new project, you prefer",
-        "it": "When you start a new project, you prefer"
+        "de": "Wenn Sie ein neues Projekt starten, bevorzugen Sie",
+        "esp": "Cuando empiezas un nuevo proyecto, prefieres",
+        "it": "Quando inizi un nuovo progetto, preferisci",
+        "ko": "새로운 프로젝트를 시작할 때 선호하는 것은",
+        "ja": "新しいプロジェクトを開始するときは、",
+        "zh": "当你开始一个新项目时，你更喜欢",
+        "pt": "Quando você inicia um novo projeto, você prefere",
+        "tr": "Yeni bir projeye başladığınızda tercih edersiniz",
+        "ru": "Когда вы начинаете новый проект, вы предпочитаете"
       },
       "options": {
         "R": {
           "fr": "Aller droit au but et foncer",
           "en": "Go straight to the point and charge ahead",
           "ar": "الذهاب مباشرة إلى النقطة والمضي قدمًا",
-          "de": "Go straight to the point and charge ahead",
-          "esp": "Go straight to the point and charge ahead",
-          "it": "Go straight to the point and charge ahead"
+          "de": "Gehen Sie direkt zum Punkt und stürmen Sie voran",
+          "esp": "Vaya directo al grano y avance",
+          "it": "Vai dritto al punto e vai avanti",
+          "ko": "바로 지점으로 가서 충전하세요",
+          "ja": "ポイントに直行して突撃してください",
+          "zh": "开门见山，冲锋在前",
+          "pt": "Vá direto ao ponto e siga em frente",
+          "tr": "Doğrudan noktaya gidin ve ilerleyin",
+          "ru": "Идите прямо к делу и мчитесь вперед"
         },
         "J": {
           "fr": "Imaginer toutes les idées possibles",
           "en": "Imagine all possible ideas",
           "ar": "تخيل جميع الأفكار الممكنة",
-          "de": "Imagine all possible ideas",
-          "esp": "Imagine all possible ideas",
-          "it": "Imagine all possible ideas"
+          "de": "Stellen Sie sich alle möglichen Ideen vor",
+          "esp": "Imagina todas las ideas posibles.",
+          "it": "Immagina tutte le idee possibili",
+          "ko": "가능한 모든 아이디어를 상상해 보세요",
+          "ja": "考えられるあらゆるアイデアを想像してみよう",
+          "zh": "想象所有可能的想法",
+          "pt": "Imagine todas as ideias possíveis",
+          "tr": "Olası tüm fikirleri hayal edin",
+          "ru": "Вообразите все возможные идеи"
         },
         "B": {
           "fr": "Organiser chaque étape avec précision",
           "en": "Organize each step with precision",
           "ar": "تنظيم كل خطوة بدقة",
-          "de": "Organize each step with precision",
-          "esp": "Organize each step with precision",
-          "it": "Organize each step with precision"
+          "de": "Organisieren Sie jeden Schritt präzise",
+          "esp": "Organiza cada paso con precisión",
+          "it": "Organizza ogni passaggio con precisione",
+          "ko": "각 단계를 정밀하게 구성",
+          "ja": "各ステップを正確に整理する",
+          "zh": "精确组织每一步",
+          "pt": "Organize cada etapa com precisão",
+          "tr": "Her adımı hassasiyetle düzenleyin",
+          "ru": "Организуйте каждый шаг с точностью"
         },
         "V": {
           "fr": "Créer une ambiance d'entraide",
           "en": "Create a supportive atmosphere",
           "ar": "خلق جو من التعاون",
-          "de": "Create a supportive atmosphere",
-          "esp": "Create a supportive atmosphere",
-          "it": "Create a supportive atmosphere"
+          "de": "Schaffen Sie eine unterstützende Atmosphäre",
+          "esp": "Crear una atmósfera de apoyo",
+          "it": "Crea un'atmosfera favorevole",
+          "ko": "지지적인 분위기를 조성하라",
+          "ja": "協力的な雰囲気を作り出す",
+          "zh": "营造支持性氛围",
+          "pt": "Crie uma atmosfera de apoio",
+          "tr": "Destekleyici bir atmosfer yaratın",
+          "ru": "Создайте благоприятную атмосферу"
         }
       }
     },
@@ -49,42 +79,72 @@
         "fr": "Face à une difficulté, votre premier réflexe est",
         "en": "When facing a difficulty, your first reflex is",
         "ar": "عند مواجهة صعوبة، ردة فعلك الأولى هي",
-        "de": "When facing a difficulty, your first reflex is",
-        "esp": "When facing a difficulty, your first reflex is",
-        "it": "When facing a difficulty, your first reflex is"
+        "de": "Wenn Sie auf eine Schwierigkeit stoßen, ist Ihr erster Reflex",
+        "esp": "Cuando te enfrentas a una dificultad, tu primer reflejo es",
+        "it": "Quando affronti una difficoltà, il tuo primo riflesso è",
+        "ko": "어려움에 직면했을 때 가장 먼저 반사되는 반응은 다음과 같습니다.",
+        "ja": "困難に直面したとき、最初の反射神経は",
+        "zh": "当你遇到困难时，你的第一反应是",
+        "pt": "Ao enfrentar uma dificuldade, seu primeiro reflexo é",
+        "tr": "Bir zorlukla karşılaştığınızda ilk refleksiniz",
+        "ru": "Когда вы сталкиваетесь с трудностью, ваш первый рефлекс —"
       },
       "options": {
         "R": {
           "fr": "Trouver une solution rapidement",
           "en": "Find a solution quickly",
           "ar": "إيجاد حل بسرعة",
-          "de": "Find a solution quickly",
-          "esp": "Find a solution quickly",
-          "it": "Find a solution quickly"
+          "de": "Finden Sie schnell eine Lösung",
+          "esp": "Encuentre una solución rápidamente",
+          "it": "Trova rapidamente una soluzione",
+          "ko": "빨리 해결책을 찾아보세요",
+          "ja": "解決策をすぐに見つける",
+          "zh": "快速找到解决方案",
+          "pt": "Encontre uma solução rapidamente",
+          "tr": "Hızlı bir şekilde çözüm bulun",
+          "ru": "Найдите решение быстро"
         },
         "J": {
           "fr": "En parler autour de vous pour dédramatiser",
           "en": "Talk about it with others to defuse the situation",
           "ar": "التحدث عنها مع الآخرين لتخفيف الوضع",
-          "de": "Talk about it with others to defuse the situation",
-          "esp": "Talk about it with others to defuse the situation",
-          "it": "Talk about it with others to defuse the situation"
+          "de": "Sprechen Sie mit anderen darüber, um die Situation zu entschärfen",
+          "esp": "Habla de ello con otros para calmar la situación.",
+          "it": "Parlane con gli altri per disinnescare la situazione",
+          "ko": "상황을 완화하기 위해 다른 사람들과 이에 대해 이야기하십시오.",
+          "ja": "状況を和らげるために他の人にそれについて話してください",
+          "zh": "与他人讨论以缓和局势",
+          "pt": "Fale sobre isso com outras pessoas para acalmar a situação",
+          "tr": "Durumu yatıştırmak için başkalarıyla bunun hakkında konuşun",
+          "ru": "Поговорите об этом с другими, чтобы разрядить ситуацию."
         },
         "B": {
           "fr": "Analyser la situation calmement",
           "en": "Analyze the situation calmly",
           "ar": "تحليل الوضع بهدوء",
-          "de": "Analyze the situation calmly",
-          "esp": "Analyze the situation calmly",
-          "it": "Analyze the situation calmly"
+          "de": "Analysieren Sie die Situation in Ruhe",
+          "esp": "Analiza la situación con calma",
+          "it": "Analizza la situazione con calma",
+          "ko": "냉정하게 상황을 분석하라",
+          "ja": "冷静に状況を分析する",
+          "zh": "冷静分析情况",
+          "pt": "Analise a situação com calma",
+          "tr": "Durumu sakince analiz edin",
+          "ru": "Спокойно проанализируйте ситуацию."
         },
         "V": {
           "fr": "Chercher du soutien ou demander conseil",
           "en": "Seek support or ask for advice",
           "ar": "البحث عن الدعم أو طلب المشورة",
-          "de": "Seek support or ask for advice",
-          "esp": "Seek support or ask for advice",
-          "it": "Seek support or ask for advice"
+          "de": "Suchen Sie Unterstützung oder fragen Sie um Rat",
+          "esp": "Buscar apoyo o pedir consejo",
+          "it": "Cerca supporto o chiedi consiglio",
+          "ko": "지원을 구하거나 조언을 구하세요",
+          "ja": "サポートを求めるかアドバイスを求める",
+          "zh": "寻求支持或寻求建议",
+          "pt": "Procure apoio ou peça conselhos",
+          "tr": "Destek arayın veya tavsiye isteyin",
+          "ru": "Обратитесь за поддержкой или попросите совета"
         }
       }
     },
@@ -93,42 +153,72 @@
         "fr": "Lors d'un travail en groupe, vous aimez",
         "en": "When working in a group, you like to",
         "ar": "عند العمل في مجموعة، تحب أن",
-        "de": "When working in a group, you like to",
-        "esp": "When working in a group, you like to",
-        "it": "When working in a group, you like to"
+        "de": "Wenn Sie in einer Gruppe arbeiten, tun Sie das gerne",
+        "esp": "Cuando trabajas en grupo, te gusta",
+        "it": "Quando lavori in gruppo, ti piace",
+        "ko": "그룹으로 일할 때 당신은 다음을 좋아합니다.",
+        "ja": "グループで作業するときは、",
+        "zh": "在团队中工作时，您喜欢",
+        "pt": "Ao trabalhar em grupo, você gosta de",
+        "tr": "Bir grupta çalışırken, yapmaktan hoşlanırsınız",
+        "ru": "Работая в группе, вам нравится"
       },
       "options": {
         "R": {
           "fr": "Prendre les devants et diriger",
           "en": "Take the lead and direct",
           "ar": "تأخذ زمام المبادرة وتقود",
-          "de": "Take the lead and direct",
-          "esp": "Take the lead and direct",
-          "it": "Take the lead and direct"
+          "de": "Übernehmen Sie die Führung und leiten Sie",
+          "esp": "Toma la iniciativa y dirige",
+          "it": "Prendi l'iniziativa e dirigi",
+          "ko": "주도하고 지도하라",
+          "ja": "率先して指揮する",
+          "zh": "发挥带头作用并直接指挥",
+          "pt": "Assuma a liderança e direcione",
+          "tr": "Liderliği üstlenin ve yönlendirin",
+          "ru": "Возьмите на себя инициативу и направьте"
         },
         "J": {
           "fr": "Motiver les autres et créer du lien",
           "en": "Motivate others and create connections",
           "ar": "تحفز الآخرين وتخلق الروابط",
-          "de": "Motivate others and create connections",
-          "esp": "Motivate others and create connections",
-          "it": "Motivate others and create connections"
+          "de": "Motivieren Sie andere und schaffen Sie Verbindungen",
+          "esp": "Motivar a otros y crear conexiones.",
+          "it": "Motivare gli altri e creare connessioni",
+          "ko": "다른 사람에게 동기를 부여하고 연결을 만듭니다.",
+          "ja": "他の人にやる気を与え、つながりを作る",
+          "zh": "激励他人并建立联系",
+          "pt": "Motive outras pessoas e crie conexões",
+          "tr": "Başkalarını motive edin ve bağlantılar oluşturun",
+          "ru": "Мотивируйте других и создавайте связи"
         },
         "B": {
           "fr": "Clarifier les règles et suivre le plan",
           "en": "Clarify the rules and follow the plan",
           "ar": "توضح القواعد وتتبع الخطة",
-          "de": "Clarify the rules and follow the plan",
-          "esp": "Clarify the rules and follow the plan",
-          "it": "Clarify the rules and follow the plan"
+          "de": "Klären Sie die Regeln und befolgen Sie den Plan",
+          "esp": "Aclarar las reglas y seguir el plan.",
+          "it": "Chiarire le regole e seguire il piano",
+          "ko": "규칙을 명확히 하고 계획을 따르세요",
+          "ja": "ルールを明確にして計画を守る",
+          "zh": "明确规则并遵循计划",
+          "pt": "Esclareça as regras e siga o plano",
+          "tr": "Kuralları netleştirin ve planı takip edin",
+          "ru": "Разъясните правила и следуйте плану"
         },
         "V": {
           "fr": "Assurer que tout le monde soit à l'aise",
           "en": "Ensure everyone is comfortable",
           "ar": "تتأكد من أن الجميع مرتاح",
-          "de": "Ensure everyone is comfortable",
-          "esp": "Ensure everyone is comfortable",
-          "it": "Ensure everyone is comfortable"
+          "de": "Stellen Sie sicher, dass sich alle wohlfühlen",
+          "esp": "Asegúrese de que todos estén cómodos",
+          "it": "Assicurati che tutti siano a proprio agio",
+          "ko": "모두가 편안하게 지낼 수 있도록 하세요",
+          "ja": "誰もが快適に過ごせるようにする",
+          "zh": "确保每个人都舒适",
+          "pt": "Certifique-se de que todos estejam confortáveis",
+          "tr": "Herkesin rahat olmasını sağlayın",
+          "ru": "Убедитесь, что всем комфортно"
         }
       }
     },
@@ -137,42 +227,72 @@
         "fr": "On vous décrit souvent comme quelqu'un de",
         "en": "You are often described as someone who is",
         "ar": "غالبًا ما يوصفونك بأنك شخص",
-        "de": "You are often described as someone who is",
-        "esp": "You are often described as someone who is",
-        "it": "You are often described as someone who is"
+        "de": "Sie werden oft als jemand beschrieben, der es ist",
+        "esp": "A menudo se le describe como alguien que es",
+        "it": "Sei spesso descritto come qualcuno che lo è",
+        "ko": "당신은 종종 다음과 같은 사람으로 묘사됩니다.",
+        "ja": "あなたはよく次のような人だと言われます。",
+        "zh": "你经常被描述为这样的人",
+        "pt": "Você é frequentemente descrito como alguém que é",
+        "tr": "Sıklıkla öyle biri olarak tanımlanırsınız ki",
+        "ru": "Вас часто описывают как человека, который"
       },
       "options": {
         "R": {
           "fr": "Décisif(ve) et ambitieux(se)",
           "en": "Decisive and ambitious",
           "ar": "حاسم وطموح",
-          "de": "Decisive and ambitious",
-          "esp": "Decisive and ambitious",
-          "it": "Decisive and ambitious"
+          "de": "Entschlossen und ehrgeizig",
+          "esp": "Decidido y ambicioso",
+          "it": "Deciso e ambizioso",
+          "ko": "결단력 있고 야심적입니다.",
+          "ja": "決断力と野心家",
+          "zh": "果断且雄心勃勃",
+          "pt": "Decisivo e ambicioso",
+          "tr": "Kararlı ve iddialı",
+          "ru": "Решительный и амбициозный"
         },
         "J": {
           "fr": "Enthousiaste et spontané(e)",
           "en": "Enthusiastic and spontaneous",
           "ar": "متحمس وعفوي",
-          "de": "Enthusiastic and spontaneous",
-          "esp": "Enthusiastic and spontaneous",
-          "it": "Enthusiastic and spontaneous"
+          "de": "Begeistert und spontan",
+          "esp": "Entusiasta y espontáneo",
+          "it": "Entusiasta e spontaneo",
+          "ko": "열정적이고 즉흥적이다",
+          "ja": "熱心で自発的",
+          "zh": "热情且自发",
+          "pt": "Entusiasmado e espontâneo",
+          "tr": "Coşkulu ve spontane",
+          "ru": "Энергичный и спонтанный"
         },
         "B": {
           "fr": "Minutieux(se) et fiable",
           "en": "Meticulous and reliable",
           "ar": "دقيق وموثوق",
-          "de": "Meticulous and reliable",
-          "esp": "Meticulous and reliable",
-          "it": "Meticulous and reliable"
+          "de": "Sorgfältig und zuverlässig",
+          "esp": "Meticuloso y confiable",
+          "it": "Meticoloso e affidabile",
+          "ko": "꼼꼼하고 믿을 수 있는",
+          "ja": "丁寧で信頼できる",
+          "zh": "细致可靠",
+          "pt": "Meticuloso e confiável",
+          "tr": "Titiz ve güvenilir",
+          "ru": "Тщательный и надежный"
         },
         "V": {
           "fr": "Calme et bienveillant(e)",
           "en": "Calm and benevolent",
           "ar": "هادئ وخيّر",
-          "de": "Calm and benevolent",
-          "esp": "Calm and benevolent",
-          "it": "Calm and benevolent"
+          "de": "Ruhig und wohlwollend",
+          "esp": "Tranquilo y benévolo",
+          "it": "Calmo e benevolo",
+          "ko": "조용하고 자비로운",
+          "ja": "穏やかで慈悲深い",
+          "zh": "冷静仁慈",
+          "pt": "Calmo e benevolente",
+          "tr": "Sakin ve yardımsever",
+          "ru": "Спокойный и доброжелательный"
         }
       }
     },
@@ -181,42 +301,72 @@
         "fr": "Votre manière de gérer le stress",
         "en": "Your way of managing stress",
         "ar": "طريقتك في إدارة التوتر",
-        "de": "Your way of managing stress",
-        "esp": "Your way of managing stress",
-        "it": "Your way of managing stress"
+        "de": "Ihre Art, mit Stress umzugehen",
+        "esp": "Tu forma de gestionar el estrés",
+        "it": "Il tuo modo di gestire lo stress",
+        "ko": "나만의 스트레스 관리 방법",
+        "ja": "あなたのストレス管理方法",
+        "zh": "您管理压力的方式",
+        "pt": "Sua maneira de gerenciar o estresse",
+        "tr": "Stresi yönetme yönteminiz",
+        "ru": "Ваш способ справиться со стрессом"
       },
       "options": {
         "R": {
           "fr": "Je transforme la pression en action",
           "en": "I transform pressure into action",
           "ar": "أحول الضغط إلى عمل",
-          "de": "I transform pressure into action",
-          "esp": "I transform pressure into action",
-          "it": "I transform pressure into action"
+          "de": "Ich setze Druck in Taten um",
+          "esp": "Transformo la presión en acción",
+          "it": "Trasformo la pressione in azione",
+          "ko": "나는 압력을 행동으로 바꾼다",
+          "ja": "プレッシャーを行動に変えます",
+          "zh": "我将压力转化为行动",
+          "pt": "Eu transformo pressão em ação",
+          "tr": "Baskıyı eyleme dönüştürüyorum",
+          "ru": "Я превращаю давление в действие"
         },
         "J": {
           "fr": "Je relativise et fais de l'humour",
           "en": "I put things in perspective and use humor",
           "ar": "أضع الأمور في نصابها وأستخدم الفكاهة",
-          "de": "I put things in perspective and use humor",
-          "esp": "I put things in perspective and use humor",
-          "it": "I put things in perspective and use humor"
+          "de": "Ich relativiere die Dinge und verwende Humor",
+          "esp": "Pongo las cosas en perspectiva y uso el humor.",
+          "it": "Metto le cose in prospettiva e uso l'umorismo",
+          "ko": "나는 사물을 올바른 시각으로 바라보고 유머를 사용합니다.",
+          "ja": "物事を客観的に捉え、ユーモアを使う",
+          "zh": "我以正确的角度看待事物并使用幽默",
+          "pt": "Coloco as coisas em perspectiva e uso o humor",
+          "tr": "Olaylara perspektiften bakarım ve mizahı kullanırım",
+          "ru": "Я смотрю на вещи в перспективе и использую юмор"
         },
         "B": {
           "fr": "Je contrôle chaque détail pour ne rien rater",
           "en": "I control every detail to miss nothing",
           "ar": "أتحكم في كل التفاصيل لكي لا أفوت شيئًا",
-          "de": "I control every detail to miss nothing",
-          "esp": "I control every detail to miss nothing",
-          "it": "I control every detail to miss nothing"
+          "de": "Ich kontrolliere jedes Detail, um nichts zu verpassen",
+          "esp": "Controlo cada detalle para no perderme nada.",
+          "it": "Controllo ogni dettaglio per non perdermi nulla",
+          "ko": "나는 아무것도 놓치지 않도록 모든 세부 사항을 관리합니다.",
+          "ja": "何も見逃さないようにあらゆる細部をコントロールします",
+          "zh": "我控制每一个细节不放过任何一个",
+          "pt": "Eu controlo cada detalhe para não perder nada",
+          "tr": "Hiçbir şeyi kaçırmamak için her ayrıntıyı kontrol ediyorum",
+          "ru": "Я контролирую каждую деталь, чтобы ничего не упустить"
         },
         "V": {
           "fr": "Je prends du recul et respire",
           "en": "I step back and breathe",
           "ar": "أتراجع وأتنفس",
-          "de": "I step back and breathe",
-          "esp": "I step back and breathe",
-          "it": "I step back and breathe"
+          "de": "Ich trete zurück und atme",
+          "esp": "Doy un paso atrás y respiro",
+          "it": "Faccio un passo indietro e respiro",
+          "ko": "나는 뒤로 물러서서 숨을 쉰다.",
+          "ja": "私は後ずさりして息をする",
+          "zh": "我退后一步，呼吸",
+          "pt": "Eu recuo e respiro",
+          "tr": "Geri çekilip nefes alıyorum",
+          "ru": "Я отступаю и дышу"
         }
       }
     },
@@ -225,42 +375,72 @@
         "fr": "Ce qui vous motive le plus dans un emploi",
         "en": "What motivates you most in a job",
         "ar": "ما يحفزك أكثر في الوظيفة",
-        "de": "What motivates you most in a job",
-        "esp": "What motivates you most in a job",
-        "it": "What motivates you most in a job"
+        "de": "Was motiviert Sie in einem Job am meisten?",
+        "esp": "Lo que más te motiva en un trabajo",
+        "it": "Cosa ti motiva di più in un lavoro",
+        "ko": "직장에서 당신에게 가장 큰 동기를 부여하는 것은 무엇입니까?",
+        "ja": "仕事において最もモチベーションを高めるものは何ですか",
+        "zh": "工作中最能激励你的是什么",
+        "pt": "O que mais te motiva em um trabalho",
+        "tr": "Bir işte sizi en çok motive eden şey",
+        "ru": "Что вас больше всего мотивирует в работе"
       },
       "options": {
         "R": {
           "fr": "Les challenges et les résultats",
           "en": "Challenges and results",
           "ar": "التحديات والنتائج",
-          "de": "Challenges and results",
-          "esp": "Challenges and results",
-          "it": "Challenges and results"
+          "de": "Herausforderungen und Ergebnisse",
+          "esp": "Retos y resultados",
+          "it": "Sfide e risultati",
+          "ko": "과제와 결과",
+          "ja": "課題と結果",
+          "zh": "挑战和结果",
+          "pt": "Desafios e resultados",
+          "tr": "Zorluklar ve sonuçlar",
+          "ru": "Проблемы и результаты"
         },
         "J": {
           "fr": "L'ambiance et la créativité",
           "en": "The atmosphere and creativity",
           "ar": "الأجواء والإبداع",
-          "de": "The atmosphere and creativity",
-          "esp": "The atmosphere and creativity",
-          "it": "The atmosphere and creativity"
+          "de": "Die Atmosphäre und Kreativität",
+          "esp": "El ambiente y la creatividad.",
+          "it": "L'atmosfera e la creatività",
+          "ko": "분위기와 창의성",
+          "ja": "雰囲気と創造性",
+          "zh": "气氛与创意",
+          "pt": "A atmosfera e a criatividade",
+          "tr": "Atmosfer ve yaratıcılık",
+          "ru": "Атмосфера и творчество"
         },
         "B": {
           "fr": "La précision et la qualité du travail",
           "en": "Precision and quality of work",
           "ar": "الدقة وجودة العمل",
-          "de": "Precision and quality of work",
-          "esp": "Precision and quality of work",
-          "it": "Precision and quality of work"
+          "de": "Präzision und Qualität der Arbeit",
+          "esp": "Precisión y calidad del trabajo.",
+          "it": "Precisione e qualità del lavoro",
+          "ko": "작업의 정확성과 품질",
+          "ja": "仕事の精度と品質",
+          "zh": "工作精度和质量",
+          "pt": "Precisão e qualidade de trabalho",
+          "tr": "İşin doğruluğu ve kalitesi",
+          "ru": "Точность и качество работы"
         },
         "V": {
           "fr": "La stabilité et l'humain",
           "en": "Stability and human connection",
           "ar": "الاستقرار والتواصل الإنساني",
-          "de": "Stability and human connection",
-          "esp": "Stability and human connection",
-          "it": "Stability and human connection"
+          "de": "Stabilität und menschliche Verbindung",
+          "esp": "Estabilidad y conexión humana",
+          "it": "Stabilità e connessione umana",
+          "ko": "안정감과 인간관계",
+          "ja": "安定と人のつながり",
+          "zh": "稳定性和人际关系",
+          "pt": "Estabilidade e conexão humana",
+          "tr": "İstikrar ve insan bağlantısı",
+          "ru": "Стабильность и человеческие связи"
         }
       }
     },
@@ -269,42 +449,72 @@
         "fr": "En cas de désaccord, vous avez tendance à",
         "en": "In case of disagreement, you tend to",
         "ar": "في حالة الخلاف، تميل إلى",
-        "de": "In case of disagreement, you tend to",
-        "esp": "In case of disagreement, you tend to",
-        "it": "In case of disagreement, you tend to"
+        "de": "Im Falle einer Meinungsverschiedenheit tendieren Sie dazu",
+        "esp": "En caso de desacuerdo, usted tiende a",
+        "it": "In caso di disaccordo, tendi a farlo",
+        "ko": "의견이 일치하지 않는 경우에는 다음과 같은 경향이 있습니다.",
+        "ja": "意見の相違がある場合、次のような傾向があります。",
+        "zh": "如果出现分歧，你倾向于",
+        "pt": "Em caso de desacordo, você tende a",
+        "tr": "Anlaşmazlık durumunda, genellikle",
+        "ru": "В случае разногласий вы склонны"
       },
       "options": {
         "R": {
           "fr": "Imposer votre point de vue",
           "en": "Impose your point of view",
           "ar": "فرض وجهة نظرك",
-          "de": "Impose your point of view",
-          "esp": "Impose your point of view",
-          "it": "Impose your point of view"
+          "de": "Setzen Sie Ihren Standpunkt durch",
+          "esp": "Imponga su punto de vista",
+          "it": "Imponi il tuo punto di vista",
+          "ko": "당신의 관점을 강요하라",
+          "ja": "自分の視点を押し付ける",
+          "zh": "强加你的观点",
+          "pt": "Imponha seu ponto de vista",
+          "tr": "Bakış açınızı empoze edin",
+          "ru": "Навязывайте свою точку зрения"
         },
         "J": {
           "fr": "Chercher un compromis sans conflit",
           "en": "Seek a compromise without conflict",
           "ar": "البحث عن حل وسط دون صراع",
-          "de": "Seek a compromise without conflict",
-          "esp": "Seek a compromise without conflict",
-          "it": "Seek a compromise without conflict"
+          "de": "Suchen Sie einen Kompromiss ohne Konflikte",
+          "esp": "Buscar un compromiso sin conflicto",
+          "it": "Cerca un compromesso senza conflitti",
+          "ko": "갈등 없이 타협을 추구하다",
+          "ja": "衝突せずに妥協点を探る",
+          "zh": "寻求妥协而不冲突",
+          "pt": "Busque um compromisso sem conflito",
+          "tr": "Çatışma olmadan uzlaşma arayın",
+          "ru": "Ищите компромисс без конфликта"
         },
         "B": {
           "fr": "Justifier votre point de vue avec des faits",
           "en": "Justify your point of view with facts",
           "ar": "تبرير وجهة نظرك بالحقائق",
-          "de": "Justify your point of view with facts",
-          "esp": "Justify your point of view with facts",
-          "it": "Justify your point of view with facts"
+          "de": "Begründen Sie Ihren Standpunkt mit Fakten",
+          "esp": "Justifica tu punto de vista con hechos.",
+          "it": "Giustifica il tuo punto di vista con i fatti",
+          "ko": "사실로 자신의 관점을 정당화하라",
+          "ja": "事実を用いて自分の視点を正当化する",
+          "zh": "用事实证明你的观点",
+          "pt": "Justifique seu ponto de vista com fatos",
+          "tr": "Bakış açınızı gerçeklerle gerekçelendirin",
+          "ru": "Обоснуйте свою точку зрения фактами"
         },
         "V": {
           "fr": "Écouter et comprendre l'autre",
           "en": "Listen and understand the other",
           "ar": "الاستماع وفهم الآخر",
-          "de": "Listen and understand the other",
-          "esp": "Listen and understand the other",
-          "it": "Listen and understand the other"
+          "de": "Hören Sie zu und verstehen Sie den anderen",
+          "esp": "Escuchar y comprender al otro.",
+          "it": "Ascoltare e comprendere l'altro",
+          "ko": "상대방의 말을 듣고 이해하기",
+          "ja": "相手の話を聞いて理解する",
+          "zh": "倾听并理解对方",
+          "pt": "Ouça e entenda o outro",
+          "tr": "Karşındakini dinle ve anla",
+          "ru": "Слушай и понимай другого"
         }
       }
     },
@@ -313,42 +523,72 @@
         "fr": "Vous êtes plus à l'aise dans un environnement",
         "en": "You are more comfortable in an environment that is",
         "ar": "أنت أكثر راحة في بيئة",
-        "de": "You are more comfortable in an environment that is",
-        "esp": "You are more comfortable in an environment that is",
-        "it": "You are more comfortable in an environment that is"
+        "de": "In einer solchen Umgebung fühlen Sie sich wohler",
+        "esp": "Te sientes más cómodo en un ambiente que es",
+        "it": "Ti senti più a tuo agio in un ambiente che lo è",
+        "ko": "당신은 다음과 같은 환경에서 더 편안해집니다.",
+        "ja": "次のような環境のほうが快適です。",
+        "zh": "你在这样的环境中会更舒服",
+        "pt": "Você se sente mais confortável em um ambiente que é",
+        "tr": "Böyle bir ortamda daha rahat olursunuz.",
+        "ru": "Вы чувствуете себя более комфортно в обстановке, которая"
       },
       "options": {
         "R": {
           "fr": "Compétitif et exigeant",
           "en": "Competitive and demanding",
           "ar": "تنافسية ومتطلبة",
-          "de": "Competitive and demanding",
-          "esp": "Competitive and demanding",
-          "it": "Competitive and demanding"
+          "de": "Wettbewerbsfähig und anspruchsvoll",
+          "esp": "Competitivo y exigente",
+          "it": "Competitivo ed esigente",
+          "ko": "경쟁적이고 까다로운",
+          "ja": "競争力があり、要求が厳しい",
+          "zh": "竞争激烈且要求严格",
+          "pt": "Competitivo e exigente",
+          "tr": "Rekabetçi ve talepkar",
+          "ru": "Конкурентоспособный и требовательный"
         },
         "J": {
           "fr": "Dynamique et ludique",
           "en": "Dynamic and playful",
           "ar": "ديناميكية ومرحة",
-          "de": "Dynamic and playful",
-          "esp": "Dynamic and playful",
-          "it": "Dynamic and playful"
+          "de": "Dynamisch und verspielt",
+          "esp": "Dinámico y juguetón",
+          "it": "Dinamico e giocoso",
+          "ko": "역동적이고 장난기 많은",
+          "ja": "ダイナミックで遊び心たっぷり",
+          "zh": "充满活力且有趣",
+          "pt": "Dinâmico e lúdico",
+          "tr": "Dinamik ve eğlenceli",
+          "ru": "Динамичный и игривый"
         },
         "B": {
           "fr": "Structuré et clair",
           "en": "Structured and clear",
           "ar": "منظمة وواضحة",
-          "de": "Structured and clear",
-          "esp": "Structured and clear",
-          "it": "Structured and clear"
+          "de": "Strukturiert und klar",
+          "esp": "Estructurado y claro",
+          "it": "Strutturato e chiaro",
+          "ko": "체계적이고 명확함",
+          "ja": "構造的かつ明確",
+          "zh": "结构清晰",
+          "pt": "Estruturado e claro",
+          "tr": "Yapılandırılmış ve net",
+          "ru": "Структурировано и понятно"
         },
         "V": {
           "fr": "Chaleureux et rassurant",
           "en": "Warm and reassuring",
           "ar": "دافئة ومطمئنة",
-          "de": "Warm and reassuring",
-          "esp": "Warm and reassuring",
-          "it": "Warm and reassuring"
+          "de": "Warm und beruhigend",
+          "esp": "Cálido y tranquilizador",
+          "it": "Caldo e rassicurante",
+          "ko": "따뜻하고 안심이 되는",
+          "ja": "暖かくて安心できる",
+          "zh": "温暖又安心",
+          "pt": "Quente e reconfortante",
+          "tr": "Sıcak ve güven verici",
+          "ru": "Теплый и успокаивающий"
         }
       }
     },
@@ -357,42 +597,72 @@
         "fr": "Quand vous parlez en public, vous êtes plutôt",
         "en": "When you speak in public, you are rather",
         "ar": "عندما تتحدث في العلن، أنت",
-        "de": "When you speak in public, you are rather",
-        "esp": "When you speak in public, you are rather",
-        "it": "When you speak in public, you are rather"
+        "de": "Wenn Sie in der Öffentlichkeit sprechen, sind Sie eher",
+        "esp": "Cuando hablas en público, eres más bien",
+        "it": "Quando parli in pubblico, lo sei piuttosto",
+        "ko": "공개적으로 말할 때 당신은 오히려",
+        "ja": "人前で話すとき、あなたはむしろ、",
+        "zh": "当你在公共场合讲话时，你会比较",
+        "pt": "Quando você fala em público, você fica bastante",
+        "tr": "Topluluk önünde konuştuğunuzda, oldukça",
+        "ru": "Когда вы говорите публично, вы скорее"
       },
       "options": {
         "R": {
           "fr": "Direct et affirmé",
           "en": "Direct and assertive",
           "ar": "مباشر وحازم",
-          "de": "Direct and assertive",
-          "esp": "Direct and assertive",
-          "it": "Direct and assertive"
+          "de": "Direkt und durchsetzungsfähig",
+          "esp": "Directo y asertivo",
+          "it": "Diretto e assertivo",
+          "ko": "직접적이고 주장이 강한",
+          "ja": "直接的かつ積極的",
+          "zh": "直接而自信",
+          "pt": "Direto e assertivo",
+          "tr": "Doğrudan ve iddialı",
+          "ru": "Прямой и напористый"
         },
         "J": {
           "fr": "Expressif et captivant",
           "en": "Expressive and captivating",
           "ar": "معبر وجذاب",
-          "de": "Expressive and captivating",
-          "esp": "Expressive and captivating",
-          "it": "Expressive and captivating"
+          "de": "Ausdrucksstark und fesselnd",
+          "esp": "Expresivo y cautivador",
+          "it": "Espressivo e accattivante",
+          "ko": "표현력이 풍부하고 매력적이다",
+          "ja": "表現力豊かで魅力的",
+          "zh": "富有表现力且迷人",
+          "pt": "Expressivo e cativante",
+          "tr": "Etkileyici ve büyüleyici",
+          "ru": "Выразительный и захватывающий"
         },
         "B": {
           "fr": "Clair et structuré",
           "en": "Clear and structured",
           "ar": "واضح ومنظم",
-          "de": "Clear and structured",
-          "esp": "Clear and structured",
-          "it": "Clear and structured"
+          "de": "Klar und strukturiert",
+          "esp": "Claro y estructurado",
+          "it": "Chiaro e strutturato",
+          "ko": "명확하고 구조화되어 있음",
+          "ja": "明確で構造化された",
+          "zh": "清晰、结构化",
+          "pt": "Claro e estruturado",
+          "tr": "Açık ve yapılandırılmış",
+          "ru": "Четкий и структурированный"
         },
         "V": {
           "fr": "Posé et accessible",
           "en": "Composed and accessible",
           "ar": "هادئ ومتاح",
-          "de": "Composed and accessible",
-          "esp": "Composed and accessible",
-          "it": "Composed and accessible"
+          "de": "Komponiert und zugänglich",
+          "esp": "Compuesto y accesible",
+          "it": "Composto e accessibile",
+          "ko": "구성되어 있으며 액세스 가능",
+          "ja": "構成されておりアクセスしやすい",
+          "zh": "组合且易于访问",
+          "pt": "Composto e acessível",
+          "tr": "Oluşturulmuş ve erişilebilir",
+          "ru": "Составленный и доступный"
         }
       }
     },
@@ -401,42 +671,72 @@
         "fr": "Face à un imprévu dans votre travail",
         "en": "Faced with an unexpected situation at work",
         "ar": "عند مواجهة موقف غير متوقع في العمل",
-        "de": "Faced with an unexpected situation at work",
-        "esp": "Faced with an unexpected situation at work",
-        "it": "Faced with an unexpected situation at work"
+        "de": "Konfrontiert mit einer unerwarteten Situation bei der Arbeit",
+        "esp": "Ante una situación inesperada en el trabajo",
+        "it": "Di fronte a una situazione inaspettata sul lavoro",
+        "ko": "직장에서 예상치 못한 상황에 직면",
+        "ja": "仕事で予期せぬ事態に直面した",
+        "zh": "工作中遇到突发情况",
+        "pt": "Diante de uma situação inesperada no trabalho",
+        "tr": "İşyerinde beklenmedik bir durumla karşı karşıya kalan",
+        "ru": "Столкнулся с неожиданной ситуацией на работе"
       },
       "options": {
         "R": {
           "fr": "Je prends les décisions rapidement",
           "en": "I make decisions quickly",
           "ar": "أتخذ القرارات بسرعة",
-          "de": "I make decisions quickly",
-          "esp": "I make decisions quickly",
-          "it": "I make decisions quickly"
+          "de": "Ich treffe Entscheidungen schnell",
+          "esp": "tomo decisiones rapido",
+          "it": "Prendo decisioni rapidamente",
+          "ko": "나는 결정을 빨리 내린다",
+          "ja": "私は決断を早く下します",
+          "zh": "我做决定很快",
+          "pt": "Tomo decisões rapidamente",
+          "tr": "Hızlı karar veririm",
+          "ru": "Я быстро принимаю решения"
         },
         "J": {
           "fr": "J'improvise et reste optimiste",
           "en": "I improvise and stay optimistic",
           "ar": "أرتجل وأبقى متفائلاً",
-          "de": "I improvise and stay optimistic",
-          "esp": "I improvise and stay optimistic",
-          "it": "I improvise and stay optimistic"
+          "de": "Ich improvisiere und bleibe optimistisch",
+          "esp": "Improviso y me mantengo optimista.",
+          "it": "Improvviso e rimango ottimista",
+          "ko": "나는 즉흥적으로 행동하고 낙관적이다",
+          "ja": "私は即興で楽観的になり続けます",
+          "zh": "我即兴发挥并保持乐观",
+          "pt": "Eu improviso e fico otimista",
+          "tr": "Doğaçlama yapıyorum ve iyimser kalıyorum",
+          "ru": "Я импровизирую и остаюсь оптимистом"
         },
         "B": {
           "fr": "Je vérifie les procédures pour réagir",
           "en": "I check procedures to react",
           "ar": "أتحقق من الإجراءات للتفاعل",
-          "de": "I check procedures to react",
-          "esp": "I check procedures to react",
-          "it": "I check procedures to react"
+          "de": "Ich überprüfe Abläufe, um zu reagieren",
+          "esp": "reviso los procedimientos para reaccionar",
+          "it": "Controllo le procedure per reagire",
+          "ko": "대응 절차를 확인한다",
+          "ja": "対応手順を確認します",
+          "zh": "我检查反应程序",
+          "pt": "Eu verifico os procedimentos para reagir",
+          "tr": "Tepki vermek için prosedürleri kontrol ederim",
+          "ru": "Я проверяю процедуры, чтобы отреагировать"
         },
         "V": {
           "fr": "Je reste calme et cherche de l'aide si besoin",
           "en": "I stay calm and seek help if needed",
           "ar": "أبقى هادئًا وأطلب المساعدة إذا لزم الأمر",
-          "de": "I stay calm and seek help if needed",
-          "esp": "I stay calm and seek help if needed",
-          "it": "I stay calm and seek help if needed"
+          "de": "Ich bleibe ruhig und suche bei Bedarf Hilfe",
+          "esp": "Mantengo la calma y busco ayuda si es necesario",
+          "it": "Resto calmo e cerco aiuto se necessario",
+          "ko": "나는 침착함을 유지하고 필요한 경우 도움을 구합니다.",
+          "ja": "私は落ち着いて、必要に応じて助けを求めます",
+          "zh": "我保持冷静并在需要时寻求帮助",
+          "pt": "Eu mantenho a calma e procuro ajuda se necessário",
+          "tr": "Sakin kalırım ve gerekirse yardım ararım",
+          "ru": "Я сохраняю спокойствие и обращаюсь за помощью, если это необходимо"
         }
       }
     },
@@ -445,42 +745,72 @@
         "fr": "Si vous devez choisir un rôle dans une équipe",
         "en": "If you have to choose a role in a team",
         "ar": "إذا كان عليك اختيار دور في فريق",
-        "de": "If you have to choose a role in a team",
-        "esp": "If you have to choose a role in a team",
-        "it": "If you have to choose a role in a team"
+        "de": "Wenn Sie sich für eine Rolle in einem Team entscheiden müssen",
+        "esp": "Si tienes que elegir un rol en un equipo",
+        "it": "Se devi scegliere un ruolo in una squadra",
+        "ko": "팀에서 역할을 선택해야 한다면",
+        "ja": "チーム内で役割を選択する必要がある場合",
+        "zh": "如果你必须选择团队中的角色",
+        "pt": "Se você tiver que escolher uma função em uma equipe",
+        "tr": "Bir takımda bir rol seçmeniz gerekiyorsa",
+        "ru": "Если вам предстоит выбрать роль в команде"
       },
       "options": {
         "R": {
           "fr": "Leader qui prend les décisions",
           "en": "Leader who makes decisions",
           "ar": "قائد يتخذ القرارات",
-          "de": "Leader who makes decisions",
-          "esp": "Leader who makes decisions",
-          "it": "Leader who makes decisions"
+          "de": "Anführer, der Entscheidungen trifft",
+          "esp": "Líder que toma decisiones",
+          "it": "Leader che prende decisioni",
+          "ko": "결정을 내리는 리더",
+          "ja": "決断を下すリーダー",
+          "zh": "做决定的领导者",
+          "pt": "Líder que toma decisões",
+          "tr": "Kararları veren lider",
+          "ru": "Лидер, который принимает решения"
         },
         "J": {
           "fr": "Animateur qui dynamise",
           "en": "Facilitator who energizes",
           "ar": "منشط يحفز",
-          "de": "Facilitator who energizes",
-          "esp": "Facilitator who energizes",
-          "it": "Facilitator who energizes"
+          "de": "Moderator, der Energie gibt",
+          "esp": "Facilitador que energiza",
+          "it": "Facilitatore che dà energia",
+          "ko": "활력을 주는 조력자",
+          "ja": "元気を与えるファシリテーター",
+          "zh": "激励者",
+          "pt": "Facilitador que energiza",
+          "tr": "Enerji veren kolaylaştırıcı",
+          "ru": "Ведущий, который заряжает энергией"
         },
         "B": {
           "fr": "Planificateur qui structure",
           "en": "Planner who structures",
           "ar": "مخطط ينظم",
-          "de": "Planner who structures",
-          "esp": "Planner who structures",
-          "it": "Planner who structures"
+          "de": "Planer, der strukturiert",
+          "esp": "Planificador que estructura",
+          "it": "Pianificatore che struttura",
+          "ko": "구성하는 기획자",
+          "ja": "構成するプランナー",
+          "zh": "结构规划师",
+          "pt": "Planejador que estrutura",
+          "tr": "Yapıyı planlayan planlayıcı",
+          "ru": "Планировщик, структурирующий"
         },
         "V": {
           "fr": "Support qui rassure et accompagne",
           "en": "Support who reassures and accompanies",
           "ar": "داعم يطمئن ويرافق",
-          "de": "Support who reassures and accompanies",
-          "esp": "Support who reassures and accompanies",
-          "it": "Support who reassures and accompanies"
+          "de": "Unterstützen Sie, wer beruhigt und begleitet",
+          "esp": "Apoyo que tranquiliza y acompaña",
+          "it": "Sostenere chi rassicura e accompagna",
+          "ko": "안심시켜주고 동행해주는 지원자",
+          "ja": "安心させ、寄り添ってくれるサポート",
+          "zh": "支持谁安心谁陪伴",
+          "pt": "Apoie quem tranquiliza e acompanha",
+          "tr": "Güven veren ve eşlik eden destek",
+          "ru": "Поддержка, которая успокаивает и сопровождает"
         }
       }
     },
@@ -489,42 +819,72 @@
         "fr": "Votre devise personnelle serait plutôt",
         "en": "Your personal motto would rather be",
         "ar": "شعارك الشخصي سيكون",
-        "de": "Your personal motto would rather be",
-        "esp": "Your personal motto would rather be",
-        "it": "Your personal motto would rather be"
+        "de": "Ihr persönliches Motto wäre lieber",
+        "esp": "Tu lema personal preferiría ser",
+        "it": "Il tuo motto personale preferirebbe essere",
+        "ko": "당신의 개인적인 모토는 다음과 같습니다.",
+        "ja": "あなたの個人的なモットーはむしろこうです",
+        "zh": "你的个人座右铭是",
+        "pt": "Seu lema pessoal preferiria ser",
+        "tr": "Kişisel sloganınız şöyle olmayı tercih eder:",
+        "ru": "Ваш личный девиз скорее будет"
       },
       "options": {
         "R": {
           "fr": "Agir vite, réussir fort",
           "en": "Act fast, succeed strong",
           "ar": "تصرف بسرعة، انجح بقوة",
-          "de": "Act fast, succeed strong",
-          "esp": "Act fast, succeed strong",
-          "it": "Act fast, succeed strong"
+          "de": "Handeln Sie schnell, haben Sie starken Erfolg",
+          "esp": "Actúe rápido, triunfe con fuerza",
+          "it": "Agisci velocemente, ottieni un successo forte",
+          "ko": "빠르게 행동하고, 강하게 성공하세요",
+          "ja": "素早く行動し、強力な成功を収める",
+          "zh": "快速行动，坚强成功",
+          "pt": "Aja rápido, tenha sucesso forte",
+          "tr": "Hızlı davranın, güçlü başarın",
+          "ru": "Действуйте быстро, добейтесь успеха"
         },
         "J": {
           "fr": "Profiter, partager, créer",
           "en": "Enjoy, share, create",
           "ar": "استمتع، شارك، أبدع",
-          "de": "Enjoy, share, create",
-          "esp": "Enjoy, share, create",
-          "it": "Enjoy, share, create"
+          "de": "Genießen, teilen, kreieren",
+          "esp": "Disfruta, comparte, crea.",
+          "it": "Divertiti, condividi, crea",
+          "ko": "즐기고, 공유하고, 창조하세요",
+          "ja": "楽しむ、共有する、作成する",
+          "zh": "享受、分享、创造",
+          "pt": "Aproveite, compartilhe, crie",
+          "tr": "Keyfini çıkarın, paylaşın, yaratın",
+          "ru": "Наслаждайтесь, делитесь, создавайте"
         },
         "B": {
           "fr": "Chaque chose à sa place",
           "en": "Everything in its place",
           "ar": "كل شيء في مكانه",
-          "de": "Everything in its place",
-          "esp": "Everything in its place",
-          "it": "Everything in its place"
+          "de": "Alles an seinem Platz",
+          "esp": "Todo en su lugar",
+          "it": "Tutto al suo posto",
+          "ko": "모든 것이 그 자리에 있다",
+          "ja": "すべてが所定の位置に",
+          "zh": "一切各就其位",
+          "pt": "Tudo em seu lugar",
+          "tr": "Her şey yerli yerinde",
+          "ru": "Все на своем месте"
         },
         "V": {
           "fr": "Ensemble, on va plus loin",
           "en": "Together, we go further",
           "ar": "معًا، نذهب أبعد",
-          "de": "Together, we go further",
-          "esp": "Together, we go further",
-          "it": "Together, we go further"
+          "de": "Gemeinsam gehen wir weiter",
+          "esp": "Juntos llegamos más lejos",
+          "it": "Insieme andiamo oltre",
+          "ko": "함께, 우리는 더 멀리 나아갑니다",
+          "ja": "一緒に、私たちはさらに先へ進みます",
+          "zh": "一起，我们走得更远",
+          "pt": "Juntos vamos mais longe",
+          "tr": "Birlikte daha ileriye gidiyoruz",
+          "ru": "Вместе мы идём дальше"
         }
       }
     }

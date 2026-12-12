@@ -5,43 +5,73 @@
         "fr": "Après un entretien, il est recommandé de :",
         "en": "After an interview, it is recommended to:",
         "ar": "بعد المقابلة، يُنصح بـ:",
-        "de": "After an interview, it is recommended to:",
-        "esp": "After an interview, it is recommended to:",
-        "it": "After an interview, it is recommended to:"
+        "de": "Nach einem Vorstellungsgespräch wird Folgendes empfohlen:",
+        "esp": "Después de una entrevista, se recomienda:",
+        "it": "Dopo il colloquio si consiglia di:",
+        "ko": "인터뷰 후에는 다음을 수행하는 것이 좋습니다.",
+        "ja": "面接後は、次のことをお勧めします。",
+        "zh": "面试后，建议：",
+        "pt": "Após uma entrevista, recomenda-se:",
+        "tr": "Bir röportajdan sonra şunları yapmanız önerilir:",
+        "ru": "После собеседования рекомендуется:"
       },
       "options": [
         {
           "fr": "Ne rien faire et oublier",
           "en": "Do nothing and forget",
           "ar": "لا تفعل شيئًا وتنسى",
-          "de": "Do nothing and forget",
-          "esp": "Do nothing and forget",
-          "it": "Do nothing and forget"
+          "de": "Nichts tun und vergessen",
+          "esp": "no hacer nada y olvidar",
+          "it": "Non fare nulla e dimentica",
+          "ko": "아무것도 하지 말고 잊어버리세요",
+          "ja": "何もせず忘れてください",
+          "zh": "什么都不做然后忘记",
+          "pt": "Não faça nada e esqueça",
+          "tr": "Hiçbir şey yapma ve unut",
+          "ru": "Ничего не делай и забудь"
         },
         {
           "fr": "Envoyer un mail de remerciement et faire une auto-évaluation",
           "en": "Send a thank-you email and do a self-evaluation",
           "ar": "إرسال بريد شكر وإجراء تقييم ذاتي",
-          "de": "Send a thank-you email and do a self-evaluation",
-          "esp": "Send a thank-you email and do a self-evaluation",
-          "it": "Send a thank-you email and do a self-evaluation"
+          "de": "Senden Sie eine Dankes-E-Mail und führen Sie eine Selbsteinschätzung durch",
+          "esp": "Envía un correo electrónico de agradecimiento y haz una autoevaluación.",
+          "it": "Invia un'e-mail di ringraziamento e fai un'autovalutazione",
+          "ko": "감사 이메일을 보내고 자가 평가를 해보세요.",
+          "ja": "お礼のメールを送って自己評価をする",
+          "zh": "发送感谢电子邮件并进行自我评估",
+          "pt": "Envie um e-mail de agradecimento e faça uma autoavaliação",
+          "tr": "Bir teşekkür e-postası gönderin ve öz değerlendirme yapın",
+          "ru": "Отправьте благодарственное письмо и проведите самооценку"
         },
         {
           "fr": "Appeler toutes les heures",
           "en": "Call every hour",
           "ar": "الاتصال كل ساعة",
-          "de": "Call every hour",
-          "esp": "Call every hour",
-          "it": "Call every hour"
+          "de": "Rufen Sie jede Stunde an",
+          "esp": "llama cada hora",
+          "it": "Chiama ogni ora",
+          "ko": "매 시간마다 전화하세요",
+          "ja": "1時間ごとに電話する",
+          "zh": "每小时打电话一次",
+          "pt": "Ligue a cada hora",
+          "tr": "Her saat başı arayın",
+          "ru": "Звоните каждый час"
         }
       ],
       "correct": {
         "fr": "Envoyer un mail de remerciement et faire une auto-évaluation",
         "en": "Send a thank-you email and do a self-evaluation",
         "ar": "إرسال بريد شكر وإجراء تقييم ذاتي",
-        "de": "Send a thank-you email and do a self-evaluation",
-        "esp": "Send a thank-you email and do a self-evaluation",
-        "it": "Send a thank-you email and do a self-evaluation"
+        "de": "Senden Sie eine Dankes-E-Mail und führen Sie eine Selbsteinschätzung durch",
+        "esp": "Envía un correo electrónico de agradecimiento y haz una autoevaluación.",
+        "it": "Invia un'e-mail di ringraziamento e fai un'autovalutazione",
+        "ko": "감사 이메일을 보내고 자가 평가를 해보세요.",
+        "ja": "お礼のメールを送って自己評価をする",
+        "zh": "发送感谢电子邮件并进行自我评估",
+        "pt": "Envie um e-mail de agradecimento e faça uma autoavaliação",
+        "tr": "Bir teşekkür e-postası gönderin ve öz değerlendirme yapın",
+        "ru": "Отправьте благодарственное письмо и проведите самооценку"
       }
     },
     {
@@ -49,43 +79,73 @@
         "fr": "Qu’est-ce que la positivité professionnelle ?",
         "en": "What is professional positivity?",
         "ar": "ما هي الإيجابية المهنية؟",
-        "de": "What is professional positivity?",
-        "esp": "What is professional positivity?",
-        "it": "What is professional positivity?"
+        "de": "Was ist berufliche Positivität?",
+        "esp": "¿Qué es la positividad profesional?",
+        "it": "Cos’è la positività professionale?",
+        "ko": "직업적 긍정성이란 ​​무엇인가?",
+        "ja": "プロフェッショナルなポジティブさとは何でしょうか？",
+        "zh": "什么是职业积极性？",
+        "pt": "O que é positividade profissional?",
+        "tr": "Profesyonel pozitiflik nedir?",
+        "ru": "Что такое профессиональный позитив?"
       },
       "options": [
         {
           "fr": "Ignorer les problèmes",
           "en": "Ignore problems",
           "ar": "تجاهل المشكلات",
-          "de": "Ignore problems",
-          "esp": "Ignore problems",
-          "it": "Ignore problems"
+          "de": "Probleme ignorieren",
+          "esp": "ignorar los problemas",
+          "it": "Ignora i problemi",
+          "ko": "문제 무시",
+          "ja": "問題を無視する",
+          "zh": "忽略问题",
+          "pt": "Ignorar problemas",
+          "tr": "Sorunları görmezden gelin",
+          "ru": "Игнорировать проблемы"
         },
         {
           "fr": "Avoir une attitude constructive, apprendre et relancer poliment",
           "en": "Have a constructive attitude, learn and follow up politely",
           "ar": "امتلاك موقف بنّاء، التعلم والمتابعة بأدب",
-          "de": "Have a constructive attitude, learn and follow up politely",
-          "esp": "Have a constructive attitude, learn and follow up politely",
-          "it": "Have a constructive attitude, learn and follow up politely"
+          "de": "Nehmen Sie eine konstruktive Haltung ein, lernen Sie und folgen Sie höflich",
+          "esp": "Tener una actitud constructiva, aprender y dar seguimiento cortésmente.",
+          "it": "Avere un atteggiamento costruttivo, imparare e seguire educatamente",
+          "ko": "건설적인 태도를 갖고 정중하게 배우고 후속 조치를 취하십시오.",
+          "ja": "建設的な姿勢で学び、丁寧にフォローする",
+          "zh": "具有建设性的态度，有礼貌地学习和跟进",
+          "pt": "Tenha uma atitude construtiva, aprenda e acompanhe educadamente",
+          "tr": "Yapıcı bir tutuma sahip olun, kibarca öğrenin ve takip edin",
+          "ru": "Имейте конструктивный настрой, учитесь и вежливо следите за происходящим"
         },
         {
           "fr": "Toujours dire oui sans réfléchir",
           "en": "Always say yes without thinking",
           "ar": "دائمًا قل نعم دون تفكير",
-          "de": "Always say yes without thinking",
-          "esp": "Always say yes without thinking",
-          "it": "Always say yes without thinking"
+          "de": "Sagen Sie immer Ja, ohne darüber nachzudenken",
+          "esp": "Di siempre que si sin pensar.",
+          "it": "Di' sempre sì senza pensare",
+          "ko": "항상 아무 생각 없이 그렇다고 대답해",
+          "ja": "何も考えずにいつも「はい」と言う",
+          "zh": "总是不假思索地说“是”",
+          "pt": "Sempre diga sim sem pensar",
+          "tr": "Her zaman düşünmeden evet deyin",
+          "ru": "Всегда говори «да», не думая"
         }
       ],
       "correct": {
         "fr": "Avoir une attitude constructive, apprendre et relancer poliment",
         "en": "Have a constructive attitude, learn and follow up politely",
         "ar": "امتلاك موقف بنّاء، التعلم والمتابعة بأدب",
-        "de": "Have a constructive attitude, learn and follow up politely",
-        "esp": "Have a constructive attitude, learn and follow up politely",
-        "it": "Have a constructive attitude, learn and follow up politely"
+        "de": "Nehmen Sie eine konstruktive Haltung ein, lernen Sie und folgen Sie höflich",
+        "esp": "Tener una actitud constructiva, aprender y dar seguimiento cortésmente.",
+        "it": "Avere un atteggiamento costruttivo, imparare e seguire educatamente",
+        "ko": "건설적인 태도를 갖고 정중하게 배우고 후속 조치를 취하십시오.",
+        "ja": "建設的な姿勢で学び、丁寧にフォローする",
+        "zh": "具有建设性的态度，有礼貌地学习和跟进",
+        "pt": "Tenha uma atitude construtiva, aprenda e acompanhe educadamente",
+        "tr": "Yapıcı bir tutuma sahip olun, kibarca öğrenin ve takip edin",
+        "ru": "Имейте конструктивный настрой, учитесь и вежливо следите за происходящим"
       }
     },
     {
@@ -93,43 +153,73 @@
         "fr": "Pourquoi demander un feedback après un refus ?",
         "en": "Why ask for feedback after a rejection?",
         "ar": "لماذا تطلب ملاحظات بعد الرفض؟",
-        "de": "Why ask for feedback after a rejection?",
-        "esp": "Why ask for feedback after a rejection?",
-        "it": "Why ask for feedback after a rejection?"
+        "de": "Warum nach einer Ablehnung um Feedback bitten?",
+        "esp": "¿Por qué pedir comentarios después de un rechazo?",
+        "it": "Perché chiedere un feedback dopo un rifiuto?",
+        "ko": "거절 후 피드백을 요청하는 이유는 무엇입니까?",
+        "ja": "なぜ拒否された後にフィードバックを求めるのでしょうか?",
+        "zh": "为什么在被拒绝后要求反馈？",
+        "pt": "Por que pedir feedback após uma rejeição?",
+        "tr": "Reddedildikten sonra neden geri bildirim isteyesiniz?",
+        "ru": "Зачем запрашивать обратную связь после отказа?"
       },
       "options": [
         {
           "fr": "Pour se plaindre",
           "en": "To complain",
           "ar": "للشكوى",
-          "de": "To complain",
-          "esp": "To complain",
-          "it": "To complain"
+          "de": "Sich beschweren",
+          "esp": "quejarse",
+          "it": "Per lamentarsi",
+          "ko": "불평하다",
+          "ja": "苦情を言う",
+          "zh": "投诉",
+          "pt": "Para reclamar",
+          "tr": "Şikayet etmek",
+          "ru": "Жаловаться"
         },
         {
           "fr": "Pour comprendre et progresser",
           "en": "To understand and improve",
           "ar": "للفهم والتقدم",
-          "de": "To understand and improve",
-          "esp": "To understand and improve",
-          "it": "To understand and improve"
+          "de": "Um zu verstehen und zu verbessern",
+          "esp": "Para comprender y mejorar",
+          "it": "Per capire e migliorare",
+          "ko": "이해하고 개선하기 위해",
+          "ja": "理解して改善するために",
+          "zh": "去理解和改进",
+          "pt": "Para entender e melhorar",
+          "tr": "Anlamak ve geliştirmek için",
+          "ru": "Чтобы понять и улучшить"
         },
         {
           "fr": "Pour contester la décision",
           "en": "To contest the decision",
           "ar": "للاستئناف على القرار",
-          "de": "To contest the decision",
-          "esp": "To contest the decision",
-          "it": "To contest the decision"
+          "de": "Die Entscheidung anzufechten",
+          "esp": "Para impugnar la decisión",
+          "it": "Per impugnare la decisione",
+          "ko": "결정에 이의를 제기하려면",
+          "ja": "決定に異議を唱えるには",
+          "zh": "对决定提出异议",
+          "pt": "Para contestar a decisão",
+          "tr": "Karara itiraz etmek",
+          "ru": "Чтобы оспорить решение"
         }
       ],
       "correct": {
         "fr": "Pour comprendre et progresser",
         "en": "To understand and improve",
         "ar": "للفهم والتقدم",
-        "de": "To understand and improve",
-        "esp": "To understand and improve",
-        "it": "To understand and improve"
+        "de": "Um zu verstehen und zu verbessern",
+        "esp": "Para comprender y mejorar",
+        "it": "Per capire e migliorare",
+        "ko": "이해하고 개선하기 위해",
+        "ja": "理解して改善するために",
+        "zh": "去理解和改进",
+        "pt": "Para entender e melhorar",
+        "tr": "Anlamak ve geliştirmek için",
+        "ru": "Чтобы понять и улучшить"
       }
     },
     {
@@ -137,43 +227,73 @@
         "fr": "Une relance efficace se fait :",
         "en": "An effective follow-up is done:",
         "ar": "المتابعة الفعّالة تتم:",
-        "de": "An effective follow-up is done:",
-        "esp": "An effective follow-up is done:",
-        "it": "An effective follow-up is done:"
+        "de": "Eine wirksame Nachbereitung erfolgt:",
+        "esp": "Se realiza un seguimiento efectivo:",
+        "it": "Viene effettuato un follow-up efficace:",
+        "ko": "효과적인 후속 조치가 수행됩니다.",
+        "ja": "効果的なフォローアップが行われます。",
+        "zh": "有效的后续行动已完成：",
+        "pt": "Um acompanhamento eficaz é feito:",
+        "tr": "Etkili bir takip yapılır:",
+        "ru": "Эффективное наблюдение осуществляется:"
       },
       "options": [
         {
           "fr": "Immédiatement plusieurs fois par jour",
           "en": "Immediately several times a day",
           "ar": "فورًا عدة مرات في اليوم",
-          "de": "Immediately several times a day",
-          "esp": "Immediately several times a day",
-          "it": "Immediately several times a day"
+          "de": "Sofort mehrmals täglich",
+          "esp": "Inmediatamente varias veces al día.",
+          "it": "Immediatamente più volte al giorno",
+          "ko": "즉시 하루에 여러 번",
+          "ja": "すぐに一日に数回",
+          "zh": "一天立即数次",
+          "pt": "Imediatamente várias vezes ao dia",
+          "tr": "Hemen günde birkaç kez",
+          "ru": "Сразу несколько раз в день"
         },
         {
           "fr": "Après un délai poli (ex. 7–10 jours) et de façon concise",
           "en": "After a polite delay (e.g., 7–10 days) and concisely",
           "ar": "بعد مهلة مؤدبة (مثل 7-10 أيام) وبشكل موجز",
-          "de": "After a polite delay (e.g., 7–10 days) and concisely",
-          "esp": "After a polite delay (e.g., 7–10 days) and concisely",
-          "it": "After a polite delay (e.g., 7–10 days) and concisely"
+          "de": "Nach einer höflichen Verzögerung (z. B. 7–10 Tage) und prägnant",
+          "esp": "Después de un retraso cortés (por ejemplo, de 7 a 10 días) y de manera concisa",
+          "it": "Dopo un educato ritardo (ad esempio, 7-10 giorni) e in modo conciso",
+          "ko": "정중한 지연(예: 7~10일) 후 간결하게",
+          "ja": "丁寧に遅らせた後（例: 7 ～ 10 日）、簡潔に",
+          "zh": "经过礼貌的延迟（例如 7-10 天）并简洁地",
+          "pt": "Após um atraso educado (por exemplo, 7 a 10 dias) e de forma concisa",
+          "tr": "Kibar bir gecikmeden sonra (örneğin 7-10 gün) ve kısaca",
+          "ru": "После вежливой задержки (например, 7–10 дней) и кратко"
         },
         {
           "fr": "Sans objet ni message",
           "en": "Without subject or message",
           "ar": "بدون موضوع أو رسالة",
-          "de": "Without subject or message",
-          "esp": "Without subject or message",
-          "it": "Without subject or message"
+          "de": "Ohne Betreff oder Nachricht",
+          "esp": "Sin asunto ni mensaje",
+          "it": "Senza oggetto né messaggio",
+          "ko": "제목이나 메시지 없이",
+          "ja": "件名もメッセージもなし",
+          "zh": "无主题或消息",
+          "pt": "Sem assunto ou mensagem",
+          "tr": "Konu veya mesaj olmadan",
+          "ru": "Без темы и сообщения"
         }
       ],
       "correct": {
         "fr": "Après un délai poli (ex. 7–10 jours) et de façon concise",
         "en": "After a polite delay (e.g., 7–10 days) and concisely",
         "ar": "بعد مهلة مؤدبة (مثل 7-10 أيام) وبشكل موجز",
-        "de": "After a polite delay (e.g., 7–10 days) and concisely",
-        "esp": "After a polite delay (e.g., 7–10 days) and concisely",
-        "it": "After a polite delay (e.g., 7–10 days) and concisely"
+        "de": "Nach einer höflichen Verzögerung (z. B. 7–10 Tage) und prägnant",
+        "esp": "Después de un retraso cortés (por ejemplo, de 7 a 10 días) y de manera concisa",
+        "it": "Dopo un educato ritardo (ad esempio, 7-10 giorni) e in modo conciso",
+        "ko": "정중한 지연(예: 7~10일) 후 간결하게",
+        "ja": "丁寧に遅らせた後（例: 7 ～ 10 日）、簡潔に",
+        "zh": "经过礼貌的延迟（例如 7-10 天）并简洁地",
+        "pt": "Após um atraso educado (por exemplo, 7 a 10 dias) e de forma concisa",
+        "tr": "Kibar bir gecikmeden sonra (örneğin 7-10 gün) ve kısaca",
+        "ru": "После вежливой задержки (например, 7–10 дней) и кратко"
       }
     },
     {
@@ -181,43 +301,73 @@
         "fr": "Comment se remettre d’un refus de manière constructive ?",
         "en": "How to recover from a rejection constructively?",
         "ar": "كيف تتعافى من الرفض بطريقة بناءة؟",
-        "de": "How to recover from a rejection constructively?",
-        "esp": "How to recover from a rejection constructively?",
-        "it": "How to recover from a rejection constructively?"
+        "de": "Wie kann man sich konstruktiv von einer Ablehnung erholen?",
+        "esp": "¿Cómo recuperarse de un rechazo de manera constructiva?",
+        "it": "Come riprendersi da un rifiuto in modo costruttivo?",
+        "ko": "거절로부터 건설적으로 회복하는 방법은 무엇입니까?",
+        "ja": "拒絶から建設的に立ち直るにはどうすればよいでしょうか?",
+        "zh": "如何建设性地从拒绝中恢复过来？",
+        "pt": "Como se recuperar de uma rejeição de forma construtiva?",
+        "tr": "Reddedilmekten yapıcı bir şekilde nasıl kurtuluruz?",
+        "ru": "Как конструктивно пережить отказ?"
       },
       "options": [
         {
           "fr": "Laisser la situation te définir",
           "en": "Let the situation define you",
           "ar": "دع الوضع يحددك",
-          "de": "Let the situation define you",
-          "esp": "Let the situation define you",
-          "it": "Let the situation define you"
+          "de": "Lassen Sie sich von der Situation definieren",
+          "esp": "Deja que la situación te defina",
+          "it": "Lascia che la situazione ti definisca",
+          "ko": "상황이 당신을 정의하게 하라",
+          "ja": "状況に応じて自分を定義しましょう",
+          "zh": "让情况来定义你",
+          "pt": "Deixe a situação definir você",
+          "tr": "Durumun sizi tanımlamasına izin verin",
+          "ru": "Пусть ситуация определяет вас"
         },
         {
           "fr": "Prendre du recul, analyser et améliorer",
           "en": "Take a step back, analyze and improve",
           "ar": "التراجع، التحليل والتحسين",
-          "de": "Take a step back, analyze and improve",
-          "esp": "Take a step back, analyze and improve",
-          "it": "Take a step back, analyze and improve"
+          "de": "Machen Sie einen Schritt zurück, analysieren und verbessern Sie sich",
+          "esp": "Da un paso atrás, analiza y mejora",
+          "it": "Fai un passo indietro, analizza e migliora",
+          "ko": "한발 물러서서 분석하고 개선하세요",
+          "ja": "一歩下がって分析し、改善する",
+          "zh": "退一步，分析并改进",
+          "pt": "Dê um passo para trás, analise e melhore",
+          "tr": "Bir adım geri atın, analiz edin ve geliştirin",
+          "ru": "Сделайте шаг назад, проанализируйте и улучшите"
         },
         {
           "fr": "Abandonner définitivement",
           "en": "Give up permanently",
           "ar": "الاستسلام نهائيًا",
-          "de": "Give up permanently",
-          "esp": "Give up permanently",
-          "it": "Give up permanently"
+          "de": "Gib dauerhaft auf",
+          "esp": "Renunciar permanentemente",
+          "it": "Arrendersi definitivamente",
+          "ko": "영구적으로 포기하다",
+          "ja": "永久に諦める",
+          "zh": "永久放弃",
+          "pt": "Desista permanentemente",
+          "tr": "Kalıcı olarak vazgeç",
+          "ru": "Откажитесь навсегда"
         }
       ],
       "correct": {
         "fr": "Prendre du recul, analyser et améliorer",
         "en": "Take a step back, analyze and improve",
         "ar": "التراجع، التحليل والتحسين",
-        "de": "Take a step back, analyze and improve",
-        "esp": "Take a step back, analyze and improve",
-        "it": "Take a step back, analyze and improve"
+        "de": "Machen Sie einen Schritt zurück, analysieren und verbessern Sie sich",
+        "esp": "Da un paso atrás, analiza y mejora",
+        "it": "Fai un passo indietro, analizza e migliora",
+        "ko": "한발 물러서서 분석하고 개선하세요",
+        "ja": "一歩下がって分析し、改善する",
+        "zh": "退一步，分析并改进",
+        "pt": "Dê um passo para trás, analise e melhore",
+        "tr": "Bir adım geri atın, analiz edin ve geliştirin",
+        "ru": "Сделайте шаг назад, проанализируйте и улучшите"
       }
     },
     {
@@ -225,43 +375,73 @@
         "fr": "Quel comportement favorise la confiance en soi ?",
         "en": "Which behavior promotes self-confidence?",
         "ar": "أي سلوك يعزز الثقة بالنفس؟",
-        "de": "Which behavior promotes self-confidence?",
-        "esp": "Which behavior promotes self-confidence?",
-        "it": "Which behavior promotes self-confidence?"
+        "de": "Welches Verhalten fördert das Selbstvertrauen?",
+        "esp": "¿Qué comportamiento promueve la confianza en uno mismo?",
+        "it": "Quale comportamento promuove la fiducia in se stessi?",
+        "ko": "어떤 행동이 자신감을 높여줍니까?",
+        "ja": "どの行動が自信を促進しますか?",
+        "zh": "哪种行为可以增强自信？",
+        "pt": "Qual comportamento promove autoconfiança?",
+        "tr": "Hangi davranış özgüveni artırır?",
+        "ru": "Какое поведение способствует уверенности в себе?"
       },
       "options": [
         {
           "fr": "Critiquer constamment ses actions",
           "en": "Constantly criticize your actions",
           "ar": "انتقاد تصرفاتك باستمرار",
-          "de": "Constantly criticize your actions",
-          "esp": "Constantly criticize your actions",
-          "it": "Constantly criticize your actions"
+          "de": "Kritisieren Sie ständig Ihre Handlungen",
+          "esp": "Critica constantemente tus acciones.",
+          "it": "Critica costantemente le tue azioni",
+          "ko": "자신의 행동을 끊임없이 비판하라",
+          "ja": "自分の行動を常に批判する",
+          "zh": "不断批评你的行为",
+          "pt": "Critique constantemente suas ações",
+          "tr": "Eylemlerinizi sürekli eleştirin",
+          "ru": "Постоянно критикуйте свои действия"
         },
         {
           "fr": "Reconnaître ses forces et travailler ses axes d’amélioration",
           "en": "Acknowledge your strengths and work on improvement areas",
           "ar": "الاعتراف بنقاط قوتك والعمل على مجالات التحسين",
-          "de": "Acknowledge your strengths and work on improvement areas",
-          "esp": "Acknowledge your strengths and work on improvement areas",
-          "it": "Acknowledge your strengths and work on improvement areas"
+          "de": "Erkennen Sie Ihre Stärken an und arbeiten Sie an Verbesserungsbereichen",
+          "esp": "Reconoce tus fortalezas y trabaja en áreas de mejora.",
+          "it": "Riconosci i tuoi punti di forza e lavora sulle aree di miglioramento",
+          "ko": "자신의 강점을 인정하고 개선 영역을 위해 노력하세요.",
+          "ja": "自分の強みを認識し、改善点に取り組む",
+          "zh": "承认自己的优势并致力于改进领域",
+          "pt": "Reconheça seus pontos fortes e trabalhe em áreas de melhoria",
+          "tr": "Güçlü yönlerinizin farkına varın ve iyileştirme alanları üzerinde çalışın",
+          "ru": "Признайте свои сильные стороны и работайте над областями улучшения."
         },
         {
           "fr": "Se comparer sans cesse",
           "en": "Constantly compare yourself",
           "ar": "مقارنة نفسك باستمرار",
-          "de": "Constantly compare yourself",
-          "esp": "Constantly compare yourself",
-          "it": "Constantly compare yourself"
+          "de": "Vergleichen Sie sich ständig",
+          "esp": "Compárate constantemente",
+          "it": "Confrontati costantemente",
+          "ko": "끊임없이 자신을 비교하라",
+          "ja": "常に自分と比較する",
+          "zh": "不断比较自己",
+          "pt": "Compare-se constantemente",
+          "tr": "Kendinizi sürekli karşılaştırın",
+          "ru": "Постоянно сравнивайте себя"
         }
       ],
       "correct": {
         "fr": "Reconnaître ses forces et travailler ses axes d’amélioration",
         "en": "Acknowledge your strengths and work on improvement areas",
         "ar": "الاعتراف بنقاط قوتك والعمل على مجالات التحسين",
-        "de": "Acknowledge your strengths and work on improvement areas",
-        "esp": "Acknowledge your strengths and work on improvement areas",
-        "it": "Acknowledge your strengths and work on improvement areas"
+        "de": "Erkennen Sie Ihre Stärken an und arbeiten Sie an Verbesserungsbereichen",
+        "esp": "Reconoce tus fortalezas y trabaja en áreas de mejora.",
+        "it": "Riconosci i tuoi punti di forza e lavora sulle aree di miglioramento",
+        "ko": "자신의 강점을 인정하고 개선 영역을 위해 노력하세요.",
+        "ja": "自分の強みを認識し、改善点に取り組む",
+        "zh": "承认自己的优势并致力于改进领域",
+        "pt": "Reconheça seus pontos fortes e trabalhe em áreas de melhoria",
+        "tr": "Güçlü yönlerinizin farkına varın ve iyileştirme alanları üzerinde çalışın",
+        "ru": "Признайте свои сильные стороны и работайте над областями улучшения."
       }
     },
     {
@@ -269,43 +449,73 @@
         "fr": "Pourquoi garder une attitude positive dans la recherche d’emploi ?",
         "en": "Why keep a positive attitude in job search?",
         "ar": "لماذا تحافظ على موقف إيجابي أثناء البحث عن عمل؟",
-        "de": "Why keep a positive attitude in job search?",
-        "esp": "Why keep a positive attitude in job search?",
-        "it": "Why keep a positive attitude in job search?"
+        "de": "Warum bei der Jobsuche eine positive Einstellung bewahren?",
+        "esp": "¿Por qué mantener una actitud positiva en la búsqueda de empleo?",
+        "it": "Perché mantenere un atteggiamento positivo nella ricerca di lavoro?",
+        "ko": "구직 활동에서 긍정적인 태도를 유지하는 이유는 무엇입니까?",
+        "ja": "就職活動において前向きな姿勢を保つのはなぜでしょうか?",
+        "zh": "为什么在求职时保持积极的态度？",
+        "pt": "Por que manter uma atitude positiva na procura de emprego?",
+        "tr": "İş ararken neden olumlu bir tutum sergilemelisiniz?",
+        "ru": "Зачем сохранять позитивный настрой при поиске работы?"
       },
       "options": [
         {
           "fr": "Cela ne change rien",
           "en": "It changes nothing",
           "ar": "لا يغير شيئًا",
-          "de": "It changes nothing",
-          "esp": "It changes nothing",
-          "it": "It changes nothing"
+          "de": "Es ändert nichts",
+          "esp": "no cambia nada",
+          "it": "Non cambia nulla",
+          "ko": "아무것도 바뀌지 않아",
+          "ja": "何も変わりません",
+          "zh": "它什么也改变不了",
+          "pt": "Isso não muda nada",
+          "tr": "Hiçbir şeyi değiştirmez",
+          "ru": "Это ничего не меняет"
         },
         {
           "fr": "Cela maintient la motivation et l’énergie dans la recherche",
           "en": "It keeps motivation and energy in the search",
           "ar": "يحافظ على الحافز والطاقة أثناء البحث",
-          "de": "It keeps motivation and energy in the search",
-          "esp": "It keeps motivation and energy in the search",
-          "it": "It keeps motivation and energy in the search"
+          "de": "Es hält Motivation und Energie bei der Suche",
+          "esp": "Mantiene la motivación y la energía en la búsqueda.",
+          "it": "Mantiene la motivazione e l'energia nella ricerca",
+          "ko": "검색에 동기와 에너지를 유지합니다.",
+          "ja": "検索におけるモチベーションとエネルギーを維持します",
+          "zh": "它保持搜索的动力和能量",
+          "pt": "Mantém motivação e energia na busca",
+          "tr": "Aramada motivasyonu ve enerjiyi korur",
+          "ru": "Сохраняет мотивацию и энергию в поиске"
         },
         {
           "fr": "Pour donner de faux espoirs",
           "en": "To give false hopes",
           "ar": "لمنح آمالًا زائفة",
-          "de": "To give false hopes",
-          "esp": "To give false hopes",
-          "it": "To give false hopes"
+          "de": "Falsche Hoffnungen wecken",
+          "esp": "Para dar falsas esperanzas",
+          "it": "Per dare false speranze",
+          "ko": "거짓 희망을 주려고",
+          "ja": "誤った希望を与えること",
+          "zh": "给予虚假的希望",
+          "pt": "Para dar falsas esperanças",
+          "tr": "Yanlış umutlar vermek",
+          "ru": "Чтобы дать ложные надежды"
         }
       ],
       "correct": {
         "fr": "Cela maintient la motivation et l’énergie dans la recherche",
         "en": "It keeps motivation and energy in the search",
         "ar": "يحافظ على الحافز والطاقة أثناء البحث",
-        "de": "It keeps motivation and energy in the search",
-        "esp": "It keeps motivation and energy in the search",
-        "it": "It keeps motivation and energy in the search"
+        "de": "Es hält Motivation und Energie bei der Suche",
+        "esp": "Mantiene la motivación y la energía en la búsqueda.",
+        "it": "Mantiene la motivazione e l'energia nella ricerca",
+        "ko": "검색에 동기와 에너지를 유지합니다.",
+        "ja": "検索におけるモチベーションとエネルギーを維持します",
+        "zh": "它保持搜索的动力和能量",
+        "pt": "Mantém motivação e energia na busca",
+        "tr": "Aramada motivasyonu ve enerjiyi korur",
+        "ru": "Сохраняет мотивацию и энергию в поиске"
       }
     },
     {
@@ -313,43 +523,73 @@
         "fr": "À quoi sert une auto-évaluation après un entretien ?",
         "en": "What is the purpose of a self-evaluation after an interview?",
         "ar": "ما الغرض من التقييم الذاتي بعد المقابلة؟",
-        "de": "What is the purpose of a self-evaluation after an interview?",
-        "esp": "What is the purpose of a self-evaluation after an interview?",
-        "it": "What is the purpose of a self-evaluation after an interview?"
+        "de": "Was ist der Zweck einer Selbstevaluation nach einem Vorstellungsgespräch?",
+        "esp": "¿Cuál es el propósito de una autoevaluación después de una entrevista?",
+        "it": "Qual è lo scopo di un'autovalutazione dopo un colloquio?",
+        "ko": "면접 후 자기평가의 목적은 무엇인가요?",
+        "ja": "面接後の自己評価の目的は何ですか?",
+        "zh": "面试后自我评价的目的是什么？",
+        "pt": "Qual é o propósito de uma autoavaliação após uma entrevista?",
+        "tr": "Bir görüşme sonrasında öz değerlendirmenin amacı nedir?",
+        "ru": "Какова цель самооценки после собеседования?"
       },
       "options": [
         {
           "fr": "À se juger sévèrement",
           "en": "To judge yourself harshly",
           "ar": "للحكم على نفسك بقسوة",
-          "de": "To judge yourself harshly",
-          "esp": "To judge yourself harshly",
-          "it": "To judge yourself harshly"
+          "de": "Sich selbst hart beurteilen",
+          "esp": "Juzgarte a ti mismo con dureza",
+          "it": "Giudicarti severamente",
+          "ko": "자신을 가혹하게 판단하다",
+          "ja": "自分を厳しく判断すること",
+          "zh": "严厉地评判自己",
+          "pt": "Para se julgar duramente",
+          "tr": "Kendini sert bir şekilde yargılamak",
+          "ru": "Судить себя строго"
         },
         {
           "fr": "À noter ce qui a marché et ce qu’il faut améliorer",
           "en": "To note what worked and what needs improvement",
           "ar": "لتدوين ما نجح وما يحتاج إلى تحسين",
-          "de": "To note what worked and what needs improvement",
-          "esp": "To note what worked and what needs improvement",
-          "it": "To note what worked and what needs improvement"
+          "de": "Feststellen, was funktioniert hat und was verbessert werden muss",
+          "esp": "Para notar qué funcionó y qué necesita mejorar.",
+          "it": "Per notare cosa ha funzionato e cosa necessita di miglioramenti",
+          "ko": "효과가 있었던 점과 개선이 필요한 점을 기록하려면",
+          "ja": "何がうまくいき、何が改善の必要があるかを記録する",
+          "zh": "记录哪些有效以及哪些需要改进",
+          "pt": "Para observar o que funcionou e o que precisa ser melhorado",
+          "tr": "Neyin işe yaradığını ve neyin iyileştirilmesi gerektiğini not etmek",
+          "ru": "Отмечать, что сработало, а что нуждается в улучшении"
         },
         {
           "fr": "À inventer des excuses",
           "en": "To invent excuses",
           "ar": "للاختراع أعذار",
-          "de": "To invent excuses",
-          "esp": "To invent excuses",
-          "it": "To invent excuses"
+          "de": "Ausreden erfinden",
+          "esp": "Para inventar excusas",
+          "it": "Inventare scuse",
+          "ko": "변명을 꾸며내려고",
+          "ja": "言い訳をでっち上げる",
+          "zh": "发明借口",
+          "pt": "Para inventar desculpas",
+          "tr": "Bahaneler icat etmek",
+          "ru": "Придумывать оправдания"
         }
       ],
       "correct": {
         "fr": "À noter ce qui a marché et ce qu’il faut améliorer",
         "en": "To note what worked and what needs improvement",
         "ar": "لتدوين ما نجح وما يحتاج إلى تحسين",
-        "de": "To note what worked and what needs improvement",
-        "esp": "To note what worked and what needs improvement",
-        "it": "To note what worked and what needs improvement"
+        "de": "Feststellen, was funktioniert hat und was verbessert werden muss",
+        "esp": "Para notar qué funcionó y qué necesita mejorar.",
+        "it": "Per notare cosa ha funzionato e cosa necessita di miglioramenti",
+        "ko": "효과가 있었던 점과 개선이 필요한 점을 기록하려면",
+        "ja": "何がうまくいき、何が改善の必要があるかを記録する",
+        "zh": "记录哪些有效以及哪些需要改进",
+        "pt": "Para observar o que funcionou e o que precisa ser melhorado",
+        "tr": "Neyin işe yaradığını ve neyin iyileştirilmesi gerektiğini not etmek",
+        "ru": "Отмечать, что сработало, а что нуждается в улучшении"
       }
     },
     {
@@ -357,43 +597,73 @@
         "fr": "Quel ton utiliser lors d’une relance par mail ?",
         "en": "What tone to use when following up by email?",
         "ar": "ما النبرة التي يجب استخدامها عند المتابعة عبر البريد الإلكتروني؟",
-        "de": "What tone to use when following up by email?",
-        "esp": "What tone to use when following up by email?",
-        "it": "What tone to use when following up by email?"
+        "de": "Welchen Ton sollte man beim Nachfassen per E-Mail verwenden?",
+        "esp": "¿Qué tono utilizar al realizar un seguimiento por correo electrónico?",
+        "it": "Quale tono usare quando si risponde via e-mail?",
+        "ko": "이메일로 후속 조치를 취할 때 어떤 어조를 사용해야 합니까?",
+        "ja": "電子メールでフォローアップするときはどのようなトーンを使用すればよいですか?",
+        "zh": "通过电子邮件跟进时应使用什么语气？",
+        "pt": "Que tom usar ao fazer o acompanhamento por e-mail?",
+        "tr": "E-postayla takip yaparken hangi ton kullanılmalı?",
+        "ru": "Какой тон использовать при ответе по электронной почте?"
       },
       "options": [
         {
           "fr": "Accusateur",
           "en": "Accusatory",
           "ar": "متهجم",
-          "de": "Accusatory",
-          "esp": "Accusatory",
-          "it": "Accusatory"
+          "de": "Anklagend",
+          "esp": "Acusatorio",
+          "it": "Accusatore",
+          "ko": "고발자",
+          "ja": "告発的",
+          "zh": "指责性的",
+          "pt": "Acusatório",
+          "tr": "Suçlayıcı",
+          "ru": "обвинительный"
         },
         {
           "fr": "Poli, bref et rappel du point clé",
           "en": "Polite, brief and reminder of the key point",
           "ar": "مؤدب، موجز وتذكير بالنقطة الأساسية",
-          "de": "Polite, brief and reminder of the key point",
-          "esp": "Polite, brief and reminder of the key point",
-          "it": "Polite, brief and reminder of the key point"
+          "de": "Höflich, kurz und Erinnerung an den Kernpunkt",
+          "esp": "Cortés, breve y recordatorio del punto clave.",
+          "it": "Educato, breve e che ricorda il punto chiave",
+          "ko": "정중하고 간결하며 요점을 상기시켜줍니다.",
+          "ja": "丁寧、簡潔、重要なポイントを思い出させる",
+          "zh": "礼貌、简短并提醒重点",
+          "pt": "Educado, breve e lembrando o ponto principal",
+          "tr": "Kibar, kısa ve önemli noktanın hatırlatıcısı",
+          "ru": "Вежливо, кратко и с напоминанием о ключевом моменте"
         },
         {
           "fr": "Très familier",
           "en": "Very familiar",
           "ar": "ودي جدًا",
-          "de": "Very familiar",
-          "esp": "Very familiar",
-          "it": "Very familiar"
+          "de": "Sehr vertraut",
+          "esp": "muy familiar",
+          "it": "Molto familiare",
+          "ko": "매우 친숙함",
+          "ja": "とても馴染みのある",
+          "zh": "很熟悉",
+          "pt": "Muito familiar",
+          "tr": "Çok tanıdık",
+          "ru": "Очень знакомо"
         }
       ],
       "correct": {
         "fr": "Poli, bref et rappel du point clé",
         "en": "Polite, brief and reminder of the key point",
         "ar": "مؤدب، موجز وتذكير بالنقطة الأساسية",
-        "de": "Polite, brief and reminder of the key point",
-        "esp": "Polite, brief and reminder of the key point",
-        "it": "Polite, brief and reminder of the key point"
+        "de": "Höflich, kurz und Erinnerung an den Kernpunkt",
+        "esp": "Cortés, breve y recordatorio del punto clave.",
+        "it": "Educato, breve e che ricorda il punto chiave",
+        "ko": "정중하고 간결하며 요점을 상기시켜줍니다.",
+        "ja": "丁寧、簡潔、重要なポイントを思い出させる",
+        "zh": "礼貌、简短并提醒重点",
+        "pt": "Educado, breve e lembrando o ponto principal",
+        "tr": "Kibar, kısa ve önemli noktanın hatırlatıcısı",
+        "ru": "Вежливо, кратко и с напоминанием о ключевом моменте"
       }
     },
     {
@@ -401,43 +671,73 @@
         "fr": "Pourquoi conserver les contacts professionnels après un entretien ?",
         "en": "Why keep professional contacts after an interview?",
         "ar": "لماذا تحتفظ بالاتصالات المهنية بعد المقابلة؟",
-        "de": "Why keep professional contacts after an interview?",
-        "esp": "Why keep professional contacts after an interview?",
-        "it": "Why keep professional contacts after an interview?"
+        "de": "Warum nach einem Vorstellungsgespräch berufliche Kontakte aufrechterhalten?",
+        "esp": "¿Por qué mantener contactos profesionales después de una entrevista?",
+        "it": "Perché mantenere i contatti professionali dopo un colloquio?",
+        "ko": "인터뷰 후에도 전문적인 연락을 유지하는 이유는 무엇입니까?",
+        "ja": "面接後も専門的な連絡先を維持するのはなぜでしょうか?",
+        "zh": "为什么面试后要保持专业联系？",
+        "pt": "Por que manter contatos profissionais após uma entrevista?",
+        "tr": "Bir röportajdan sonra neden profesyonel bağlantıları sürdürmelisiniz?",
+        "ru": "Зачем сохранять профессиональные контакты после собеседования?"
       },
       "options": [
         {
           "fr": "Ils n’ont aucune valeur",
           "en": "They have no value",
           "ar": "ليس لديهم قيمة",
-          "de": "They have no value",
-          "esp": "They have no value",
-          "it": "They have no value"
+          "de": "Sie haben keinen Wert",
+          "esp": "no tienen valor",
+          "it": "Non hanno valore",
+          "ko": "그들은 가치가 없습니다",
+          "ja": "それらには何の価値もありません",
+          "zh": "它们没有价值",
+          "pt": "Eles não têm valor",
+          "tr": "Onların hiçbir değeri yok",
+          "ru": "Они не имеют никакой ценности"
         },
         {
           "fr": "Ils peuvent devenir des sources d’opportunités futures",
           "en": "They can become sources of future opportunities",
           "ar": "يمكن أن تصبح مصادر لفرص مستقبلية",
-          "de": "They can become sources of future opportunities",
-          "esp": "They can become sources of future opportunities",
-          "it": "They can become sources of future opportunities"
+          "de": "Sie können zu Quellen zukünftiger Chancen werden",
+          "esp": "Pueden convertirse en fuentes de oportunidades futuras.",
+          "it": "Possono diventare fonti di opportunità future",
+          "ko": "미래 기회의 원천이 될 수 있습니다",
+          "ja": "それらは将来の機会の源となる可能性があります",
+          "zh": "他们可以成为未来机会的来源",
+          "pt": "Eles podem se tornar fontes de oportunidades futuras",
+          "tr": "Gelecekteki fırsatların kaynağı olabilirler",
+          "ru": "Они могут стать источниками будущих возможностей"
         },
         {
           "fr": "Pour envoyer des messages non sollicités",
           "en": "To send unsolicited messages",
           "ar": "لإرسال رسائل غير مرغوب فيها",
-          "de": "To send unsolicited messages",
-          "esp": "To send unsolicited messages",
-          "it": "To send unsolicited messages"
+          "de": "Um unerwünschte Nachrichten zu versenden",
+          "esp": "Para enviar mensajes no solicitados",
+          "it": "Per inviare messaggi non richiesti",
+          "ko": "원치 않는 메시지를 보내려면",
+          "ja": "未承諾メッセージを送信するには",
+          "zh": "发送未经请求的消息",
+          "pt": "Para enviar mensagens não solicitadas",
+          "tr": "İstenmeyen mesajlar göndermek için",
+          "ru": "Для отправки нежелательных сообщений"
         }
       ],
       "correct": {
         "fr": "Ils peuvent devenir des sources d’opportunités futures",
         "en": "They can become sources of future opportunities",
         "ar": "يمكن أن تصبح مصادر لفرص مستقبلية",
-        "de": "They can become sources of future opportunities",
-        "esp": "They can become sources of future opportunities",
-        "it": "They can become sources of future opportunities"
+        "de": "Sie können zu Quellen zukünftiger Chancen werden",
+        "esp": "Pueden convertirse en fuentes de oportunidades futuras.",
+        "it": "Possono diventare fonti di opportunità future",
+        "ko": "미래 기회의 원천이 될 수 있습니다",
+        "ja": "それらは将来の機会の源となる可能性があります",
+        "zh": "他们可以成为未来机会的来源",
+        "pt": "Eles podem se tornar fontes de oportunidades futuras",
+        "tr": "Gelecekteki fırsatların kaynağı olabilirler",
+        "ru": "Они могут стать источниками будущих возможностей"
       }
     },
     {
@@ -445,43 +745,73 @@
         "fr": "Quelle phrase est appropriée dans un mail de remerciement ?",
         "en": "Which phrase is appropriate in a thank-you email?",
         "ar": "أي عبارة مناسبة في رسالة شكر؟",
-        "de": "Which phrase is appropriate in a thank-you email?",
-        "esp": "Which phrase is appropriate in a thank-you email?",
-        "it": "Which phrase is appropriate in a thank-you email?"
+        "de": "Welcher Satz passt in eine Dankes-E-Mail?",
+        "esp": "¿Qué frase es apropiada en un correo electrónico de agradecimiento?",
+        "it": "Quale frase è appropriata in un'e-mail di ringraziamento?",
+        "ko": "감사 이메일에 어떤 문구가 적절합니까?",
+        "ja": "お礼メールに適切なフレーズはどれでしょうか?",
+        "zh": "哪句话适合在感谢电子邮件中使用？",
+        "pt": "Qual frase é apropriada em um e-mail de agradecimento?",
+        "tr": "Bir teşekkür e-postasında hangi ifade uygundur?",
+        "ru": "Какая фраза уместна в благодарственном письме?"
       },
       "options": [
         {
           "fr": "Merci pour votre temps, j’ai apprécié cet échange.",
           "en": "Thank you for your time, I appreciated this conversation.",
           "ar": "شكرًا لوقتك، لقد سرّت بهذا الحوار.",
-          "de": "Thank you for your time, I appreciated this conversation.",
-          "esp": "Thank you for your time, I appreciated this conversation.",
-          "it": "Thank you for your time, I appreciated this conversation."
+          "de": "Vielen Dank für Ihre Zeit, ich habe dieses Gespräch sehr geschätzt.",
+          "esp": "Gracias por su tiempo, aprecié esta conversación.",
+          "it": "Grazie per il tuo tempo, ho apprezzato questa conversazione.",
+          "ko": "시간 내 주셔서 감사합니다. 이 대화에 감사드립니다.",
+          "ja": "お時間をいただきありがとうございます。この会話に感謝いたします。",
+          "zh": "感谢您抽出时间，我很欣赏这次谈话。",
+          "pt": "Obrigado pelo seu tempo, gostei desta conversa.",
+          "tr": "Zaman ayırdığınız için teşekkür ederim, bu sohbeti takdir ettim.",
+          "ru": "Спасибо за ваше время, я ценю этот разговор."
         },
         {
           "fr": "Pourquoi ne m’avez-vous pas pris ?",
           "en": "Why didn't you hire me?",
           "ar": "لماذا لم توظفوني؟",
-          "de": "Why didn't you hire me?",
-          "esp": "Why didn't you hire me?",
-          "it": "Why didn't you hire me?"
+          "de": "Warum haben Sie mich nicht eingestellt?",
+          "esp": "¿Por qué no me contrataste?",
+          "it": "Perché non mi hai assunto?",
+          "ko": "왜 나를 고용하지 않았나요?",
+          "ja": "なぜ私を雇わなかったのですか？",
+          "zh": "你为什么不雇用我？",
+          "pt": "Por que você não me contratou?",
+          "tr": "Beni neden işe almadın?",
+          "ru": "Почему ты не нанял меня?"
         },
         {
           "fr": "Donnez-moi le poste svp",
           "en": "Give me the job please",
           "ar": "أعطني الوظيفة من فضلك",
-          "de": "Give me the job please",
-          "esp": "Give me the job please",
-          "it": "Give me the job please"
+          "de": "Geben Sie mir bitte den Job",
+          "esp": "Dame el trabajo por favor",
+          "it": "Dammi il lavoro, per favore",
+          "ko": "나에게 일자리를 주세요",
+          "ja": "私に仕事をください",
+          "zh": "请给我这份工作",
+          "pt": "Me dê o emprego, por favor",
+          "tr": "İşi bana ver lütfen",
+          "ru": "Дайте мне работу, пожалуйста"
         }
       ],
       "correct": {
         "fr": "Merci pour votre temps, j’ai apprécié cet échange.",
         "en": "Thank you for your time, I appreciated this conversation.",
         "ar": "شكرًا لوقتك، لقد سرّت بهذا الحوار.",
-        "de": "Thank you for your time, I appreciated this conversation.",
-        "esp": "Thank you for your time, I appreciated this conversation.",
-        "it": "Thank you for your time, I appreciated this conversation."
+        "de": "Vielen Dank für Ihre Zeit, ich habe dieses Gespräch sehr geschätzt.",
+        "esp": "Gracias por su tiempo, aprecié esta conversación.",
+        "it": "Grazie per il tuo tempo, ho apprezzato questa conversazione.",
+        "ko": "시간 내 주셔서 감사합니다. 이 대화에 감사드립니다.",
+        "ja": "お時間をいただきありがとうございます。この会話に感謝いたします。",
+        "zh": "感谢您抽出时间，我很欣赏这次谈话。",
+        "pt": "Obrigado pelo seu tempo, gostei desta conversa.",
+        "tr": "Zaman ayırdığınız için teşekkür ederim, bu sohbeti takdir ettim.",
+        "ru": "Спасибо за ваше время, я ценю этот разговор."
       }
     },
     {
@@ -489,43 +819,73 @@
         "fr": "Comment exprimer sa motivation sans paraître désespéré ?",
         "en": "How to express your motivation without seeming desperate?",
         "ar": "كيف تعبر عن حماسك دون أن تبدو يائسًا؟",
-        "de": "How to express your motivation without seeming desperate?",
-        "esp": "How to express your motivation without seeming desperate?",
-        "it": "How to express your motivation without seeming desperate?"
+        "de": "Wie können Sie Ihre Motivation zum Ausdruck bringen, ohne verzweifelt zu wirken?",
+        "esp": "¿Cómo expresar tu motivación sin parecer desesperado?",
+        "it": "Come esprimere la tua motivazione senza sembrare disperato?",
+        "ko": "절망스러워 보이지 않고 동기를 표현하는 방법은 무엇입니까?",
+        "ja": "絶望的に見えずにモチベーションを表現するにはどうすればよいでしょうか?",
+        "zh": "如何表达你的动力而又不显得绝望？",
+        "pt": "Como expressar sua motivação sem parecer desesperado?",
+        "tr": "Çaresiz görünmeden motivasyonunuzu nasıl ifade edersiniz?",
+        "ru": "Как выразить свою мотивацию, не выглядя отчаявшимся?"
       },
       "options": [
         {
           "fr": "Insister à tout prix",
           "en": "Insist at all costs",
           "ar": "الإصرار بأي ثمن",
-          "de": "Insist at all costs",
-          "esp": "Insist at all costs",
-          "it": "Insist at all costs"
+          "de": "Bestehen Sie um jeden Preis",
+          "esp": "Insistir a toda costa",
+          "it": "Insistere a tutti i costi",
+          "ko": "무슨 수를 써서라도 주장하라",
+          "ja": "何としても主張する",
+          "zh": "不惜一切代价坚持",
+          "pt": "Insista a todo custo",
+          "tr": "Ne pahasına olursa olsun ısrar edin",
+          "ru": "Настаивайте любой ценой"
         },
         {
           "fr": "Exprimer clairement ton intérêt et ce que tu peux apporter",
           "en": "Clearly express your interest and what you can bring",
           "ar": "التعبير بوضوح عن اهتمامك وما يمكنك تقديمه",
-          "de": "Clearly express your interest and what you can bring",
-          "esp": "Clearly express your interest and what you can bring",
-          "it": "Clearly express your interest and what you can bring"
+          "de": "Bringen Sie deutlich Ihr Interesse zum Ausdruck und was Sie mitbringen können",
+          "esp": "Expresa claramente tu interés y lo que puedes aportar.",
+          "it": "Esprimi chiaramente il tuo interesse e cosa puoi portare",
+          "ko": "귀하의 관심과 귀하가 가져올 수 있는 것을 명확하게 표현하십시오.",
+          "ja": "興味があることと持ち込めるものを明確に表現する",
+          "zh": "清楚地表达你的兴趣和你能带来什么",
+          "pt": "Expresse claramente seu interesse e o que você pode trazer",
+          "tr": "İlginizi ve neler getirebileceğinizi açıkça ifade edin",
+          "ru": "Четко выразите свой интерес и то, что вы можете принести"
         },
         {
           "fr": "Envoyer des messages agressifs",
           "en": "Send aggressive messages",
           "ar": "إرسال رسائل عدوانية",
-          "de": "Send aggressive messages",
-          "esp": "Send aggressive messages",
-          "it": "Send aggressive messages"
+          "de": "Senden Sie aggressive Nachrichten",
+          "esp": "Enviar mensajes agresivos",
+          "it": "Invia messaggi aggressivi",
+          "ko": "공격적인 메시지 보내기",
+          "ja": "攻撃的なメッセージを送信する",
+          "zh": "发送攻击性消息",
+          "pt": "Envie mensagens agressivas",
+          "tr": "Agresif mesajlar gönderin",
+          "ru": "Отправляйте агрессивные сообщения"
         }
       ],
       "correct": {
         "fr": "Exprimer clairement ton intérêt et ce que tu peux apporter",
         "en": "Clearly express your interest and what you can bring",
         "ar": "التعبير بوضوح عن اهتمامك وما يمكنك تقديمه",
-        "de": "Clearly express your interest and what you can bring",
-        "esp": "Clearly express your interest and what you can bring",
-        "it": "Clearly express your interest and what you can bring"
+        "de": "Bringen Sie deutlich Ihr Interesse zum Ausdruck und was Sie mitbringen können",
+        "esp": "Expresa claramente tu interés y lo que puedes aportar.",
+        "it": "Esprimi chiaramente il tuo interesse e cosa puoi portare",
+        "ko": "귀하의 관심과 귀하가 가져올 수 있는 것을 명확하게 표현하십시오.",
+        "ja": "興味があることと持ち込めるものを明確に表現する",
+        "zh": "清楚地表达你的兴趣和你能带来什么",
+        "pt": "Expresse claramente seu interesse e o que você pode trazer",
+        "tr": "İlginizi ve neler getirebileceğinizi açıkça ifade edin",
+        "ru": "Четко выразите свой интерес и то, что вы можете принести"
       }
     },
     {
@@ -533,43 +893,73 @@
         "fr": "Que faire si un recruteur propose un retour tardif ?",
         "en": "What to do if a recruiter proposes a late reply?",
         "ar": "ماذا تفعل إذا اقترح المجند ردًا متأخرًا؟",
-        "de": "What to do if a recruiter proposes a late reply?",
-        "esp": "What to do if a recruiter proposes a late reply?",
-        "it": "What to do if a recruiter proposes a late reply?"
+        "de": "Was tun, wenn ein Personalvermittler eine verspätete Antwort vorschlägt?",
+        "esp": "¿Qué hacer si un reclutador propone una respuesta tardía?",
+        "it": "Cosa fare se un recruiter propone una risposta tardiva?",
+        "ko": "채용 담당자가 답변을 늦게 제안하면 어떻게 해야 하나요?",
+        "ja": "採用担当者から返信が遅いと提案された場合はどうすればよいでしょうか?",
+        "zh": "如果招聘人员提出延迟回复该怎么办？",
+        "pt": "O que fazer se um recrutador propor uma resposta tardia?",
+        "tr": "Bir işe alım görevlisi geç yanıt vermeyi teklif ederse ne yapmalı?",
+        "ru": "Что делать, если рекрутер предлагает запоздалый ответ?"
       },
       "options": [
         {
           "fr": "Rester passif en attendant",
           "en": "Remain passive while waiting",
           "ar": "البقاء سلبيًا أثناء الانتظار",
-          "de": "Remain passive while waiting",
-          "esp": "Remain passive while waiting",
-          "it": "Remain passive while waiting"
+          "de": "Bleiben Sie beim Warten passiv",
+          "esp": "Permanecer pasivo mientras espera.",
+          "it": "Rimani passivo durante l'attesa",
+          "ko": "기다리는 동안 수동적인 자세를 유지하세요",
+          "ja": "待っている間は受け身でいてください",
+          "zh": "等待时保持被动",
+          "pt": "Permaneça passivo enquanto espera",
+          "tr": "Beklerken pasif kalın",
+          "ru": "Оставайтесь пассивными во время ожидания"
         },
         {
           "fr": "Relancer poliment à la date annoncée",
           "en": "Follow up politely on the announced date",
           "ar": "المتابعة بأدب في التاريخ المعلن",
-          "de": "Follow up politely on the announced date",
-          "esp": "Follow up politely on the announced date",
-          "it": "Follow up politely on the announced date"
+          "de": "Melden Sie sich zum angekündigten Termin höflich an",
+          "esp": "Haga un seguimiento cortés de la fecha anunciada.",
+          "it": "Seguire educatamente la data annunciata",
+          "ko": "발표된 날짜에 정중하게 후속 조치를 취하세요.",
+          "ja": "発表された日付に丁寧にフォローアップする",
+          "zh": "礼貌地跟进宣布的日期",
+          "pt": "Acompanhe educadamente a data anunciada",
+          "tr": "Açıklanan tarihte kibarca takip edin",
+          "ru": "Вежливо ответьте в объявленную дату"
         },
         {
           "fr": "Harceler le recruteur",
           "en": "Harass the recruiter",
           "ar": "مضايقة المجند",
-          "de": "Harass the recruiter",
-          "esp": "Harass the recruiter",
-          "it": "Harass the recruiter"
+          "de": "Belästigen Sie den Personalvermittler",
+          "esp": "Acosar al reclutador",
+          "it": "Molestare il reclutatore",
+          "ko": "채용 담당자를 괴롭힌다",
+          "ja": "採用担当者に嫌がらせをする",
+          "zh": "骚扰招聘人员",
+          "pt": "Assediar o recrutador",
+          "tr": "İşvereni taciz etmek",
+          "ru": "Преследовать рекрутера"
         }
       ],
       "correct": {
         "fr": "Relancer poliment à la date annoncée",
         "en": "Follow up politely on the announced date",
         "ar": "المتابعة بأدب في التاريخ المعلن",
-        "de": "Follow up politely on the announced date",
-        "esp": "Follow up politely on the announced date",
-        "it": "Follow up politely on the announced date"
+        "de": "Melden Sie sich zum angekündigten Termin höflich an",
+        "esp": "Haga un seguimiento cortés de la fecha anunciada.",
+        "it": "Seguire educatamente la data annunciata",
+        "ko": "발표된 날짜에 정중하게 후속 조치를 취하세요.",
+        "ja": "発表された日付に丁寧にフォローアップする",
+        "zh": "礼貌地跟进宣布的日期",
+        "pt": "Acompanhe educadamente a data anunciada",
+        "tr": "Açıklanan tarihte kibarca takip edin",
+        "ru": "Вежливо ответьте в объявленную дату"
       }
     },
     {
@@ -577,43 +967,73 @@
         "fr": "Pourquoi célébrer les petites victoires pendant la recherche ?",
         "en": "Why celebrate small victories during the search?",
         "ar": "لماذا نحتفل بالانتصارات الصغيرة أثناء البحث؟",
-        "de": "Why celebrate small victories during the search?",
-        "esp": "Why celebrate small victories during the search?",
-        "it": "Why celebrate small victories during the search?"
+        "de": "Warum kleine Siege bei der Suche feiern?",
+        "esp": "¿Por qué celebrar pequeñas victorias durante la búsqueda?",
+        "it": "Perché celebrare le piccole vittorie durante la ricerca?",
+        "ko": "수색 중에 작은 승리를 축하하는 이유는 무엇입니까?",
+        "ja": "なぜ捜索中の小さな勝利を祝うのでしょうか？",
+        "zh": "为什么要庆祝搜索过程中的小胜利？",
+        "pt": "Por que comemorar pequenas vitórias durante a busca?",
+        "tr": "Arama sırasında neden küçük zaferleri kutlayasınız ki?",
+        "ru": "Зачем праздновать маленькие победы во время поисков?"
       },
       "options": [
         {
           "fr": "Ce n’est pas utile",
           "en": "It's not useful",
           "ar": "ليس مفيدًا",
-          "de": "It's not useful",
-          "esp": "It's not useful",
-          "it": "It's not useful"
+          "de": "Es ist nicht nützlich",
+          "esp": "no es util",
+          "it": "Non è utile",
+          "ko": "유용하지 않아요",
+          "ja": "役に立たない",
+          "zh": "没用",
+          "pt": "Não é útil",
+          "tr": "Kullanışlı değil",
+          "ru": "Это бесполезно"
         },
         {
           "fr": "Pour maintenir la motivation et reconnaître les progrès",
           "en": "To maintain motivation and acknowledge progress",
           "ar": "للحفاظ على الدافعية والاعتراف بالتقدم",
-          "de": "To maintain motivation and acknowledge progress",
-          "esp": "To maintain motivation and acknowledge progress",
-          "it": "To maintain motivation and acknowledge progress"
+          "de": "Um die Motivation aufrechtzuerhalten und Fortschritte anzuerkennen",
+          "esp": "Mantener la motivación y reconocer el progreso.",
+          "it": "Per mantenere la motivazione e riconoscere i progressi",
+          "ko": "동기를 유지하고 진전을 인정하기 위해",
+          "ja": "モチベーションを維持し、進歩を認識するため",
+          "zh": "保持动力并承认进步",
+          "pt": "Para manter a motivação e reconhecer o progresso",
+          "tr": "Motivasyonu korumak ve ilerlemeyi kabul etmek",
+          "ru": "Поддерживать мотивацию и признавать прогресс"
         },
         {
           "fr": "Pour se reposer uniquement",
           "en": "To rest only",
           "ar": "للاستراحة فقط",
-          "de": "To rest only",
-          "esp": "To rest only",
-          "it": "To rest only"
+          "de": "Nur zum Ausruhen",
+          "esp": "solo para descansar",
+          "it": "Solo per riposare",
+          "ko": "쉬는 것에만",
+          "ja": "休むだけ",
+          "zh": "只为休息",
+          "pt": "Para descansar apenas",
+          "tr": "Sadece dinlenmek",
+          "ru": "Только для отдыха"
         }
       ],
       "correct": {
         "fr": "Pour maintenir la motivation et reconnaître les progrès",
         "en": "To maintain motivation and acknowledge progress",
         "ar": "للحفاظ على الدافعية والاعتراف بالتقدم",
-        "de": "To maintain motivation and acknowledge progress",
-        "esp": "To maintain motivation and acknowledge progress",
-        "it": "To maintain motivation and acknowledge progress"
+        "de": "Um die Motivation aufrechtzuerhalten und Fortschritte anzuerkennen",
+        "esp": "Mantener la motivación y reconocer el progreso.",
+        "it": "Per mantenere la motivazione e riconoscere i progressi",
+        "ko": "동기를 유지하고 진전을 인정하기 위해",
+        "ja": "モチベーションを維持し、進歩を認識するため",
+        "zh": "保持动力并承认进步",
+        "pt": "Para manter a motivação e reconhecer o progresso",
+        "tr": "Motivasyonu korumak ve ilerlemeyi kabul etmek",
+        "ru": "Поддерживать мотивацию и признавать прогресс"
       }
     },
     {
@@ -621,43 +1041,73 @@
         "fr": "En cas de feedback négatif, il faut :",
         "en": "In case of negative feedback, you should:",
         "ar": "في حالة وجود ملاحظات سلبية، يجب عليك:",
-        "de": "In case of negative feedback, you should:",
-        "esp": "In case of negative feedback, you should:",
-        "it": "In case of negative feedback, you should:"
+        "de": "Im Falle einer negativen Rückmeldung sollten Sie:",
+        "esp": "En caso de comentarios negativos, debes:",
+        "it": "In caso di feedback negativo, dovresti:",
+        "ko": "부정적인 피드백이 있는 경우 다음을 수행해야 합니다.",
+        "ja": "否定的なフィードバックの場合は、次のことを行う必要があります。",
+        "zh": "如果出现负面反馈，您应该：",
+        "pt": "Em caso de feedback negativo, você deve:",
+        "tr": "Olumsuz geri bildirim durumunda şunları yapmalısınız:",
+        "ru": "В случае отрицательного отзыва вам следует:"
       },
       "options": [
         {
           "fr": "Le nier",
           "en": "Deny it",
           "ar": "إنكاره",
-          "de": "Deny it",
-          "esp": "Deny it",
-          "it": "Deny it"
+          "de": "Leugne es",
+          "esp": "negarlo",
+          "it": "Negalo",
+          "ko": "거부하다",
+          "ja": "否定してください",
+          "zh": "否认",
+          "pt": "Negar",
+          "tr": "Reddet",
+          "ru": "Отрицать это"
         },
         {
           "fr": "L’écouter, remercier et utiliser pour s’améliorer",
           "en": "Listen to it, thank and use it to improve",
           "ar": "الاستماع إليه، والشكر، واستخدامه للتحسين",
-          "de": "Listen to it, thank and use it to improve",
-          "esp": "Listen to it, thank and use it to improve",
-          "it": "Listen to it, thank and use it to improve"
+          "de": "Hören Sie es sich an, danken Sie und nutzen Sie es, um sich zu verbessern",
+          "esp": "Escúchalo, agradece y úsalo para mejorar.",
+          "it": "Ascoltatelo, ringraziate e usatelo per migliorare",
+          "ko": "듣고, 감사하고, 개선하는 데 활용하세요.",
+          "ja": "聞いて感謝し、改善に役立ててください",
+          "zh": "聆听，感谢并用它来改进",
+          "pt": "Ouça, agradeça e use para melhorar",
+          "tr": "Dinleyin, teşekkür edin ve geliştirmek için kullanın",
+          "ru": "Послушайте, поблагодарите и используйте для улучшения"
         },
         {
           "fr": "Se fâcher",
           "en": "Get angry",
           "ar": "الغضب",
-          "de": "Get angry",
-          "esp": "Get angry",
-          "it": "Get angry"
+          "de": "Werde wütend",
+          "esp": "Enojarse",
+          "it": "Arrabbiarsi",
+          "ko": "화를 내다",
+          "ja": "怒る",
+          "zh": "生气",
+          "pt": "Ficar com raiva",
+          "tr": "Sinirlen",
+          "ru": "Злиться"
         }
       ],
       "correct": {
         "fr": "L’écouter, remercier et utiliser pour s’améliorer",
         "en": "Listen to it, thank and use it to improve",
         "ar": "الاستماع إليه، والشكر، واستخدامه للتحسين",
-        "de": "Listen to it, thank and use it to improve",
-        "esp": "Listen to it, thank and use it to improve",
-        "it": "Listen to it, thank and use it to improve"
+        "de": "Hören Sie es sich an, danken Sie und nutzen Sie es, um sich zu verbessern",
+        "esp": "Escúchalo, agradece y úsalo para mejorar.",
+        "it": "Ascoltatelo, ringraziate e usatelo per migliorare",
+        "ko": "듣고, 감사하고, 개선하는 데 활용하세요.",
+        "ja": "聞いて感謝し、改善に役立ててください",
+        "zh": "聆听，感谢并用它来改进",
+        "pt": "Ouça, agradeça e use para melhorar",
+        "tr": "Dinleyin, teşekkür edin ve geliştirmek için kullanın",
+        "ru": "Послушайте, поблагодарите и используйте для улучшения"
       }
     },
     {
@@ -665,43 +1115,73 @@
         "fr": "Qu’est-ce qu’une relance intelligente ?",
         "en": "What is a 'smart' follow-up?",
         "ar": "ما هي المتابعة الذكية؟",
-        "de": "What is a 'smart' follow-up?",
-        "esp": "What is a 'smart' follow-up?",
-        "it": "What is a 'smart' follow-up?"
+        "de": "Was ist ein „intelligentes“ Follow-up?",
+        "esp": "¿Qué es un seguimiento 'inteligente'?",
+        "it": "Che cos'è un follow-up \"intelligente\"?",
+        "ko": "'스마트' 후속 조치란 무엇입니까?",
+        "ja": "「スマートな」フォローアップとは何ですか?",
+        "zh": "什么是“智能”跟进？",
+        "pt": "O que é um acompanhamento “inteligente”?",
+        "tr": "'Akıllı' takip nedir?",
+        "ru": "Что такое «умное» продолжение?"
       },
       "options": [
         {
           "fr": "Envoyer un long message répétitif",
           "en": "Send a long repetitive message",
           "ar": "إرسال رسالة طويلة متكررة",
-          "de": "Send a long repetitive message",
-          "esp": "Send a long repetitive message",
-          "it": "Send a long repetitive message"
+          "de": "Senden Sie eine lange, sich wiederholende Nachricht",
+          "esp": "Enviar un mensaje largo y repetitivo",
+          "it": "Invia un messaggio lungo e ripetitivo",
+          "ko": "길고 반복적인 메시지 보내기",
+          "ja": "長い繰り返しメッセージを送信する",
+          "zh": "发送长重复消息",
+          "pt": "Envie uma mensagem longa e repetitiva",
+          "tr": "Tekrarlayan uzun bir mesaj gönderin",
+          "ru": "Отправьте длинное повторяющееся сообщение"
         },
         {
           "fr": "Rappeler brièvement le contexte, ton intérêt et proposer une action",
           "en": "Briefly recall the context, your interest and propose an action",
           "ar": "تذكّر السياق بإيجاز، واهتمامك، واقتراح إجراء",
-          "de": "Briefly recall the context, your interest and propose an action",
-          "esp": "Briefly recall the context, your interest and propose an action",
-          "it": "Briefly recall the context, your interest and propose an action"
+          "de": "Erinnern Sie sich kurz an den Kontext, Ihr Interesse und schlagen Sie eine Aktion vor",
+          "esp": "Recuerda brevemente el contexto, tu interés y propone una acción.",
+          "it": "Ricorda brevemente il contesto, il tuo interesse e proponi un'azione",
+          "ko": "상황과 관심 사항을 간략하게 기억하고 조치를 제안합니다.",
+          "ja": "文脈や興味を簡単に思い出し、アクションを提案します",
+          "zh": "简要回顾背景、您的兴趣并提出行动建议",
+          "pt": "Relembre brevemente o contexto, seu interesse e proponha uma ação",
+          "tr": "Kısaca bağlamı, ilginizi hatırlayın ve bir eylem önerin",
+          "ru": "Кратко вспомните контекст, ваш интерес и предложите действие."
         },
         {
           "fr": "Copier-coller le même message partout",
           "en": "Copy-paste the same message everywhere",
           "ar": "نسخ ولصق نفس الرسالة في كل مكان",
-          "de": "Copy-paste the same message everywhere",
-          "esp": "Copy-paste the same message everywhere",
-          "it": "Copy-paste the same message everywhere"
+          "de": "Kopieren Sie die gleiche Nachricht und fügen Sie sie überall ein",
+          "esp": "Copia y pega el mismo mensaje en todas partes",
+          "it": "Copia e incolla lo stesso messaggio ovunque",
+          "ko": "같은 메시지를 어디든 복사하여 붙여넣으세요.",
+          "ja": "同じメッセージをどこにでもコピーアンドペーストする",
+          "zh": "将相同的消息复制粘贴到各处",
+          "pt": "Copie e cole a mesma mensagem em todos os lugares",
+          "tr": "Aynı mesajı her yere kopyalayıp yapıştırın",
+          "ru": "Скопируйте и вставьте везде одно и то же сообщение."
         }
       ],
       "correct": {
         "fr": "Rappeler brièvement le contexte, ton intérêt et proposer une action",
         "en": "Briefly recall the context, your interest and propose an action",
         "ar": "تذكّر السياق بإيجاز، واهتمامك، واقتراح إجراء",
-        "de": "Briefly recall the context, your interest and propose an action",
-        "esp": "Briefly recall the context, your interest and propose an action",
-        "it": "Briefly recall the context, your interest and propose an action"
+        "de": "Erinnern Sie sich kurz an den Kontext, Ihr Interesse und schlagen Sie eine Aktion vor",
+        "esp": "Recuerda brevemente el contexto, tu interés y propone una acción.",
+        "it": "Ricorda brevemente il contesto, il tuo interesse e proponi un'azione",
+        "ko": "상황과 관심 사항을 간략하게 기억하고 조치를 제안합니다.",
+        "ja": "文脈や興味を簡単に思い出し、アクションを提案します",
+        "zh": "简要回顾背景、您的兴趣并提出行动建议",
+        "pt": "Relembre brevemente o contexto, seu interesse e proponha uma ação",
+        "tr": "Kısaca bağlamı, ilginizi hatırlayın ve bir eylem önerin",
+        "ru": "Кратко вспомните контекст, ваш интерес и предложите действие."
       }
     },
     {
@@ -709,43 +1189,73 @@
         "fr": "Pourquoi garder une posture positive lors d’un refus ?",
         "en": "Why keep a positive posture when rejected?",
         "ar": "لماذا تحافظ على موقف إيجابي عند الرفض؟",
-        "de": "Why keep a positive posture when rejected?",
-        "esp": "Why keep a positive posture when rejected?",
-        "it": "Why keep a positive posture when rejected?"
+        "de": "Warum eine positive Haltung einnehmen, wenn man abgelehnt wird?",
+        "esp": "¿Por qué mantener una postura positiva ante el rechazo?",
+        "it": "Perché mantenere una postura positiva quando vieni rifiutato?",
+        "ko": "거절당했을 때 긍정적인 자세를 유지하는 이유는 무엇입니까?",
+        "ja": "なぜ拒否されたときに前向きな姿勢を保つのでしょうか？",
+        "zh": "为什么被拒绝时要保持积极的态度？",
+        "pt": "Por que manter uma postura positiva quando rejeitado?",
+        "tr": "Reddedildiğinde neden olumlu bir duruş sergileyesiniz?",
+        "ru": "Зачем сохранять позитивную позицию, когда вас отвергают?"
       },
       "options": [
         {
           "fr": "Parce que le recruteur va revenir",
           "en": "Because the recruiter will come back",
           "ar": "لأن المجند سيعود",
-          "de": "Because the recruiter will come back",
-          "esp": "Because the recruiter will come back",
-          "it": "Because the recruiter will come back"
+          "de": "Denn der Personalvermittler wird zurückkommen",
+          "esp": "Porque el reclutador volverá",
+          "it": "Perché il reclutatore tornerà",
+          "ko": "채용 담당자가 돌아올 것이기 때문에",
+          "ja": "採用担当者が戻ってくるから",
+          "zh": "因为招聘人员会回来",
+          "pt": "Porque o recrutador voltará",
+          "tr": "Çünkü işveren geri dönecek",
+          "ru": "Потому что рекрутер вернется"
         },
         {
           "fr": "Cela t’aide à rebondir et à rester attractif pour d’autres offres",
           "en": "It helps you bounce back and remain attractive for other offers",
           "ar": "يساعدك على التعافي والبقاء جذابًا لعروض أخرى",
-          "de": "It helps you bounce back and remain attractive for other offers",
-          "esp": "It helps you bounce back and remain attractive for other offers",
-          "it": "It helps you bounce back and remain attractive for other offers"
+          "de": "Es hilft Ihnen, wieder auf die Beine zu kommen und für andere Angebote attraktiv zu bleiben",
+          "esp": "Le ayuda a recuperarse y seguir siendo atractivo para otras ofertas.",
+          "it": "Ti aiuta a riprenderti e a rimanere attraente per altre offerte",
+          "ko": "이는 귀하가 회복하고 다른 제안에 대한 매력을 유지하는 데 도움이 됩니다.",
+          "ja": "立ち直り、他のオファーに対する魅力を維持するのに役立ちます",
+          "zh": "它可以帮助您反弹并保持对其他优惠的吸引力",
+          "pt": "Ajuda você a se recuperar e permanecer atraente para outras ofertas",
+          "tr": "Geri dönmenize ve diğer teklifler için çekici kalmanıza yardımcı olur",
+          "ru": "Это поможет вам прийти в норму и оставаться привлекательным для других предложений."
         },
         {
           "fr": "Cela n’a aucun effet",
           "en": "It has no effect",
           "ar": "لا تأثير له",
-          "de": "It has no effect",
-          "esp": "It has no effect",
-          "it": "It has no effect"
+          "de": "Es hat keine Wirkung",
+          "esp": "No tiene ningún efecto",
+          "it": "Non ha alcun effetto",
+          "ko": "효과가 없습니다",
+          "ja": "効果はありません",
+          "zh": "没有效果",
+          "pt": "Não tem efeito",
+          "tr": "Hiçbir etkisi yok",
+          "ru": "Это не имеет никакого эффекта"
         }
       ],
       "correct": {
         "fr": "Cela t’aide à rebondir et à rester attractif pour d’autres offres",
         "en": "It helps you bounce back and remain attractive for other offers",
         "ar": "يساعدك على التعافي والبقاء جذابًا لعروض أخرى",
-        "de": "It helps you bounce back and remain attractive for other offers",
-        "esp": "It helps you bounce back and remain attractive for other offers",
-        "it": "It helps you bounce back and remain attractive for other offers"
+        "de": "Es hilft Ihnen, wieder auf die Beine zu kommen und für andere Angebote attraktiv zu bleiben",
+        "esp": "Le ayuda a recuperarse y seguir siendo atractivo para otras ofertas.",
+        "it": "Ti aiuta a riprenderti e a rimanere attraente per altre offerte",
+        "ko": "이는 귀하가 회복하고 다른 제안에 대한 매력을 유지하는 데 도움이 됩니다.",
+        "ja": "立ち直り、他のオファーに対する魅力を維持するのに役立ちます",
+        "zh": "它可以帮助您反弹并保持对其他优惠的吸引力",
+        "pt": "Ajuda você a se recuperar e permanecer atraente para outras ofertas",
+        "tr": "Geri dönmenize ve diğer teklifler için çekici kalmanıza yardımcı olur",
+        "ru": "Это поможет вам прийти в норму и оставаться привлекательным для других предложений."
       }
     },
     {
@@ -753,43 +1263,73 @@
         "fr": "Quel élément renforce la confiance après un entretien ?",
         "en": "Which element strengthens confidence after an interview?",
         "ar": "أي عنصر يعزز الثقة بعد المقابلة؟",
-        "de": "Which element strengthens confidence after an interview?",
-        "esp": "Which element strengthens confidence after an interview?",
-        "it": "Which element strengthens confidence after an interview?"
+        "de": "Welches Element stärkt das Selbstvertrauen nach einem Vorstellungsgespräch?",
+        "esp": "¿Qué elemento fortalece la confianza después de una entrevista?",
+        "it": "Quale elemento rafforza la fiducia dopo un colloquio?",
+        "ko": "인터뷰 후 자신감을 강화하는 요소는 무엇입니까?",
+        "ja": "面接後の自信を強化する要素はどれですか?",
+        "zh": "面试后哪些因素可以增强信心？",
+        "pt": "Qual elemento fortalece a confiança após uma entrevista?",
+        "tr": "Bir görüşmeden sonra hangi unsur güveni güçlendirir?",
+        "ru": "Какой элемент укрепляет уверенность после собеседования?"
       },
       "options": [
         {
           "fr": "Ignorer les retours",
           "en": "Ignore feedback",
           "ar": "تجاهل التعليقات",
-          "de": "Ignore feedback",
-          "esp": "Ignore feedback",
-          "it": "Ignore feedback"
+          "de": "Feedback ignorieren",
+          "esp": "Ignorar comentarios",
+          "it": "Ignora il feedback",
+          "ko": "피드백 무시",
+          "ja": "フィードバックを無視する",
+          "zh": "忽略反馈",
+          "pt": "Ignorar comentários",
+          "tr": "Geri bildirimi yoksay",
+          "ru": "Игнорировать отзывы"
         },
         {
           "fr": "Travailler sur un point d’amélioration concret puis l’appliquer",
           "en": "Work on a concrete improvement point and then apply it",
           "ar": "العمل على نقطة تحسين ملموسة ثم تطبيقها",
-          "de": "Work on a concrete improvement point and then apply it",
-          "esp": "Work on a concrete improvement point and then apply it",
-          "it": "Work on a concrete improvement point and then apply it"
+          "de": "Arbeiten Sie an einem konkreten Verbesserungspunkt und wenden Sie ihn dann an",
+          "esp": "Trabajar en un punto de mejora concreto y luego aplicarlo.",
+          "it": "Lavorare su un punto di miglioramento concreto e poi applicarlo",
+          "ko": "구체적인 개선점을 작업 후 적용",
+          "ja": "具体的な改善点を検討し、それを適用する",
+          "zh": "研究具体的改进点，然后应用",
+          "pt": "Trabalhe em um ponto concreto de melhoria e depois aplique-o",
+          "tr": "Somut bir iyileştirme noktası üzerinde çalışın ve ardından bunu uygulayın",
+          "ru": "Работайте над конкретной точкой улучшения, а затем применяйте ее."
         },
         {
           "fr": "Partager ton échec en boucle",
           "en": "Share your failure repeatedly",
           "ar": "مشاركة فشلك بشكل متكرر",
-          "de": "Share your failure repeatedly",
-          "esp": "Share your failure repeatedly",
-          "it": "Share your failure repeatedly"
+          "de": "Teilen Sie Ihr Versagen wiederholt mit",
+          "esp": "Comparte tu fracaso repetidamente",
+          "it": "Condividi ripetutamente il tuo fallimento",
+          "ko": "실패를 반복해서 공유하세요",
+          "ja": "失敗を繰り返し共有する",
+          "zh": "反复分享你的失败",
+          "pt": "Compartilhe seu fracasso repetidamente",
+          "tr": "Başarısızlığınızı tekrar tekrar paylaşın",
+          "ru": "Неоднократно делитесь своей неудачей"
         }
       ],
       "correct": {
         "fr": "Travailler sur un point d’amélioration concret puis l’appliquer",
         "en": "Work on a concrete improvement point and then apply it",
         "ar": "العمل على نقطة تحسين ملموسة ثم تطبيقها",
-        "de": "Work on a concrete improvement point and then apply it",
-        "esp": "Work on a concrete improvement point and then apply it",
-        "it": "Work on a concrete improvement point and then apply it"
+        "de": "Arbeiten Sie an einem konkreten Verbesserungspunkt und wenden Sie ihn dann an",
+        "esp": "Trabajar en un punto de mejora concreto y luego aplicarlo.",
+        "it": "Lavorare su un punto di miglioramento concreto e poi applicarlo",
+        "ko": "구체적인 개선점을 작업 후 적용",
+        "ja": "具体的な改善点を検討し、それを適用する",
+        "zh": "研究具体的改进点，然后应用",
+        "pt": "Trabalhe em um ponto concreto de melhoria e depois aplique-o",
+        "tr": "Somut bir iyileştirme noktası üzerinde çalışın ve ardından bunu uygulayın",
+        "ru": "Работайте над конкретной точкой улучшения, а затем применяйте ее."
       }
     },
     {
@@ -797,43 +1337,73 @@
         "fr": "Comment construire une routine de recherche d’emploi positive ?",
         "en": "How to build a positive job search routine?",
         "ar": "كيفية بناء روتين بحث عن عمل إيجابي؟",
-        "de": "How to build a positive job search routine?",
-        "esp": "How to build a positive job search routine?",
-        "it": "How to build a positive job search routine?"
+        "de": "Wie baut man eine positive Routine bei der Jobsuche auf?",
+        "esp": "¿Cómo construir una rutina positiva de búsqueda de empleo?",
+        "it": "Come costruire una routine di ricerca di lavoro positiva?",
+        "ko": "긍정적인 구직 루틴을 구축하는 방법은 무엇입니까?",
+        "ja": "前向きな就職活動ルーチンを構築するにはどうすればよいでしょうか?",
+        "zh": "如何建立积极的求职习惯？",
+        "pt": "Como construir uma rotina positiva de busca de emprego?",
+        "tr": "Olumlu bir iş arama rutini nasıl oluşturulur?",
+        "ru": "Как построить позитивный процесс поиска работы?"
       },
       "options": [
         {
           "fr": "Ne rien planifier",
           "en": "Plan nothing",
           "ar": "عدم التخطيط",
-          "de": "Plan nothing",
-          "esp": "Plan nothing",
-          "it": "Plan nothing"
+          "de": "Planen Sie nichts",
+          "esp": "no planear nada",
+          "it": "Non pianificare nulla",
+          "ko": "아무것도 계획하지 마세요",
+          "ja": "何も計画しない",
+          "zh": "没有计划",
+          "pt": "Não planeje nada",
+          "tr": "Hiçbir şey planlamayın",
+          "ru": "Ничего не планируйте"
         },
         {
           "fr": "Planifier actions, pauses, apprentissage et suivi",
           "en": "Plan actions, breaks, learning and follow-up",
           "ar": "تخطيط الأفعال، الفترات، التعلم والمتابعة",
-          "de": "Plan actions, breaks, learning and follow-up",
-          "esp": "Plan actions, breaks, learning and follow-up",
-          "it": "Plan actions, breaks, learning and follow-up"
+          "de": "Planen Sie Aktionen, Pausen, Lernen und Nachbereitung",
+          "esp": "Planificar acciones, descansos, aprendizaje y seguimiento.",
+          "it": "Pianificare azioni, pause, apprendimento e follow-up",
+          "ko": "활동, 휴식, 학습 및 후속 조치 계획",
+          "ja": "行動、休憩、学習、フォローアップを計画する",
+          "zh": "计划行动、休息、学习和后续行动",
+          "pt": "Planeje ações, pausas, aprendizado e acompanhamento",
+          "tr": "Eylemleri, molaları, öğrenmeyi ve takibi planlayın",
+          "ru": "Планируйте действия, перерывы, обучение и последующие действия."
         },
         {
           "fr": "Tout faire à la dernière minute",
           "en": "Do everything at the last minute",
           "ar": "عمل كل شيء في اللحظة الأخيرة",
-          "de": "Do everything at the last minute",
-          "esp": "Do everything at the last minute",
-          "it": "Do everything at the last minute"
+          "de": "Erledige alles in letzter Minute",
+          "esp": "Haz todo en el último minuto.",
+          "it": "Fai tutto all'ultimo minuto",
+          "ko": "마지막 순간에 모든 것을 하라",
+          "ja": "すべてを最後の瞬間に行う",
+          "zh": "一切都在最后一刻做",
+          "pt": "Faça tudo no último minuto",
+          "tr": "Herşeyi son dakikada yapın",
+          "ru": "Делайте все в последнюю минуту"
         }
       ],
       "correct": {
         "fr": "Planifier actions, pauses, apprentissage et suivi",
         "en": "Plan actions, breaks, learning and follow-up",
         "ar": "تخطيط الأفعال، الفترات، التعلم والمتابعة",
-        "de": "Plan actions, breaks, learning and follow-up",
-        "esp": "Plan actions, breaks, learning and follow-up",
-        "it": "Plan actions, breaks, learning and follow-up"
+        "de": "Planen Sie Aktionen, Pausen, Lernen und Nachbereitung",
+        "esp": "Planificar acciones, descansos, aprendizaje y seguimiento.",
+        "it": "Pianificare azioni, pause, apprendimento e follow-up",
+        "ko": "활동, 휴식, 학습 및 후속 조치 계획",
+        "ja": "行動、休憩、学習、フォローアップを計画する",
+        "zh": "计划行动、休息、学习和后续行动",
+        "pt": "Planeje ações, pausas, aprendizado e acompanhamento",
+        "tr": "Eylemleri, molaları, öğrenmeyi ve takibi planlayın",
+        "ru": "Планируйте действия, перерывы, обучение и последующие действия."
       }
     },
     {
@@ -841,43 +1411,73 @@
         "fr": "Que faut-il retenir au final pendant la recherche ?",
         "en": "What should be remembered ultimately during the search?",
         "ar": "ما الذي يجب تذكره في النهاية أثناء البحث؟",
-        "de": "What should be remembered ultimately during the search?",
-        "esp": "What should be remembered ultimately during the search?",
-        "it": "What should be remembered ultimately during the search?"
+        "de": "Was ist bei der Suche letztendlich zu beachten?",
+        "esp": "¿Qué se debe recordar en última instancia durante la búsqueda?",
+        "it": "Cosa dovrebbe essere ricordato in definitiva durante la ricerca?",
+        "ko": "검색하는 동안 궁극적으로 무엇을 기억해야 합니까?",
+        "ja": "検索中に最終的に何を覚えておくべきですか?",
+        "zh": "在搜索过程中最终应该记住什么？",
+        "pt": "O que deve ser lembrado em última análise durante a pesquisa?",
+        "tr": "Arama sırasında nihai olarak ne hatırlanmalıdır?",
+        "ru": "Что следует помнить в конечном итоге во время поиска?"
       },
       "options": [
         {
           "fr": "Tout est contre toi",
           "en": "Everything is against you",
           "ar": "كل شيء ضدك",
-          "de": "Everything is against you",
-          "esp": "Everything is against you",
-          "it": "Everything is against you"
+          "de": "Alles ist gegen dich",
+          "esp": "todo esta en tu contra",
+          "it": "Tutto è contro di te",
+          "ko": "모든 것이 당신에게 불리합니다",
+          "ja": "すべてはあなたに敵対しています",
+          "zh": "一切都与你作对",
+          "pt": "Tudo está contra você",
+          "tr": "Her şey sana karşı",
+          "ru": "Все против тебя"
         },
         {
           "fr": "La persévérance, la réflexion et l’apprentissages sont essentiels",
           "en": "Perseverance, reflection and learning are essential",
           "ar": "المثابرة، التفكير والتعلم أساسية",
-          "de": "Perseverance, reflection and learning are essential",
-          "esp": "Perseverance, reflection and learning are essential",
-          "it": "Perseverance, reflection and learning are essential"
+          "de": "Ausdauer, Reflexion und Lernen sind unerlässlich",
+          "esp": "La perseverancia, la reflexión y el aprendizaje son esenciales",
+          "it": "La perseveranza, la riflessione e l’apprendimento sono essenziali",
+          "ko": "인내, 성찰, 학습이 필수적입니다",
+          "ja": "忍耐、反省、学習が不可欠です",
+          "zh": "坚持、反思和学习至关重要",
+          "pt": "Perseverança, reflexão e aprendizado são essenciais",
+          "tr": "Azim, düşünme ve öğrenme esastır",
+          "ru": "Настойчивость, размышление и обучение необходимы"
         },
         {
           "fr": "Se concentrer uniquement sur les offres passives",
           "en": "Focus only on passive offers",
           "ar": "التركيز فقط على العروض السلبية",
-          "de": "Focus only on passive offers",
-          "esp": "Focus only on passive offers",
-          "it": "Focus only on passive offers"
+          "de": "Konzentrieren Sie sich nur auf passive Angebote",
+          "esp": "Centrarse sólo en ofertas pasivas",
+          "it": "Concentrati solo sulle offerte passive",
+          "ko": "수동적 제안에만 집중",
+          "ja": "受動的なオファーのみに焦点を当てる",
+          "zh": "只关注被动报价",
+          "pt": "Concentre-se apenas em ofertas passivas",
+          "tr": "Yalnızca pasif tekliflere odaklanın",
+          "ru": "Сосредоточьтесь только на пассивных предложениях"
         }
       ],
       "correct": {
         "fr": "La persévérance, la réflexion et l’apprentissages sont essentiels",
         "en": "Perseverance, reflection and learning are essential",
         "ar": "المثابرة، التفكير والتعلم أساسية",
-        "de": "Perseverance, reflection and learning are essential",
-        "esp": "Perseverance, reflection and learning are essential",
-        "it": "Perseverance, reflection and learning are essential"
+        "de": "Ausdauer, Reflexion und Lernen sind unerlässlich",
+        "esp": "La perseverancia, la reflexión y el aprendizaje son esenciales",
+        "it": "La perseveranza, la riflessione e l’apprendimento sono essenziali",
+        "ko": "인내, 성찰, 학습이 필수적입니다",
+        "ja": "忍耐、反省、学習が不可欠です",
+        "zh": "坚持、反思和学习至关重要",
+        "pt": "Perseverança, reflexão e aprendizado são essenciais",
+        "tr": "Azim, düşünme ve öğrenme esastır",
+        "ru": "Настойчивость, размышление и обучение необходимы"
       }
     }
   ]

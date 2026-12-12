@@ -1,11 +1,12 @@
 const VarkTest = require('../models/varkTest');
 const varkData = require('../data/vark/vark.json');
+const FALLBACK_LANGUAGES = ['fr', 'en', 'ar', 'de', 'esp', 'it', 'ko', 'ja', 'zh', 'pt', 'tr', 'ru'];
 
 // Helper: transform options object to array format
 const transformOptionsToArray = (optionsObj, lang) => {
   return Object.entries(optionsObj).map(([style, texts]) => ({
     style,
-    text: texts[lang] || texts['fr'] || texts['en'] || texts['ar'] || texts['de'] || texts['esp'] || texts['it'],
+    text: texts[lang] || FALLBACK_LANGUAGES.map((locale) => texts[locale]).find(Boolean),
   }));
 };
 
@@ -30,7 +31,7 @@ const getVarkQuestion = async (req, res) => {
       return res.status(404).json({ message: 'Question not found for this day' });
     }
 
-    const questionText = q.question[language] || q.question['fr'] || q.question['en'] || q.question['ar'] || q.question['de'] || q.question['esp'] || q.question['it'];
+    const questionText = q.question[language] || FALLBACK_LANGUAGES.map((locale) => q.question[locale]).find(Boolean);
     const options = transformOptionsToArray(q.options, language);
 
     return res.json({

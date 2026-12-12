@@ -5,42 +5,72 @@
         "fr": "Quand tu découvres un nouveau sujet, tu préfères :",
         "en": "When you discover a new topic, you prefer:",
         "ar": "عندما تكتشف موضوعًا جديدًا، تفضّل:",
-        "de": "When you discover a new topic, you prefer:",
-        "esp": "When you discover a new topic, you prefer:",
-        "it": "When you discover a new topic, you prefer:"
+        "de": "Wenn Sie ein neues Thema entdecken, bevorzugen Sie:",
+        "esp": "Cuando descubres un tema nuevo, prefieres:",
+        "it": "Quando scopri un nuovo argomento, preferisci:",
+        "ko": "새로운 주제를 발견하면 다음을 선호합니다.",
+        "ja": "新しいトピックを発見したときは、次のことを好みます。",
+        "zh": "当您发现一个新主题时，您更喜欢：",
+        "pt": "Ao descobrir um novo tópico, você prefere:",
+        "tr": "Yeni bir konu keşfettiğinizde şunları tercih edersiniz:",
+        "ru": "Когда вы открываете новую тему, вы предпочитаете:"
       },
       "options": {
         "V": {
           "fr": "Voir un schéma",
           "en": "See a diagram",
           "ar": "رؤية مخطط",
-          "de": "See a diagram",
-          "esp": "See a diagram",
-          "it": "See a diagram"
+          "de": "Sehen Sie sich ein Diagramm an",
+          "esp": "Ver un diagrama",
+          "it": "Vedi un diagramma",
+          "ko": "다이어그램 보기",
+          "ja": "図を見る",
+          "zh": "看图",
+          "pt": "Veja um diagrama",
+          "tr": "Diyagrama bakın",
+          "ru": "Посмотреть диаграмму"
         },
         "A": {
           "fr": "Écouter une explication",
           "en": "Listen to an explanation",
           "ar": "سماع شرح",
-          "de": "Listen to an explanation",
-          "esp": "Listen to an explanation",
-          "it": "Listen to an explanation"
+          "de": "Hören Sie sich eine Erklärung an",
+          "esp": "Escuche una explicación",
+          "it": "Ascolta una spiegazione",
+          "ko": "설명을 들어보세요",
+          "ja": "説明を聞く",
+          "zh": "听听解释",
+          "pt": "Ouça uma explicação",
+          "tr": "Bir açıklamayı dinleyin",
+          "ru": "Слушайте объяснение"
         },
         "R": {
           "fr": "Lire un texte clair",
           "en": "Read a clear text",
           "ar": "قراءة نص واضح",
-          "de": "Read a clear text",
-          "esp": "Read a clear text",
-          "it": "Read a clear text"
+          "de": "Lesen Sie einen klaren Text",
+          "esp": "Leer un texto claro",
+          "it": "Leggere un testo chiaro",
+          "ko": "명확한 텍스트 읽기",
+          "ja": "平文を読む",
+          "zh": "阅读清晰的文字",
+          "pt": "Leia um texto claro",
+          "tr": "Anlaşılır bir metin okuyun",
+          "ru": "Читать понятный текст"
         },
         "K": {
           "fr": "Tester directement",
           "en": "Try it directly",
           "ar": "التجربة مباشرة",
-          "de": "Try it directly",
-          "esp": "Try it directly",
-          "it": "Try it directly"
+          "de": "Probieren Sie es direkt aus",
+          "esp": "Pruébalo directamente",
+          "it": "Provalo direttamente",
+          "ko": "직접 사용해 보세요",
+          "ja": "直接試してみる",
+          "zh": "直接尝试一下",
+          "pt": "Experimente diretamente",
+          "tr": "Doğrudan deneyin",
+          "ru": "Попробуйте напрямую"
         }
       }
     },
@@ -49,42 +79,72 @@
         "fr": "En formation, tu comprends mieux quand :",
         "en": "During training, you understand better when:",
         "ar": "في التدريب، تفهم بشكل أفضل عندما:",
-        "de": "During training, you understand better when:",
-        "esp": "During training, you understand better when:",
-        "it": "During training, you understand better when:"
+        "de": "Während des Trainings verstehen Sie besser, wenn:",
+        "esp": "Durante el entrenamiento, entiendes mejor cuando:",
+        "it": "Durante la formazione capisci meglio quando:",
+        "ko": "훈련 중에 다음과 같은 경우를 더 잘 이해할 수 있습니다.",
+        "ja": "トレーニング中に、次の場合に理解が深まります。",
+        "zh": "在培训期间，您可以更好地了解以下情况：",
+        "pt": "Durante o treinamento, você entende melhor quando:",
+        "tr": "Eğitim sırasında aşağıdaki durumlarda daha iyi anlarsınız:",
+        "ru": "Во время обучения вы лучше понимаете, когда:"
       },
       "options": {
         "V": {
           "fr": "Il y a des slides visuels",
           "en": "There are visual slides",
           "ar": "توجد شرائح مرئية",
-          "de": "There are visual slides",
-          "esp": "There are visual slides",
-          "it": "There are visual slides"
+          "de": "Es gibt visuelle Folien",
+          "esp": "Hay diapositivas visuales.",
+          "it": "Ci sono diapositive visive",
+          "ko": "시각적 슬라이드가 있습니다.",
+          "ja": "視覚的なスライドがあります",
+          "zh": "有视觉幻灯片",
+          "pt": "Existem slides visuais",
+          "tr": "Görsel slaytlar var",
+          "ru": "Есть наглядные слайды"
         },
         "A": {
           "fr": "Le formateur explique oralement",
           "en": "The trainer explains orally",
           "ar": "يشرح المدرّب شفهيًا",
-          "de": "The trainer explains orally",
-          "esp": "The trainer explains orally",
-          "it": "The trainer explains orally"
+          "de": "Der Trainer erklärt mündlich",
+          "esp": "El formador explica oralmente.",
+          "it": "Il formatore spiega oralmente",
+          "ko": "트레이너가 말로 설명해준다.",
+          "ja": "トレーナーが口頭で説明します",
+          "zh": "培训师口头讲解",
+          "pt": "O formador explica oralmente",
+          "tr": "Eğitmen sözlü olarak açıklıyor",
+          "ru": "Тренер объясняет устно"
         },
         "R": {
           "fr": "Tu prends des notes écrites",
           "en": "You take written notes",
           "ar": "تأخذ ملاحظات مكتوبة",
-          "de": "You take written notes",
-          "esp": "You take written notes",
-          "it": "You take written notes"
+          "de": "Sie machen sich schriftliche Notizen",
+          "esp": "Tomas notas escritas",
+          "it": "Prendi appunti scritti",
+          "ko": "당신은 서면으로 메모를 합니다",
+          "ja": "あなたはメモを書きます",
+          "zh": "你记下书面笔记",
+          "pt": "Você faz anotações escritas",
+          "tr": "Yazılı notlar alıyorsunuz",
+          "ru": "Вы делаете письменные заметки"
         },
         "K": {
           "fr": "Tu fais un exercice pratique",
           "en": "You do a practical exercise",
           "ar": "تقوم بتمرين عملي",
-          "de": "You do a practical exercise",
-          "esp": "You do a practical exercise",
-          "it": "You do a practical exercise"
+          "de": "Sie machen eine praktische Übung",
+          "esp": "Haces un ejercicio práctico.",
+          "it": "Fai un esercizio pratico",
+          "ko": "실습을 하시는군요",
+          "ja": "実践的な演習を行います",
+          "zh": "你做一个实际练习",
+          "pt": "Você faz um exercício prático",
+          "tr": "Pratik bir egzersiz yapıyorsunuz",
+          "ru": "Вы выполняете практическое задание"
         }
       }
     },
@@ -93,42 +153,72 @@
         "fr": "Pour mémoriser une information :",
         "en": "To memorize information:",
         "ar": "لحفظ معلومة:",
-        "de": "To memorize information:",
-        "esp": "To memorize information:",
-        "it": "To memorize information:"
+        "de": "So merken Sie sich Informationen:",
+        "esp": "Para memorizar información:",
+        "it": "Per memorizzare le informazioni:",
+        "ko": "정보를 기억하려면:",
+        "ja": "情報を記憶するには:",
+        "zh": "记忆信息：",
+        "pt": "Para memorizar informações:",
+        "tr": "Bilgileri ezberlemek için:",
+        "ru": "Чтобы запомнить информацию:"
       },
       "options": {
         "V": {
           "fr": "Tu la visualises",
           "en": "You visualize it",
           "ar": "تتخيلها بصريًا",
-          "de": "You visualize it",
-          "esp": "You visualize it",
-          "it": "You visualize it"
+          "de": "Du visualisierst es",
+          "esp": "tu lo visualizas",
+          "it": "Lo visualizzi",
+          "ko": "당신은 그것을 시각화",
+          "ja": "あなたはそれを視覚化します",
+          "zh": "你想象它",
+          "pt": "Você visualiza isso",
+          "tr": "Onu görselleştiriyorsun",
+          "ru": "Вы представляете это"
         },
         "A": {
           "fr": "Tu la répètes à voix haute",
           "en": "You repeat it out loud",
           "ar": "تكررها بصوت عالٍ",
-          "de": "You repeat it out loud",
-          "esp": "You repeat it out loud",
-          "it": "You repeat it out loud"
+          "de": "Du wiederholst es laut",
+          "esp": "Lo repites en voz alta",
+          "it": "Lo ripeti ad alta voce",
+          "ko": "큰 소리로 반복하시네요",
+          "ja": "あなたはそれを大声で繰り返します",
+          "zh": "你大声重复一遍",
+          "pt": "Você repete em voz alta",
+          "tr": "Yüksek sesle tekrarlıyorsun",
+          "ru": "Ты повторяешь это вслух"
         },
         "R": {
           "fr": "Tu l’écris",
           "en": "You write it",
           "ar": "تكتبها",
-          "de": "You write it",
-          "esp": "You write it",
-          "it": "You write it"
+          "de": "Du schreibst es",
+          "esp": "tu lo escribes",
+          "it": "Lo scrivi tu",
+          "ko": "당신이 쓰세요",
+          "ja": "あなたがそれを書きます",
+          "zh": "你写吧",
+          "pt": "Você escreve",
+          "tr": "Sen yaz",
+          "ru": "Ты пишешь это"
         },
         "K": {
           "fr": "Tu l’appliques",
           "en": "You apply it",
           "ar": "تطبّقها",
-          "de": "You apply it",
-          "esp": "You apply it",
-          "it": "You apply it"
+          "de": "Sie wenden es an",
+          "esp": "tu lo aplicas",
+          "it": "Lo applichi",
+          "ko": "당신은 그것을 적용",
+          "ja": "あなたがそれを適用します",
+          "zh": "你应用它",
+          "pt": "Você aplica",
+          "tr": "Sen uygula",
+          "ru": "Вы применяете это"
         }
       }
     },
@@ -137,42 +227,72 @@
         "fr": "Face à une consigne complexe, tu :",
         "en": "When faced with complex instructions, you:",
         "ar": "عند مواجهة تعليمات معقّدة، أنت:",
-        "de": "When faced with complex instructions, you:",
-        "esp": "When faced with complex instructions, you:",
-        "it": "When faced with complex instructions, you:"
+        "de": "Wenn Sie mit komplexen Anweisungen konfrontiert werden, können Sie:",
+        "esp": "Cuando te enfrentas a instrucciones complejas, tú:",
+        "it": "Di fronte a istruzioni complesse, tu:",
+        "ko": "복잡한 지침에 직면했을 때 당신은:",
+        "ja": "複雑な指示に直面した場合、次のことを行います。",
+        "zh": "当面对复杂的指令时，您：",
+        "pt": "Ao se deparar com instruções complexas, você:",
+        "tr": "Karmaşık talimatlarla karşılaştığınızda:",
+        "ru": "Столкнувшись со сложными инструкциями, вы:"
       },
       "options": {
         "V": {
           "fr": "Cherches un exemple visuel",
           "en": "Look for a visual example",
           "ar": "تبحث عن مثال بصري",
-          "de": "Look for a visual example",
-          "esp": "Look for a visual example",
-          "it": "Look for a visual example"
+          "de": "Suchen Sie nach einem visuellen Beispiel",
+          "esp": "Busque un ejemplo visual",
+          "it": "Cerca un esempio visivo",
+          "ko": "시각적인 예를 찾아보세요",
+          "ja": "視覚的な例を探してください",
+          "zh": "寻找一个直观的例子",
+          "pt": "Procure um exemplo visual",
+          "tr": "Görsel bir örnek arayın",
+          "ru": "Ищите наглядный пример"
         },
         "A": {
           "fr": "Demandes des explications",
           "en": "Ask for explanations",
           "ar": "تطلب توضيحات",
-          "de": "Ask for explanations",
-          "esp": "Ask for explanations",
-          "it": "Ask for explanations"
+          "de": "Bitten Sie um Erklärungen",
+          "esp": "pedir explicaciones",
+          "it": "Chiedere spiegazioni",
+          "ko": "설명을 요청하세요",
+          "ja": "説明を求める",
+          "zh": "求解释",
+          "pt": "Peça explicações",
+          "tr": "Açıklama isteyin",
+          "ru": "Попросите объяснений"
         },
         "R": {
           "fr": "Lis attentivement les instructions",
           "en": "Read the instructions carefully",
           "ar": "تقرأ التعليمات بعناية",
-          "de": "Read the instructions carefully",
-          "esp": "Read the instructions carefully",
-          "it": "Read the instructions carefully"
+          "de": "Lesen Sie die Anweisungen sorgfältig durch",
+          "esp": "Lee atentamente las instrucciones",
+          "it": "Leggere attentamente le istruzioni",
+          "ko": "지침을 주의 깊게 읽으십시오.",
+          "ja": "説明書をよく読んでください",
+          "zh": "仔细阅读说明",
+          "pt": "Leia as instruções com atenção",
+          "tr": "Talimatları dikkatlice okuyun",
+          "ru": "Внимательно прочтите инструкцию"
         },
         "K": {
           "fr": "Commences et ajustes en cours de route",
           "en": "Start and adjust along the way",
           "ar": "تبدأ وتعدّل أثناء التنفيذ",
-          "de": "Start and adjust along the way",
-          "esp": "Start and adjust along the way",
-          "it": "Start and adjust along the way"
+          "de": "Beginnen Sie und passen Sie sich unterwegs an",
+          "esp": "Comience y ajuste a lo largo del camino",
+          "it": "Inizia e aggiusta lungo il percorso",
+          "ko": "도중에 시작하고 조정하세요",
+          "ja": "開始して途中で調整する",
+          "zh": "一路开始并调整",
+          "pt": "Comece e ajuste ao longo do caminho",
+          "tr": "Yol boyunca başlayın ve ayarlayın",
+          "ru": "Начинайте и корректируйте по ходу дела"
         }
       }
     },
@@ -181,42 +301,72 @@
         "fr": "Quand tu révises :",
         "en": "When you revise:",
         "ar": "عندما تراجع:",
-        "de": "When you revise:",
-        "esp": "When you revise:",
-        "it": "When you revise:"
+        "de": "Wenn Sie überarbeiten:",
+        "esp": "Cuando revisas:",
+        "it": "Quando revisioni:",
+        "ko": "수정하는 경우:",
+        "ja": "改訂する場合:",
+        "zh": "当你修改时：",
+        "pt": "Quando você revisa:",
+        "tr": "Revize ettiğinizde:",
+        "ru": "Когда вы пересматриваете:"
       },
       "options": {
         "V": {
           "fr": "Tu utilises des couleurs/schémas",
           "en": "You use colors/diagrams",
           "ar": "تستخدم الألوان/المخططات",
-          "de": "You use colors/diagrams",
-          "esp": "You use colors/diagrams",
-          "it": "You use colors/diagrams"
+          "de": "Sie verwenden Farben/Diagramme",
+          "esp": "Usas colores/diagramas.",
+          "it": "Usi colori/diagrammi",
+          "ko": "색상/다이어그램을 사용합니다.",
+          "ja": "色や図を使用している",
+          "zh": "您使用颜色/图表",
+          "pt": "Você usa cores/diagramas",
+          "tr": "Renkleri/diyagramları kullanıyorsunuz",
+          "ru": "Вы используете цвета/диаграммы"
         },
         "A": {
           "fr": "Tu expliques à quelqu’un",
           "en": "You explain to someone",
           "ar": "تشرح لشخص ما",
-          "de": "You explain to someone",
-          "esp": "You explain to someone",
-          "it": "You explain to someone"
+          "de": "Du erklärst es jemandem",
+          "esp": "Le explicas a alguien",
+          "it": "Lo spieghi a qualcuno",
+          "ko": "당신은 누군가에게 설명",
+          "ja": "あなたは誰かに説明します",
+          "zh": "你向某人解释",
+          "pt": "Você explica para alguém",
+          "tr": "Birine açıklayacaksın",
+          "ru": "Ты объясняешь кому-то"
         },
         "R": {
           "fr": "Tu fais des fiches écrites",
           "en": "You make written notes/cards",
           "ar": "تُعدّ بطاقات/ملاحظات مكتوبة",
-          "de": "You make written notes/cards",
-          "esp": "You make written notes/cards",
-          "it": "You make written notes/cards"
+          "de": "Sie machen schriftliche Notizen/Karten",
+          "esp": "Haces notas/tarjetas escritas",
+          "it": "Prendi appunti/cartoline scritte",
+          "ko": "메모/카드를 작성합니다.",
+          "ja": "メモやカードを作成します",
+          "zh": "你做书面笔记/卡片",
+          "pt": "Você faz anotações/cartões escritos",
+          "tr": "Yazılı notlar/kartlar hazırlarsınız",
+          "ru": "Вы делаете письменные заметки/карточки"
         },
         "K": {
           "fr": "Tu refais les exercices",
           "en": "You redo the exercises",
           "ar": "تعيد التمارين",
-          "de": "You redo the exercises",
-          "esp": "You redo the exercises",
-          "it": "You redo the exercises"
+          "de": "Sie wiederholen die Übungen",
+          "esp": "Rehaces los ejercicios.",
+          "it": "Rifai gli esercizi",
+          "ko": "당신은 운동을 다시 실행",
+          "ja": "演習をやり直します",
+          "zh": "你重做练习",
+          "pt": "Você refaz os exercícios",
+          "tr": "Egzersizleri tekrar yapıyorsun",
+          "ru": "Вы переделываете упражнения"
         }
       }
     },
@@ -225,42 +375,72 @@
         "fr": "Tu te souviens mieux :",
         "en": "You remember better:",
         "ar": "تتذكر بشكل أفضل:",
-        "de": "You remember better:",
-        "esp": "You remember better:",
-        "it": "You remember better:"
+        "de": "Sie erinnern sich besser:",
+        "esp": "Recuerdas mejor:",
+        "it": "Ti ricordi meglio:",
+        "ko": "당신은 더 잘 기억합니다:",
+        "ja": "あなたはよく覚えています:",
+        "zh": "你记得比较清楚：",
+        "pt": "Você se lembra melhor:",
+        "tr": "Daha iyi hatırlıyorsun:",
+        "ru": "Ты лучше помнишь:"
       },
       "options": {
         "V": {
           "fr": "D’une image",
           "en": "An image",
           "ar": "صورة",
-          "de": "An image",
-          "esp": "An image",
-          "it": "An image"
+          "de": "Ein Bild",
+          "esp": "una imagen",
+          "it": "Un'immagine",
+          "ko": "이미지",
+          "ja": "画像",
+          "zh": "一张图片",
+          "pt": "Uma imagem",
+          "tr": "Bir resim",
+          "ru": "Изображение"
         },
         "A": {
           "fr": "D’une voix",
           "en": "A voice",
           "ar": "صوت",
-          "de": "A voice",
-          "esp": "A voice",
-          "it": "A voice"
+          "de": "Eine Stimme",
+          "esp": "una voz",
+          "it": "Una voce",
+          "ko": "목소리",
+          "ja": "声",
+          "zh": "一个声音",
+          "pt": "Uma voz",
+          "tr": "Bir ses",
+          "ru": "Голос"
         },
         "R": {
           "fr": "D’un texte",
           "en": "A text",
           "ar": "نص",
-          "de": "A text",
-          "esp": "A text",
-          "it": "A text"
+          "de": "Ein Text",
+          "esp": "un texto",
+          "it": "Un testo",
+          "ko": "텍스트",
+          "ja": "テキスト",
+          "zh": "一段文字",
+          "pt": "Um texto",
+          "tr": "Bir metin",
+          "ru": "Текст"
         },
         "K": {
           "fr": "D’une expérience vécue",
           "en": "A lived experience",
           "ar": "تجربة معاشة",
-          "de": "A lived experience",
-          "esp": "A lived experience",
-          "it": "A lived experience"
+          "de": "Eine gelebte Erfahrung",
+          "esp": "Una experiencia vivida",
+          "it": "Un'esperienza vissuta",
+          "ko": "생생한 경험",
+          "ja": "生きた経験",
+          "zh": "一次生活经历",
+          "pt": "Uma experiência vivida",
+          "tr": "Yaşanmış bir deneyim",
+          "ru": "Жизненный опыт"
         }
       }
     },
@@ -269,42 +449,72 @@
         "fr": "En réunion, tu es plus attentif quand :",
         "en": "In a meeting, you are more attentive when:",
         "ar": "في الاجتماع، تكون أكثر انتباهًا عندما:",
-        "de": "In a meeting, you are more attentive when:",
-        "esp": "In a meeting, you are more attentive when:",
-        "it": "In a meeting, you are more attentive when:"
+        "de": "In einer Besprechung sind Sie aufmerksamer, wenn:",
+        "esp": "En una reunión, estás más atento cuando:",
+        "it": "Durante una riunione, sei più attento quando:",
+        "ko": "회의 중 다음과 같은 경우에는 더욱 주의를 기울이게 됩니다.",
+        "ja": "会議中、次の場合はより注意力が高まります。",
+        "zh": "在会议中，您在以下情况下会更加专心：",
+        "pt": "Numa reunião, você fica mais atento quando:",
+        "tr": "Bir toplantıda şu durumlarda daha dikkatli olursunuz:",
+        "ru": "На совещании вы более внимательны, когда:"
       },
       "options": {
         "V": {
           "fr": "Il y a un support visuel",
           "en": "There is visual support",
           "ar": "يوجد دعم بصري",
-          "de": "There is visual support",
-          "esp": "There is visual support",
-          "it": "There is visual support"
+          "de": "Es gibt visuelle Unterstützung",
+          "esp": "Hay apoyo visual.",
+          "it": "C'è un supporto visivo",
+          "ko": "시각적 지원이 있습니다",
+          "ja": "視覚的なサポートがある",
+          "zh": "有视觉支持",
+          "pt": "Há suporte visual",
+          "tr": "Görsel destek var",
+          "ru": "Есть визуальная поддержка"
         },
         "A": {
           "fr": "Les échanges sont dynamiques",
           "en": "The discussions are dynamic",
           "ar": "تكون النقاشات ديناميكية",
-          "de": "The discussions are dynamic",
-          "esp": "The discussions are dynamic",
-          "it": "The discussions are dynamic"
+          "de": "Die Diskussionen sind dynamisch",
+          "esp": "Las discusiones son dinámicas.",
+          "it": "Le discussioni sono dinamiche",
+          "ko": "토론이 역동적이다",
+          "ja": "議論はダイナミックです",
+          "zh": "讨论是动态的",
+          "pt": "As discussões são dinâmicas",
+          "tr": "Tartışmalar dinamik",
+          "ru": "Обсуждения динамичны"
         },
         "R": {
           "fr": "Il y a un compte rendu écrit",
           "en": "There is a written report",
           "ar": "يوجد تقرير مكتوب",
-          "de": "There is a written report",
-          "esp": "There is a written report",
-          "it": "There is a written report"
+          "de": "Es liegt ein schriftlicher Bericht vor",
+          "esp": "Hay un informe escrito.",
+          "it": "C'è una relazione scritta",
+          "ko": "서면 보고서가 있습니다",
+          "ja": "書面による報告書がある",
+          "zh": "有书面报告",
+          "pt": "Há um relatório escrito",
+          "tr": "Yazılı rapor var",
+          "ru": "Есть письменный отчет"
         },
         "K": {
           "fr": "Tu participes activement",
           "en": "You participate actively",
           "ar": "تشارك بفعالية",
-          "de": "You participate actively",
-          "esp": "You participate actively",
-          "it": "You participate actively"
+          "de": "Du nimmst aktiv teil",
+          "esp": "participas activamente",
+          "it": "Partecipi attivamente",
+          "ko": "적극적으로 참여하고 계십니다",
+          "ja": "積極的に参加してますね",
+          "zh": "您积极参与",
+          "pt": "Você participa ativamente",
+          "tr": "Aktif olarak katılıyorsunuz",
+          "ru": "Вы активно участвуете"
         }
       }
     },
@@ -313,42 +523,72 @@
         "fr": "Pour apprendre une nouvelle compétence :",
         "en": "To learn a new skill:",
         "ar": "لتعلّم مهارة جديدة:",
-        "de": "To learn a new skill:",
-        "esp": "To learn a new skill:",
-        "it": "To learn a new skill:"
+        "de": "Um eine neue Fähigkeit zu erlernen:",
+        "esp": "Para aprender una nueva habilidad:",
+        "it": "Per apprendere una nuova abilità:",
+        "ko": "새로운 기술을 배우려면:",
+        "ja": "新しいスキルを学ぶには:",
+        "zh": "要学习一项新技能：",
+        "pt": "Para aprender uma nova habilidade:",
+        "tr": "Yeni bir beceri öğrenmek için:",
+        "ru": "Чтобы освоить новый навык:"
       },
       "options": {
         "V": {
           "fr": "Tu regardes un tutoriel vidéo",
           "en": "You watch a video tutorial",
           "ar": "تشاهد شرحًا بالفيديو",
-          "de": "You watch a video tutorial",
-          "esp": "You watch a video tutorial",
-          "it": "You watch a video tutorial"
+          "de": "Sie sehen sich ein Video-Tutorial an",
+          "esp": "Ves un vídeo tutorial.",
+          "it": "Guardi un video tutorial",
+          "ko": "비디오 튜토리얼을 시청합니다",
+          "ja": "ビデオチュートリアルを見ると",
+          "zh": "你看视频教程",
+          "pt": "Você assiste a um tutorial em vídeo",
+          "tr": "Bir video eğitimi izliyorsunuz",
+          "ru": "Вы смотрите видеоурок"
         },
         "A": {
           "fr": "Tu écoutes un podcast",
           "en": "You listen to a podcast",
           "ar": "تستمع إلى بودكاست",
-          "de": "You listen to a podcast",
-          "esp": "You listen to a podcast",
-          "it": "You listen to a podcast"
+          "de": "Sie hören einen Podcast",
+          "esp": "Escuchas un podcast",
+          "it": "Ascolti un podcast",
+          "ko": "당신은 팟캐스트를 듣는다",
+          "ja": "ポッドキャストを聞いています",
+          "zh": "你听播客",
+          "pt": "Você ouve um podcast",
+          "tr": "Bir podcast dinliyorsunuz",
+          "ru": "Вы слушаете подкаст"
         },
         "R": {
           "fr": "Tu lis un guide",
           "en": "You read a guide",
           "ar": "تقرأ دليلًا",
-          "de": "You read a guide",
-          "esp": "You read a guide",
-          "it": "You read a guide"
+          "de": "Sie lesen einen Leitfaden",
+          "esp": "Lees una guía",
+          "it": "Hai letto una guida",
+          "ko": "당신은 가이드를 읽었습니다",
+          "ja": "ガイドを読みました",
+          "zh": "您阅读了指南",
+          "pt": "Você leu um guia",
+          "tr": "Bir rehber okudun",
+          "ru": "Вы читаете руководство"
         },
         "K": {
           "fr": "Tu passes à l’action",
           "en": "You jump into action",
           "ar": "تنتقل مباشرة إلى التطبيق",
-          "de": "You jump into action",
-          "esp": "You jump into action",
-          "it": "You jump into action"
+          "de": "Sie werden aktiv",
+          "esp": "Saltas a la acción",
+          "it": "Entri in azione",
+          "ko": "당신은 행동에 뛰어든다",
+          "ja": "あなたは行動に飛び込みます",
+          "zh": "你立即采取行动",
+          "pt": "Você entra em ação",
+          "tr": "Sen harekete geç",
+          "ru": "Вы переходите к действию"
         }
       }
     },
@@ -357,42 +597,72 @@
         "fr": "Quand tu bloques, tu préfères :",
         "en": "When you get stuck, you prefer:",
         "ar": "عندما تتعطل، تفضّل:",
-        "de": "When you get stuck, you prefer:",
-        "esp": "When you get stuck, you prefer:",
-        "it": "When you get stuck, you prefer:"
+        "de": "Wenn Sie nicht weiterkommen, bevorzugen Sie:",
+        "esp": "Cuando te quedas atascado, prefieres:",
+        "it": "Quando rimani bloccato, preferisci:",
+        "ko": "막히면 다음을 선호합니다.",
+        "ja": "行き詰まったときは、次のことを好みます。",
+        "zh": "当你陷入困境时，你更喜欢：",
+        "pt": "Quando você fica preso, você prefere:",
+        "tr": "Sıkıştığınızda şunları tercih edersiniz:",
+        "ru": "Когда вы застреваете, вы предпочитаете:"
       },
       "options": {
         "V": {
           "fr": "Voir un autre exemple",
           "en": "See another example",
           "ar": "رؤية مثال آخر",
-          "de": "See another example",
-          "esp": "See another example",
-          "it": "See another example"
+          "de": "Sehen Sie sich ein weiteres Beispiel an",
+          "esp": "Ver otro ejemplo",
+          "it": "Vedi un altro esempio",
+          "ko": "다른 예 보기",
+          "ja": "別の例を見る",
+          "zh": "看另一个例子",
+          "pt": "Veja outro exemplo",
+          "tr": "Başka bir örneğe bakın",
+          "ru": "Посмотреть другой пример"
         },
         "A": {
           "fr": "En parler",
           "en": "Talk about it",
           "ar": "التحدث عنه",
-          "de": "Talk about it",
-          "esp": "Talk about it",
-          "it": "Talk about it"
+          "de": "Sprechen Sie darüber",
+          "esp": "hablar de ello",
+          "it": "Parlane",
+          "ko": "그것에 대해 이야기",
+          "ja": "それについて話してください",
+          "zh": "谈谈它",
+          "pt": "Fale sobre isso",
+          "tr": "Bunun hakkında konuş",
+          "ru": "Поговори об этом"
         },
         "R": {
           "fr": "Relire calmement",
           "en": "Re-read calmly",
           "ar": "إعادة القراءة بهدوء",
-          "de": "Re-read calmly",
-          "esp": "Re-read calmly",
-          "it": "Re-read calmly"
+          "de": "Lesen Sie es noch einmal ruhig durch",
+          "esp": "Vuelve a leer con calma",
+          "it": "Rileggi con calma",
+          "ko": "차분하게 다시 읽어보세요",
+          "ja": "冷静に読み直してみる",
+          "zh": "平静地重读",
+          "pt": "Releia com calma",
+          "tr": "Sakince tekrar okuyun",
+          "ru": "Перечитай спокойно"
         },
         "K": {
           "fr": "Essayer autrement",
           "en": "Try another way",
           "ar": "التجربة بطريقة أخرى",
-          "de": "Try another way",
-          "esp": "Try another way",
-          "it": "Try another way"
+          "de": "Versuchen Sie es anders",
+          "esp": "Prueba de otra manera",
+          "it": "Prova un altro modo",
+          "ko": "다른 방법을 시도해 보세요",
+          "ja": "別の方法を試してください",
+          "zh": "尝试另一种方式",
+          "pt": "Tente outra maneira",
+          "tr": "Başka bir yol dene",
+          "ru": "Попробуйте другой способ"
         }
       }
     },
@@ -401,42 +671,72 @@
         "fr": "Tu te motives surtout par :",
         "en": "You are mostly motivated by:",
         "ar": "تتحفّز غالبًا بواسطة:",
-        "de": "You are mostly motivated by:",
-        "esp": "You are mostly motivated by:",
-        "it": "You are mostly motivated by:"
+        "de": "Ihre Motivation liegt vor allem in Folgendem:",
+        "esp": "Estás motivado principalmente por:",
+        "it": "Sei motivato principalmente da:",
+        "ko": "당신은 주로 다음에 의해 동기를 부여받습니다:",
+        "ja": "あなたは主に次のような動機で動機付けられています。",
+        "zh": "你的动机主要是：",
+        "pt": "Você é motivado principalmente por:",
+        "tr": "Çoğunlukla şunlar tarafından motive edilirsiniz:",
+        "ru": "Вас больше всего мотивирует:"
       },
       "options": {
         "V": {
           "fr": "Une vision claire",
           "en": "A clear vision",
           "ar": "رؤية واضحة",
-          "de": "A clear vision",
-          "esp": "A clear vision",
-          "it": "A clear vision"
+          "de": "Eine klare Vision",
+          "esp": "Una visión clara",
+          "it": "Una visione chiara",
+          "ko": "명확한 비전",
+          "ja": "明確なビジョン",
+          "zh": "清晰的愿景",
+          "pt": "Uma visão clara",
+          "tr": "Net bir vizyon",
+          "ru": "Четкое видение"
         },
         "A": {
           "fr": "Des encouragements verbaux",
           "en": "Verbal encouragement",
           "ar": "تشجيع لفظي",
-          "de": "Verbal encouragement",
-          "esp": "Verbal encouragement",
-          "it": "Verbal encouragement"
+          "de": "Verbale Ermutigung",
+          "esp": "estímulo verbal",
+          "it": "Incoraggiamento verbale",
+          "ko": "언어적 격려",
+          "ja": "言葉による励まし",
+          "zh": "口头鼓励",
+          "pt": "Encorajamento verbal",
+          "tr": "Sözlü teşvik",
+          "ru": "Словесное поощрение"
         },
         "R": {
           "fr": "Un plan écrit",
           "en": "A written plan",
           "ar": "خطة مكتوبة",
-          "de": "A written plan",
-          "esp": "A written plan",
-          "it": "A written plan"
+          "de": "Ein schriftlicher Plan",
+          "esp": "Un plan escrito",
+          "it": "Un piano scritto",
+          "ko": "서면 계획",
+          "ja": "書面による計画",
+          "zh": "书面计划",
+          "pt": "Um plano escrito",
+          "tr": "Yazılı bir plan",
+          "ru": "Письменный план"
         },
         "K": {
           "fr": "Un défi concret",
           "en": "A concrete challenge",
           "ar": "تحدٍ عملي",
-          "de": "A concrete challenge",
-          "esp": "A concrete challenge",
-          "it": "A concrete challenge"
+          "de": "Eine konkrete Herausforderung",
+          "esp": "Un desafío concreto",
+          "it": "Una sfida concreta",
+          "ko": "구체적인 도전",
+          "ja": "具体的な課題",
+          "zh": "具体的挑战",
+          "pt": "Um desafio concreto",
+          "tr": "Somut bir meydan okuma",
+          "ru": "Конкретная задача"
         }
       }
     },
@@ -445,42 +745,72 @@
         "fr": "Pour t’organiser :",
         "en": "To organize yourself:",
         "ar": "لتنظيم نفسك:",
-        "de": "To organize yourself:",
-        "esp": "To organize yourself:",
-        "it": "To organize yourself:"
+        "de": "So organisieren Sie sich:",
+        "esp": "Para organizarte:",
+        "it": "Per organizzarti:",
+        "ko": "자신을 정리하려면:",
+        "ja": "自分自身を整理するには:",
+        "zh": "组织自己：",
+        "pt": "Para se organizar:",
+        "tr": "Kendinizi organize etmek için:",
+        "ru": "Чтобы организовать себя:"
       },
       "options": {
         "V": {
           "fr": "Tu visualises ton planning",
           "en": "You visualize your schedule",
           "ar": "تُصوّر جدولك",
-          "de": "You visualize your schedule",
-          "esp": "You visualize your schedule",
-          "it": "You visualize your schedule"
+          "de": "Sie visualisieren Ihren Zeitplan",
+          "esp": "Visualizas tu agenda",
+          "it": "Visualizza il tuo programma",
+          "ko": "당신은 당신의 일정을 시각화",
+          "ja": "スケジュールを視覚化します",
+          "zh": "你可视化你的日程安排",
+          "pt": "Você visualiza sua programação",
+          "tr": "Programınızı görselleştirirsiniz",
+          "ru": "Вы визуализируете свой график"
         },
         "A": {
           "fr": "Tu en parles à voix haute",
           "en": "You talk about it out loud",
           "ar": "تتحدث بصوت عالٍ",
-          "de": "You talk about it out loud",
-          "esp": "You talk about it out loud",
-          "it": "You talk about it out loud"
+          "de": "Du sprichst laut darüber",
+          "esp": "hablas de ello en voz alta",
+          "it": "Ne parli ad alta voce",
+          "ko": "당신은 그것에 대해 큰 소리로 이야기합니다",
+          "ja": "あなたはそれについて大声で話します",
+          "zh": "你大声谈论它",
+          "pt": "Você fala sobre isso em voz alta",
+          "tr": "Bunun hakkında yüksek sesle konuşuyorsun",
+          "ru": "Ты говоришь об этом вслух"
         },
         "R": {
           "fr": "Tu écris des listes",
           "en": "You write lists",
           "ar": "تكتب قوائم",
-          "de": "You write lists",
-          "esp": "You write lists",
-          "it": "You write lists"
+          "de": "Sie schreiben Listen",
+          "esp": "tu escribes listas",
+          "it": "Scrivi elenchi",
+          "ko": "당신은 목록을 작성",
+          "ja": "あなたはリストを書きます",
+          "zh": "你写清单",
+          "pt": "Você escreve listas",
+          "tr": "Listeler yazıyorsun",
+          "ru": "Вы пишете списки"
         },
         "K": {
           "fr": "Tu avances étape par étape",
           "en": "You proceed step by step",
           "ar": "تتقدّم خطوة بخطوة",
-          "de": "You proceed step by step",
-          "esp": "You proceed step by step",
-          "it": "You proceed step by step"
+          "de": "Sie gehen Schritt für Schritt vor",
+          "esp": "Procedes paso a paso.",
+          "it": "Procedi per gradi",
+          "ko": "단계별로 진행하시면 됩니다",
+          "ja": "一歩ずつ進んでいくと",
+          "zh": "你一步步进行",
+          "pt": "Você prossegue passo a passo",
+          "tr": "Adım adım ilerliyorsunuz",
+          "ru": "Вы действуете шаг за шагом"
         }
       }
     },
@@ -489,42 +819,72 @@
         "fr": "Tu préfères apprendre :",
         "en": "You prefer to learn:",
         "ar": "تفضّل التعلّم:",
-        "de": "You prefer to learn:",
-        "esp": "You prefer to learn:",
-        "it": "You prefer to learn:"
+        "de": "Sie lernen am liebsten:",
+        "esp": "Prefieres aprender:",
+        "it": "Preferisci imparare:",
+        "ko": "당신은 다음을 배우기를 선호합니다:",
+        "ja": "あなたは以下のことを学びたいと考えています:",
+        "zh": "您更喜欢学习：",
+        "pt": "Você prefere aprender:",
+        "tr": "Öğrenmeyi tercih edersiniz:",
+        "ru": "Вы предпочитаете изучать:"
       },
       "options": {
         "V": {
           "fr": "En regardant",
           "en": "By watching",
           "ar": "بالمشاهدة",
-          "de": "By watching",
-          "esp": "By watching",
-          "it": "By watching"
+          "de": "Durch Zuschauen",
+          "esp": "mirando",
+          "it": "Guardando",
+          "ko": "시청함으로써",
+          "ja": "見ることで",
+          "zh": "通过观看",
+          "pt": "Observando",
+          "tr": "İzleyerek",
+          "ru": "Наблюдая"
         },
         "A": {
           "fr": "En écoutant",
           "en": "By listening",
           "ar": "بالاستماع",
-          "de": "By listening",
-          "esp": "By listening",
-          "it": "By listening"
+          "de": "Durch Zuhören",
+          "esp": "escuchando",
+          "it": "Ascoltando",
+          "ko": "들으면서",
+          "ja": "聞くことで",
+          "zh": "通过聆听",
+          "pt": "Ao ouvir",
+          "tr": "Dinleyerek",
+          "ru": "Слушая"
         },
         "R": {
           "fr": "En lisant",
           "en": "By reading",
           "ar": "بالقراءة",
-          "de": "By reading",
-          "esp": "By reading",
-          "it": "By reading"
+          "de": "Durch Lesen",
+          "esp": "leyendo",
+          "it": "Leggendo",
+          "ko": "독서로",
+          "ja": "読むことで",
+          "zh": "通过阅读",
+          "pt": "Ao ler",
+          "tr": "Okuyarak",
+          "ru": "Читая"
         },
         "K": {
           "fr": "En faisant",
           "en": "By doing",
           "ar": "بالممارسة",
-          "de": "By doing",
-          "esp": "By doing",
-          "it": "By doing"
+          "de": "Indem man es tut",
+          "esp": "Al hacer",
+          "it": "Facendo",
+          "ko": "함으로써",
+          "ja": "することで",
+          "zh": "通过做",
+          "pt": "Fazendo",
+          "tr": "Yaparak",
+          "ru": "Делая"
         }
       }
     },
@@ -533,42 +893,72 @@
         "fr": "Lors d’un feedback, tu préfères :",
         "en": "During feedback, you prefer:",
         "ar": "أثناء التغذية الراجعة، تفضّل:",
-        "de": "During feedback, you prefer:",
-        "esp": "During feedback, you prefer:",
-        "it": "During feedback, you prefer:"
+        "de": "Beim Feedback bevorzugen Sie:",
+        "esp": "Durante la retroalimentación, prefieres:",
+        "it": "Durante il feedback, preferisci:",
+        "ko": "피드백 중에는 다음을 선호합니다.",
+        "ja": "フィードバック中に次のことを好みます。",
+        "zh": "在反馈过程中，您更喜欢：",
+        "pt": "Durante o feedback, você prefere:",
+        "tr": "Geri bildirim sırasında şunları tercih edersiniz:",
+        "ru": "Во время обратной связи вы предпочитаете:"
       },
       "options": {
         "V": {
           "fr": "Des exemples visuels",
           "en": "Visual examples",
           "ar": "أمثلة مرئية",
-          "de": "Visual examples",
-          "esp": "Visual examples",
-          "it": "Visual examples"
+          "de": "Visuelle Beispiele",
+          "esp": "Ejemplos visuales",
+          "it": "Esempi visivi",
+          "ko": "시각적 예",
+          "ja": "視覚的な例",
+          "zh": "视觉示例",
+          "pt": "Exemplos visuais",
+          "tr": "Görsel örnekler",
+          "ru": "Наглядные примеры"
         },
         "A": {
           "fr": "Une discussion",
           "en": "A discussion",
           "ar": "نقاش",
-          "de": "A discussion",
-          "esp": "A discussion",
-          "it": "A discussion"
+          "de": "Eine Diskussion",
+          "esp": "una discusión",
+          "it": "Una discussione",
+          "ko": "토론",
+          "ja": "ディスカッション",
+          "zh": "一场讨论",
+          "pt": "Uma discussão",
+          "tr": "Bir tartışma",
+          "ru": "Обсуждение"
         },
         "R": {
           "fr": "Un retour écrit",
           "en": "Written feedback",
           "ar": "ملاحظات مكتوبة",
-          "de": "Written feedback",
-          "esp": "Written feedback",
-          "it": "Written feedback"
+          "de": "Schriftliches Feedback",
+          "esp": "Comentarios escritos",
+          "it": "Feedback scritto",
+          "ko": "서면 피드백",
+          "ja": "書面によるフィードバック",
+          "zh": "书面反馈",
+          "pt": "Feedback escrito",
+          "tr": "Yazılı geri bildirim",
+          "ru": "Письменный отзыв"
         },
         "K": {
           "fr": "Des actions à corriger",
           "en": "Actions to correct",
           "ar": "إجراءات عملية للتصحيح",
-          "de": "Actions to correct",
-          "esp": "Actions to correct",
-          "it": "Actions to correct"
+          "de": "Maßnahmen zur Korrektur",
+          "esp": "Acciones para corregir",
+          "it": "Azioni da correggere",
+          "ko": "수정 조치",
+          "ja": "修正するアクション",
+          "zh": "纠正措施",
+          "pt": "Ações para corrigir",
+          "tr": "Düzeltilecek eylemler",
+          "ru": "Действия по исправлению"
         }
       }
     },
@@ -577,42 +967,72 @@
         "fr": "Quand tu comprends vite, c’est parce que :",
         "en": "When you understand quickly, it's because:",
         "ar": "عندما تفهم بسرعة، فذلك لأن:",
-        "de": "When you understand quickly, it's because:",
-        "esp": "When you understand quickly, it's because:",
-        "it": "When you understand quickly, it's because:"
+        "de": "Wenn Sie es schnell verstehen, liegt das daran:",
+        "esp": "Cuando entiendes rápido es porque:",
+        "it": "Quando capisci velocemente, è perché:",
+        "ko": "빨리 이해할 수 있는 이유는 다음과 같습니다.",
+        "ja": "すぐに理解できるのは、次のような理由からです。",
+        "zh": "当你理解得很快时，是因为：",
+        "pt": "Quando você entende rapidamente, é porque:",
+        "tr": "Çabuk anladığınızda bunun nedeni şudur:",
+        "ru": "Когда понимаешь быстро, это потому что:"
       },
       "options": {
         "V": {
           "fr": "Le contenu est clair visuellement",
           "en": "The content is visually clear",
           "ar": "المحتوى واضح بصريًا",
-          "de": "The content is visually clear",
-          "esp": "The content is visually clear",
-          "it": "The content is visually clear"
+          "de": "Der Inhalt ist visuell klar",
+          "esp": "El contenido es visualmente claro.",
+          "it": "Il contenuto è visivamente chiaro",
+          "ko": "내용이 시각적으로 명확합니다.",
+          "ja": "内容が視覚的にわかりやすい",
+          "zh": "内容直观清晰",
+          "pt": "O conteúdo é visualmente claro",
+          "tr": "İçerik görsel olarak anlaşılır",
+          "ru": "Содержимое визуально понятно"
         },
         "A": {
           "fr": "L’explication est fluide",
           "en": "The explanation is fluid",
           "ar": "الشرح سلس",
-          "de": "The explanation is fluid",
-          "esp": "The explanation is fluid",
-          "it": "The explanation is fluid"
+          "de": "Die Erklärung ist fließend",
+          "esp": "La explicación es fluida.",
+          "it": "La spiegazione è fluida",
+          "ko": "설명이 유동적이네요",
+          "ja": "説明が流動的",
+          "zh": "解释很流畅",
+          "pt": "A explicação é fluida",
+          "tr": "Açıklama akıcı",
+          "ru": "Объяснение гибкое"
         },
         "R": {
           "fr": "Le texte est bien structuré",
           "en": "The text is well structured",
           "ar": "النص مُنظَّم جيدًا",
-          "de": "The text is well structured",
-          "esp": "The text is well structured",
-          "it": "The text is well structured"
+          "de": "Der Text ist gut strukturiert",
+          "esp": "El texto está bien estructurado.",
+          "it": "Il testo è ben strutturato",
+          "ko": "글의 구조가 잘 잡혀있습니다",
+          "ja": "文章がよく構成されている",
+          "zh": "文本结构良好",
+          "pt": "O texto está bem estruturado",
+          "tr": "Metin iyi yapılandırılmıştır",
+          "ru": "Текст хорошо структурирован"
         },
         "K": {
           "fr": "Tu es impliqué physiquement",
           "en": "You are physically involved",
           "ar": "تكون منخرطًا جسديًا",
-          "de": "You are physically involved",
-          "esp": "You are physically involved",
-          "it": "You are physically involved"
+          "de": "Sie sind körperlich beteiligt",
+          "esp": "Estás físicamente involucrado",
+          "it": "Sei coinvolto fisicamente",
+          "ko": "당신은 육체적으로 관련되어 있습니다",
+          "ja": "あなたは物理的に関与しています",
+          "zh": "你身体上参与其中",
+          "pt": "Você está fisicamente envolvido",
+          "tr": "Fiziksel olarak dahil oluyorsunuz",
+          "ru": "Вы физически вовлечены"
         }
       }
     },
@@ -621,42 +1041,72 @@
         "fr": "Tu préfères les formations :",
         "en": "You prefer trainings that are:",
         "ar": "تفضّل الدورات التي تكون:",
-        "de": "You prefer trainings that are:",
-        "esp": "You prefer trainings that are:",
-        "it": "You prefer trainings that are:"
+        "de": "Sie bevorzugen Schulungen, die:",
+        "esp": "Prefieres capacitaciones que sean:",
+        "it": "Preferisci corsi di formazione che siano:",
+        "ko": "귀하는 다음과 같은 교육을 선호합니다:",
+        "ja": "次のようなトレーニングを好みます。",
+        "zh": "您更喜欢以下培训：",
+        "pt": "Você prefere treinamentos que sejam:",
+        "tr": "Aşağıdaki eğitimleri tercih edersiniz:",
+        "ru": "Вы предпочитаете тренинги, которые:"
       },
       "options": {
         "V": {
           "fr": "Vidéo & infographies",
           "en": "Video & infographics",
           "ar": "فيديو وإنفوجرافيك",
-          "de": "Video & infographics",
-          "esp": "Video & infographics",
-          "it": "Video & infographics"
+          "de": "Video und Infografiken",
+          "esp": "Vídeo e infografías",
+          "it": "Video e infografiche",
+          "ko": "비디오 및 인포그래픽",
+          "ja": "ビデオとインフォグラフィックス",
+          "zh": "视频和信息图表",
+          "pt": "Vídeo e infográficos",
+          "tr": "Video ve infografikler",
+          "ru": "Видео и инфографика"
         },
         "A": {
           "fr": "Interactives à l’oral",
           "en": "Interactive and oral",
           "ar": "تفاعلية شفهية",
-          "de": "Interactive and oral",
-          "esp": "Interactive and oral",
-          "it": "Interactive and oral"
+          "de": "Interaktiv und mündlich",
+          "esp": "Interactivo y oral",
+          "it": "Interattivo e orale",
+          "ko": "대화형 및 구두",
+          "ja": "インタラクティブかつ口頭で",
+          "zh": "互动和口头",
+          "pt": "Interativo e oral",
+          "tr": "İnteraktif ve sözlü",
+          "ru": "Интерактивный и устный"
         },
         "R": {
           "fr": "Basées sur des supports écrits",
           "en": "Based on written materials",
           "ar": "تعتمد على مواد مكتوبة",
-          "de": "Based on written materials",
-          "esp": "Based on written materials",
-          "it": "Based on written materials"
+          "de": "Basierend auf schriftlichen Materialien",
+          "esp": "Basado en materiales escritos.",
+          "it": "Basato su materiali scritti",
+          "ko": "서면 자료를 기반으로",
+          "ja": "書面による資料に基づく",
+          "zh": "根据书面材料",
+          "pt": "Com base em materiais escritos",
+          "tr": "Yazılı materyallere dayanarak",
+          "ru": "На основе письменных материалов"
         },
         "K": {
           "fr": "Très pratiques",
           "en": "Very practical",
           "ar": "عملية جدًا",
-          "de": "Very practical",
-          "esp": "Very practical",
-          "it": "Very practical"
+          "de": "Sehr praktisch",
+          "esp": "Muy practico",
+          "it": "Molto pratico",
+          "ko": "매우 실용적",
+          "ja": "非常に実用的",
+          "zh": "很实用",
+          "pt": "Muito prático",
+          "tr": "Çok pratik",
+          "ru": "Очень практично"
         }
       }
     },
@@ -665,42 +1115,72 @@
         "fr": "Quand tu prépares un examen/projet :",
         "en": "When you prepare for an exam/project:",
         "ar": "عند التحضير لامتحان/مشروع:",
-        "de": "When you prepare for an exam/project:",
-        "esp": "When you prepare for an exam/project:",
-        "it": "When you prepare for an exam/project:"
+        "de": "Wenn Sie sich auf eine Prüfung/ein Projekt vorbereiten:",
+        "esp": "Cuando te preparas para un examen/proyecto:",
+        "it": "Quando ti prepari per un esame/progetto:",
+        "ko": "시험/프로젝트를 준비할 때:",
+        "ja": "試験/プロジェクトの準備をするとき:",
+        "zh": "当您准备考试/项目时：",
+        "pt": "Quando você se prepara para um exame/projeto:",
+        "tr": "Bir sınava/projeye hazırlanırken:",
+        "ru": "Когда вы готовитесь к экзамену/проекту:"
       },
       "options": {
         "V": {
           "fr": "Tu fais des schémas",
           "en": "You make diagrams",
           "ar": "ترسم مخططات",
-          "de": "You make diagrams",
-          "esp": "You make diagrams",
-          "it": "You make diagrams"
+          "de": "Sie erstellen Diagramme",
+          "esp": "tu haces diagramas",
+          "it": "Tu fai diagrammi",
+          "ko": "당신은 다이어그램을 만듭니다",
+          "ja": "図を作成するのはあなたです",
+          "zh": "你做图表",
+          "pt": "Você faz diagramas",
+          "tr": "Diyagramlar yaparsın",
+          "ru": "Вы составляете диаграммы"
         },
         "A": {
           "fr": "Tu expliques à quelqu’un",
           "en": "You explain to someone",
           "ar": "تشرح لشخص ما",
-          "de": "You explain to someone",
-          "esp": "You explain to someone",
-          "it": "You explain to someone"
+          "de": "Du erklärst es jemandem",
+          "esp": "Le explicas a alguien",
+          "it": "Lo spieghi a qualcuno",
+          "ko": "당신은 누군가에게 설명",
+          "ja": "あなたは誰かに説明します",
+          "zh": "你向某人解释",
+          "pt": "Você explica para alguém",
+          "tr": "Birine açıklayacaksın",
+          "ru": "Ты объясняешь кому-то"
         },
         "R": {
           "fr": "Tu écris et réécris",
           "en": "You write and rewrite",
           "ar": "تكتب وتعيد الكتابة",
-          "de": "You write and rewrite",
-          "esp": "You write and rewrite",
-          "it": "You write and rewrite"
+          "de": "Sie schreiben und schreiben um",
+          "esp": "Escribes y reescribes",
+          "it": "Scrivi e riscrivi",
+          "ko": "당신은 쓰고 다시 쓴다",
+          "ja": "あなたは書いて書き直します",
+          "zh": "你写并重写",
+          "pt": "Você escreve e reescreve",
+          "tr": "Yazıyorsun ve yeniden yazıyorsun",
+          "ru": "Ты пишешь и переписываешь"
         },
         "K": {
           "fr": "Tu t’entraînes concrètement",
           "en": "You practice concretely",
           "ar": "تتدرّب عمليًا",
-          "de": "You practice concretely",
-          "esp": "You practice concretely",
-          "it": "You practice concretely"
+          "de": "Sie üben konkret",
+          "esp": "Practicas concretamente",
+          "it": "Ti eserciti concretamente",
+          "ko": "구체적으로 실천하고 계시네요",
+          "ja": "具体的に練習しているんですね",
+          "zh": "你具体实践一下",
+          "pt": "Você pratica concretamente",
+          "tr": "Somut olarak pratik yapıyorsun",
+          "ru": "Вы практикуете конкретно"
         }
       }
     },
@@ -709,42 +1189,72 @@
         "fr": "Tu te décrirais comme quelqu’un qui :",
         "en": "You would describe yourself as someone who:",
         "ar": "تصف نفسك بأنك شخص:",
-        "de": "You would describe yourself as someone who:",
-        "esp": "You would describe yourself as someone who:",
-        "it": "You would describe yourself as someone who:"
+        "de": "Sie würden sich selbst als jemanden beschreiben, der:",
+        "esp": "Te describirías a ti mismo como alguien que:",
+        "it": "Ti descriveresti come qualcuno che:",
+        "ko": "당신은 자신을 다음과 같은 사람으로 묘사할 것입니다.",
+        "ja": "あなたは自分自身を次のような人だと表現します。",
+        "zh": "您会将自己描述为：",
+        "pt": "Você se descreveria como alguém que:",
+        "tr": "Kendinizi şu özelliklere sahip biri olarak tanımlarsınız:",
+        "ru": "Вы бы описали себя как человека, который:"
       },
       "options": {
         "V": {
           "fr": "Observe beaucoup",
           "en": "Observes a lot",
           "ar": "يراقب كثيرًا",
-          "de": "Observes a lot",
-          "esp": "Observes a lot",
-          "it": "Observes a lot"
+          "de": "Beobachtet viel",
+          "esp": "observa mucho",
+          "it": "Osserva molto",
+          "ko": "많이 관찰한다",
+          "ja": "たくさん観察します",
+          "zh": "观察很多",
+          "pt": "Observa muito",
+          "tr": "Çok gözlemliyor",
+          "ru": "Много наблюдает"
         },
         "A": {
           "fr": "Écoute beaucoup",
           "en": "Listens a lot",
           "ar": "يستمع كثيرًا",
-          "de": "Listens a lot",
-          "esp": "Listens a lot",
-          "it": "Listens a lot"
+          "de": "Hört viel zu",
+          "esp": "escucha mucho",
+          "it": "Ascolta molto",
+          "ko": "많이 듣는다",
+          "ja": "よく聞く",
+          "zh": "听了很多",
+          "pt": "Ouve muito",
+          "tr": "Çok dinler",
+          "ru": "Много слушает"
         },
         "R": {
           "fr": "Lit et analyse",
           "en": "Reads and analyzes",
           "ar": "يقرأ ويحلل",
-          "de": "Reads and analyzes",
-          "esp": "Reads and analyzes",
-          "it": "Reads and analyzes"
+          "de": "Liest und analysiert",
+          "esp": "Lee y analiza",
+          "it": "Legge e analizza",
+          "ko": "읽기 및 분석",
+          "ja": "読み取りと分析",
+          "zh": "阅读和分析",
+          "pt": "Lê e analisa",
+          "tr": "Okur ve analiz eder",
+          "ru": "Читает и анализирует"
         },
         "K": {
           "fr": "Bouge et agit",
           "en": "Moves and acts",
           "ar": "يتحرك ويعمل",
-          "de": "Moves and acts",
-          "esp": "Moves and acts",
-          "it": "Moves and acts"
+          "de": "Bewegt und handelt",
+          "esp": "Se mueve y actúa",
+          "it": "Si muove e agisce",
+          "ko": "움직이고 행동한다",
+          "ja": "動いて行動する",
+          "zh": "动作和动作",
+          "pt": "Move e age",
+          "tr": "Hareket eder ve davranır",
+          "ru": "Движется и действует"
         }
       }
     },
@@ -753,42 +1263,72 @@
         "fr": "Tu apprends mieux quand :",
         "en": "You learn better when:",
         "ar": "تتعلّم بشكل أفضل عندما:",
-        "de": "You learn better when:",
-        "esp": "You learn better when:",
-        "it": "You learn better when:"
+        "de": "Sie lernen besser, wenn:",
+        "esp": "Aprendes mejor cuando:",
+        "it": "Impari meglio quando:",
+        "ko": "다음과 같은 경우에 더 잘 배울 수 있습니다.",
+        "ja": "次の場合に学習効果が高まります。",
+        "zh": "在以下情况下你会学得更好：",
+        "pt": "Você aprende melhor quando:",
+        "tr": "Aşağıdaki durumlarda daha iyi öğrenirsiniz:",
+        "ru": "Вы учитесь лучше, когда:"
       },
       "options": {
         "V": {
           "fr": "C’est illustré",
           "en": "It’s illustrated",
           "ar": "يكون مُصوّرًا",
-          "de": "It’s illustrated",
-          "esp": "It’s illustrated",
-          "it": "It’s illustrated"
+          "de": "Es ist illustriert",
+          "esp": "esta ilustrado",
+          "it": "È illustrato",
+          "ko": "일러스트로 되어있어요",
+          "ja": "図示されています",
+          "zh": "已如图所示",
+          "pt": "Está ilustrado",
+          "tr": "Resimlendirilmiştir",
+          "ru": "Это проиллюстрировано"
         },
         "A": {
           "fr": "C’est expliqué oralement",
           "en": "It’s explained orally",
           "ar": "يُشرح شفهيًا",
-          "de": "It’s explained orally",
-          "esp": "It’s explained orally",
-          "it": "It’s explained orally"
+          "de": "Es wird mündlich erklärt",
+          "esp": "Se explica oralmente",
+          "it": "È spiegato oralmente",
+          "ko": "말로 설명이 되어있어요",
+          "ja": "口頭で説明されます",
+          "zh": "是口头解释的",
+          "pt": "É explicado oralmente",
+          "tr": "Sözlü olarak anlatılıyor",
+          "ru": "Это объясняется устно"
         },
         "R": {
           "fr": "C’est détaillé par écrit",
           "en": "It’s detailed in writing",
           "ar": "يكون مفصلًا كتابيًا",
-          "de": "It’s detailed in writing",
-          "esp": "It’s detailed in writing",
-          "it": "It’s detailed in writing"
+          "de": "Es ist schriftlich detailliert",
+          "esp": "Está detallado por escrito.",
+          "it": "È dettagliato per iscritto",
+          "ko": "글로 자세히 나와있어요",
+          "ja": "書面で詳しく書いてあります",
+          "zh": "书面上写得很详细",
+          "pt": "Está detalhado por escrito",
+          "tr": "Yazılı olarak detaylandırılmıştır",
+          "ru": "Подробно написано в письме"
         },
         "K": {
           "fr": "C’est expérimental",
           "en": "It’s experimental",
           "ar": "يكون تجريبيًا/عمليًا",
-          "de": "It’s experimental",
-          "esp": "It’s experimental",
-          "it": "It’s experimental"
+          "de": "Es ist experimentell",
+          "esp": "es experimental",
+          "it": "È sperimentale",
+          "ko": "실험적이다",
+          "ja": "実験的です",
+          "zh": "这是实验性的",
+          "pt": "É experimental",
+          "tr": "Bu deneysel",
+          "ru": "Это экспериментально"
         }
       }
     },
@@ -797,42 +1337,72 @@
         "fr": "Tu préfères recevoir une consigne :",
         "en": "You prefer receiving instructions:",
         "ar": "تفضّل تلقّي التعليمات:",
-        "de": "You prefer receiving instructions:",
-        "esp": "You prefer receiving instructions:",
-        "it": "You prefer receiving instructions:"
+        "de": "Sie bevorzugen eine Anleitung:",
+        "esp": "Prefieres recibir instrucciones:",
+        "it": "Preferisci ricevere istruzioni:",
+        "ko": "당신은 지시를 받는 것을 선호합니다:",
+        "ja": "指示を受けることを希望する場合:",
+        "zh": "您更喜欢接收指示：",
+        "pt": "Você prefere receber instruções:",
+        "tr": "Talimat almayı tercih ediyorsunuz:",
+        "ru": "Вы предпочитаете получать инструкции:"
       },
       "options": {
         "V": {
           "fr": "Avec un visuel",
           "en": "With a visual",
           "ar": "مع مرئي",
-          "de": "With a visual",
-          "esp": "With a visual",
-          "it": "With a visual"
+          "de": "Mit einem Visuellen",
+          "esp": "con una visual",
+          "it": "Con una visuale",
+          "ko": "비주얼로",
+          "ja": "ビジュアル付き",
+          "zh": "凭借视觉",
+          "pt": "Com um visual",
+          "tr": "Bir görsel ile",
+          "ru": "С визуальным эффектом"
         },
         "A": {
           "fr": "À l’oral",
           "en": "Orally",
           "ar": "شفهيًا",
-          "de": "Orally",
-          "esp": "Orally",
-          "it": "Orally"
+          "de": "Oral",
+          "esp": "Oralmente",
+          "it": "Oralmente",
+          "ko": "구두로",
+          "ja": "口頭で",
+          "zh": "口头",
+          "pt": "Oralmente",
+          "tr": "sözlü olarak",
+          "ru": "Устно"
         },
         "R": {
           "fr": "Par écrit",
           "en": "In writing",
           "ar": "كتابيًا",
-          "de": "In writing",
-          "esp": "In writing",
-          "it": "In writing"
+          "de": "Schriftlich",
+          "esp": "Escrito",
+          "it": "Per iscritto",
+          "ko": "서면으로",
+          "ja": "書面にて",
+          "zh": "书面形式",
+          "pt": "Por escrito",
+          "tr": "Yazılı olarak",
+          "ru": "В письменной форме"
         },
         "K": {
           "fr": "En démonstration",
           "en": "By demonstration",
           "ar": "بالعرض/التجربة",
-          "de": "By demonstration",
-          "esp": "By demonstration",
-          "it": "By demonstration"
+          "de": "Durch Demonstration",
+          "esp": "Por demostración",
+          "it": "Per dimostrazione",
+          "ko": "시연으로",
+          "ja": "デモンストレーションによる",
+          "zh": "通过演示",
+          "pt": "Por demonstração",
+          "tr": "Gösteri yoluyla",
+          "ru": "По демонстрации"
         }
       }
     },
@@ -841,42 +1411,72 @@
         "fr": "Quand tu enseignes à quelqu’un :",
         "en": "When you teach someone:",
         "ar": "عند تعليم شخص ما:",
-        "de": "When you teach someone:",
-        "esp": "When you teach someone:",
-        "it": "When you teach someone:"
+        "de": "Wenn Sie jemandem etwas beibringen:",
+        "esp": "Cuando le enseñas a alguien:",
+        "it": "Quando insegni a qualcuno:",
+        "ko": "누군가를 가르칠 때:",
+        "ja": "誰かに教えるとき:",
+        "zh": "当你教导某人时：",
+        "pt": "Quando você ensina alguém:",
+        "tr": "Birine öğrettiğinizde:",
+        "ru": "Когда вы учите кого-то:"
       },
       "options": {
         "V": {
           "fr": "Tu montres",
           "en": "You show",
           "ar": "تُظهر",
-          "de": "You show",
-          "esp": "You show",
-          "it": "You show"
+          "de": "Du zeigst",
+          "esp": "tu muestras",
+          "it": "Tu mostri",
+          "ko": "당신은 보여줍니다",
+          "ja": "あなたが示します",
+          "zh": "你展示",
+          "pt": "Você mostra",
+          "tr": "Sen göster",
+          "ru": "Ты показываешь"
         },
         "A": {
           "fr": "Tu expliques",
           "en": "You explain",
           "ar": "تشرح",
-          "de": "You explain",
-          "esp": "You explain",
-          "it": "You explain"
+          "de": "Du erklärst es",
+          "esp": "tu explicas",
+          "it": "Spieghi",
+          "ko": "당신은 설명",
+          "ja": "あなたは説明します",
+          "zh": "你解释一下",
+          "pt": "Você explica",
+          "tr": "Sen açıkla",
+          "ru": "Вы объясняете"
         },
         "R": {
           "fr": "Tu écris",
           "en": "You write",
           "ar": "تكتب",
-          "de": "You write",
-          "esp": "You write",
-          "it": "You write"
+          "de": "Du schreibst",
+          "esp": "tu escribes",
+          "it": "Tu scrivi",
+          "ko": "당신은 쓴다",
+          "ja": "あなたは書きます",
+          "zh": "你写",
+          "pt": "Você escreve",
+          "tr": "Sen yaz",
+          "ru": "Ты пишешь"
         },
         "K": {
           "fr": "Tu fais avec lui",
           "en": "You do it with them",
           "ar": "تفعل معه عمليًا",
-          "de": "You do it with them",
-          "esp": "You do it with them",
-          "it": "You do it with them"
+          "de": "Du machst es mit ihnen",
+          "esp": "lo haces con ellos",
+          "it": "Lo fai con loro",
+          "ko": "당신은 그들과 함께 그것을 할",
+          "ja": "あなたは彼らと一緒にそれをします",
+          "zh": "你和他们一起做",
+          "pt": "Você faz isso com eles",
+          "tr": "Sen onlarla yap",
+          "ru": "Ты делаешь это с ними"
         }
       }
     },
@@ -885,42 +1485,72 @@
         "fr": "Pour apprendre efficacement, tu as surtout besoin de :",
         "en": "To learn effectively, you mostly need to:",
         "ar": "للتعلّم بفعالية، تحتاج غالبًا إلى:",
-        "de": "To learn effectively, you mostly need to:",
-        "esp": "To learn effectively, you mostly need to:",
-        "it": "To learn effectively, you mostly need to:"
+        "de": "Um effektiv zu lernen, müssen Sie vor allem:",
+        "esp": "Para aprender de forma eficaz, lo más necesario es:",
+        "it": "Per apprendere in modo efficace, è necessario principalmente:",
+        "ko": "효과적으로 배우려면 주로 다음이 필요합니다.",
+        "ja": "効果的に学習するには、主に次のことが必要です。",
+        "zh": "为了有效地学习，你主要需要：",
+        "pt": "Para aprender de forma eficaz, você precisa principalmente:",
+        "tr": "Etkili bir şekilde öğrenmek için çoğunlukla şunları yapmanız gerekir:",
+        "ru": "Чтобы эффективно учиться, вам в основном необходимо:"
       },
       "options": {
         "V": {
           "fr": "Voir",
           "en": "To see",
           "ar": "أن ترى",
-          "de": "To see",
-          "esp": "To see",
-          "it": "To see"
+          "de": "Um zu sehen",
+          "esp": "para ver",
+          "it": "Da vedere",
+          "ko": "보려면",
+          "ja": "見る",
+          "zh": "查看",
+          "pt": "Para ver",
+          "tr": "Görmek için",
+          "ru": "Чтобы увидеть"
         },
         "A": {
           "fr": "Entendre",
           "en": "To hear",
           "ar": "أن تسمع",
-          "de": "To hear",
-          "esp": "To hear",
-          "it": "To hear"
+          "de": "Zu hören",
+          "esp": "escuchar",
+          "it": "Ascoltare",
+          "ko": "듣다",
+          "ja": "聞くために",
+          "zh": "听到",
+          "pt": "Para ouvir",
+          "tr": "duymak",
+          "ru": "услышать"
         },
         "R": {
           "fr": "Lire/écrire",
           "en": "To read/write",
           "ar": "أن تقرأ/تكتب",
-          "de": "To read/write",
-          "esp": "To read/write",
-          "it": "To read/write"
+          "de": "Zum Lesen/Schreiben",
+          "esp": "Para leer/escribir",
+          "it": "Leggere/scrivere",
+          "ko": "읽기/쓰기",
+          "ja": "読み取り/書き込みするには",
+          "zh": "读/写",
+          "pt": "Para ler/escrever",
+          "tr": "Okumak/yazmak",
+          "ru": "Чтение/запись"
         },
         "K": {
           "fr": "Faire",
           "en": "To do",
           "ar": "أن تفعل",
-          "de": "To do",
-          "esp": "To do",
-          "it": "To do"
+          "de": "Zu tun",
+          "esp": "Hacer",
+          "it": "Fare",
+          "ko": "해야 할 일",
+          "ja": "やること",
+          "zh": "要做的事",
+          "pt": "Pendência",
+          "tr": "yapmak",
+          "ru": "Делать"
         }
       }
     }

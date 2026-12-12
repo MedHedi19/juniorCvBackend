@@ -1,0 +1,9 @@
+[Unit]
+Description=Daily JuniorCV MongoDB backup
+
+[Timer]
+OnCalendar=*-*-* 03:00:00 Africa/Tunis
+Persistent=true
+
+[Install]
+WantedBy=timers.target

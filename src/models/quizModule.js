@@ -32,6 +32,36 @@ const localizedTextSchema = new mongoose.Schema(
       required: false,
       trim: true,
     },
+    ko: {
+      type: String,
+      required: false,
+      trim: true,
+    },
+    ja: {
+      type: String,
+      required: false,
+      trim: true,
+    },
+    zh: {
+      type: String,
+      required: false,
+      trim: true,
+    },
+    pt: {
+      type: String,
+      required: false,
+      trim: true,
+    },
+    tr: {
+      type: String,
+      required: false,
+      trim: true,
+    },
+    ru: {
+      type: String,
+      required: false,
+      trim: true,
+    },
   },
   { _id: false }
 );

@@ -5,6 +5,8 @@ const {
   getUserById,
   getUserPaymentStatus,
   updateUserPaymentStatus,
+  getUserEmpoweringPaymentStatus,
+  updateUserEmpoweringPaymentStatus,
   getUserChallenges,
   getUserQuizProgress,
 } = require('../controllers/partnerController');
@@ -25,6 +27,8 @@ router.get('/users/:id', getUserById);
 
 router.get('/users/:id/payment', getUserPaymentStatus);
 router.post('/users/:id/payment', updateUserPaymentStatus);
+router.get('/users/:id/empowering-payment', getUserEmpoweringPaymentStatus);
+router.post('/users/:id/empowering-payment', updateUserEmpoweringPaymentStatus);
 
 /**
  * @route   GET /partner/users/:id/challenges

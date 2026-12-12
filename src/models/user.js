@@ -109,6 +109,19 @@ const userSchema = new mongoose.Schema(
       type: String,
       default: null,
     },
+    // Empowering Challenge cash payment status set by admin (hand-to-hand payment, 29 DT)
+    empoweringPaid: {
+      type: Boolean,
+      default: false,
+    },
+    empoweringPaidAt: {
+      type: Date,
+      default: null,
+    },
+    empoweringPaidNote: {
+      type: String,
+      default: null,
+    },
   },
   { timestamps: true }
 );

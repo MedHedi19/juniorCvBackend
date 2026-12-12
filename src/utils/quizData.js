@@ -10,6 +10,8 @@ const getAllQuizNames = () => [];
 
 const loadPersonalityTest = (language = 'fr') => {
   try {
+    const fallbackLanguages = ['fr', 'en', 'ar', 'de', 'esp', 'it', 'ko', 'ja', 'zh', 'pt', 'tr', 'ru'];
+    const languageOrder = [language, ...fallbackLanguages.filter((locale) => locale !== language)];
     const filePath = path.join(__dirname, '../data/personality/personality-test.json');
     if (fs.existsSync(filePath)) {
       const rawData = fs.readFileSync(filePath, 'utf8');
@@ -17,11 +19,11 @@ const loadPersonalityTest = (language = 'fr') => {
 
       const testName = Object.keys(testData)[0];
       const questions = testData[testName].map((question) => ({
-        question: question.question[language] || question.question['fr'] || question.question['en'] || question.question['ar'] || question.question['de'] || question.question['esp'] || question.question['it'],
+        question: languageOrder.map((locale) => question.question[locale]).find(Boolean),
         options: Object.fromEntries(
           Object.entries(question.options).map(([color, texts]) => [
             color,
-            texts[language] || texts['fr'] || texts['en'] || texts['ar'] || texts['de'] || texts['esp'] || texts['it'],
+            languageOrder.map((locale) => texts[locale]).find(Boolean),
           ])
         ),
       }));

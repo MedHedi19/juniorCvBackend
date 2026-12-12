@@ -2,882 +2,1482 @@
   "Postulation": [
     {
       "question": {
-        "fr": "Avant de contacter un recruteur, il faut :",
-        "en": "Before contacting a recruiter, you should:",
-        "ar": "قبل الاتصال بالمجند، يجب:",
-        "de": "Before contacting a recruiter, you should:",
-        "esp": "Before contacting a recruiter, you should:",
-        "it": "Before contacting a recruiter, you should:"
+        "fr": "Avant d’envoyer ta candidature, il est utile de :",
+        "en": "Before sending your application, it is useful to:",
+        "ar": "قبل إرسال طلبك، من المفيد أن:",
+        "de": "Bevor Sie Ihre Bewerbung absenden, ist es sinnvoll:",
+        "esp": "Antes de enviar su solicitud, es útil:",
+        "it": "Prima di inviare la propria candidatura è utile:",
+        "ko": "신청서를 보내기 전에 다음을 수행하는 것이 좋습니다.",
+        "ja": "アプリケーションを送信する前に、次のことを行うと便利です。",
+        "zh": "在发送您的申请之前，以下操作很有用：",
+        "pt": "Antes de enviar a sua candidatura, é útil:",
+        "tr": "Başvurunuzu göndermeden önce şunları yapmanız yararlı olacaktır:",
+        "ru": "Перед отправкой заявки полезно:"
       },
       "options": [
         {
-          "fr": "Lancer un appel à froid sans préparation",
-          "en": "Make a cold call without preparation",
-          "ar": "إجراء مكالمة باردة دون تحضير",
-          "de": "Make a cold call without preparation",
-          "esp": "Make a cold call without preparation",
-          "it": "Make a cold call without preparation"
+          "fr": "Ne rien vérifier",
+          "en": "Check nothing",
+          "ar": "عدم التحقق من أي شيء",
+          "de": "Überprüfen Sie nichts",
+          "esp": "No comprobar nada",
+          "it": "Non controllare nulla",
+          "ko": "아무것도 확인하지 마세요",
+          "ja": "何もチェックしない",
+          "zh": "什么都不检查",
+          "pt": "Não verifique nada",
+          "tr": "Hiçbir şeyi kontrol etme",
+          "ru": "Ничего не проверять"
         },
         {
-          "fr": "Se renseigner sur l’entreprise et préparer son pitch",
-          "en": "Research the company and prepare your pitch",
-          "ar": "البحث عن الشركة والتحضير للعرض",
-          "de": "Research the company and prepare your pitch",
-          "esp": "Research the company and prepare your pitch",
-          "it": "Research the company and prepare your pitch"
+          "fr": "Vérifier l’offre et personnaliser ton dossier",
+          "en": "Check the job and customize your application",
+          "ar": "التحقق من العرض وتخصيص ملفك",
+          "de": "Überprüfen Sie die Stelle und passen Sie Ihre Bewerbung an",
+          "esp": "Consulta el trabajo y personaliza tu solicitud.",
+          "it": "Controlla il lavoro e personalizza la tua candidatura",
+          "ko": "직무를 확인하고 지원서를 맞춤화하세요",
+          "ja": "ジョブを確認してアプリケーションをカスタマイズする",
+          "zh": "检查工作并定制您的应用程序",
+          "pt": "Verifique o trabalho e personalize sua aplicação",
+          "tr": "İşi kontrol edin ve başvurunuzu özelleştirin",
+          "ru": "Проверьте задание и настройте свое приложение"
         },
         {
-          "fr": "Envoyer un SMS générique",
-          "en": "Send a generic SMS",
-          "ar": "إرسال رسالة نصية عامة",
-          "de": "Send a generic SMS",
-          "esp": "Send a generic SMS",
-          "it": "Send a generic SMS"
+          "fr": "Envoyer le même mail à tout le monde",
+          "en": "Send the same email to everyone",
+          "ar": "إرسال نفس البريد الإلكتروني للجميع",
+          "de": "Senden Sie an alle dieselbe E-Mail",
+          "esp": "Enviar el mismo correo electrónico a todos",
+          "it": "Invia la stessa email a tutti",
+          "ko": "모든 사람에게 동일한 이메일 보내기",
+          "ja": "全員に同じメールを送信する",
+          "zh": "向所有人发送同一封电子邮件",
+          "pt": "Envie o mesmo e-mail para todos",
+          "tr": "Herkese aynı e-postayı gönder",
+          "ru": "Отправить одно и то же письмо всем"
         }
       ],
       "correct": {
-        "fr": "Se renseigner sur l’entreprise et préparer son pitch",
-        "en": "Research the company and prepare your pitch",
-        "ar": "البحث عن الشركة والتحضير للعرض",
-        "de": "Research the company and prepare your pitch",
-        "esp": "Research the company and prepare your pitch",
-        "it": "Research the company and prepare your pitch"
+        "fr": "Vérifier l’offre et personnaliser ton dossier",
+        "en": "Check the job and customize your application",
+        "ar": "التحقق من العرض وتخصيص ملفك",
+        "de": "Überprüfen Sie die Stelle und passen Sie Ihre Bewerbung an",
+        "esp": "Consulta el trabajo y personaliza tu solicitud.",
+        "it": "Controlla il lavoro e personalizza la tua candidatura",
+        "ko": "직무를 확인하고 지원서를 맞춤화하세요",
+        "ja": "ジョブを確認してアプリケーションをカスタマイズする",
+        "zh": "检查工作并定制您的应用程序",
+        "pt": "Verifique o trabalho e personalize sua aplicação",
+        "tr": "İşi kontrol edin ve başvurunuzu özelleştirin",
+        "ru": "Проверьте задание и настройте свое приложение"
       }
     },
     {
       "question": {
-        "fr": "Quel est l’objectif d’un pitch de prospection ?",
-        "en": "What is the objective of a prospecting pitch?",
-        "ar": "ما هو هدف عرض التنقيب؟",
-        "de": "What is the objective of a prospecting pitch?",
-        "esp": "What is the objective of a prospecting pitch?",
-        "it": "What is the objective of a prospecting pitch?"
+        "fr": "Quel site est essentiel pour la recherche d’emploi aujourd’hui ?",
+        "en": "Which site is essential for job searching today?",
+        "ar": "أي موقع ضروري للبحث عن عمل اليوم؟",
+        "de": "Welche Website ist heute für die Jobsuche unerlässlich?",
+        "esp": "¿Qué sitio es imprescindible para buscar empleo hoy en día?",
+        "it": "Quale sito è essenziale per la ricerca di lavoro oggi?",
+        "ko": "요즘 취업에 꼭 필요한 사이트는 무엇일까요?",
+        "ja": "今の仕事探しに欠かせないサイトはどれでしょうか？",
+        "zh": "如今哪个网站对于找工作来说是必不可少的？",
+        "pt": "Qual site é essencial para a procura de emprego hoje?",
+        "tr": "Günümüzde iş aramak için hangi site gereklidir?",
+        "ru": "Какой сайт сегодня необходим для поиска работы?"
       },
       "options": [
         {
-          "fr": "Monopoliser la conversation",
-          "en": "Monopolize the conversation",
-          "ar": "الاستحواذ على المحادثة",
-          "de": "Monopolize the conversation",
-          "esp": "Monopolize the conversation",
-          "it": "Monopolize the conversation"
+          "fr": "Registre local papier",
+          "en": "Local paper register",
+          "ar": "سجل محلي ورقي",
+          "de": "Lokales Zeitungsregister",
+          "esp": "registro en papel local",
+          "it": "Registro cartaceo locale",
+          "ko": "지역 서류 등록부",
+          "ja": "ローカルペーパーレジスター",
+          "zh": "本地纸质登记册",
+          "pt": "Registro de papel local",
+          "tr": "Yerel kağıt kaydı",
+          "ru": "Местный бумажный реестр"
         },
         {
-          "fr": "Présenter en 30–60s ce que tu proposes et pourquoi c’est utile",
-          "en": "Present in 30–60s what you offer and why it’s useful",
-          "ar": "تقديم ما تعرضه ولماذا هو مفيد في 30-60 ثانية",
-          "de": "Present in 30–60s what you offer and why it’s useful",
-          "esp": "Present in 30–60s what you offer and why it’s useful",
-          "it": "Present in 30–60s what you offer and why it’s useful"
+          "fr": "Jobboards et sites d’entreprises + LinkedIn",
+          "en": "Job boards and company sites + LinkedIn",
+          "ar": "مواقع الوظائف ومواقع الشركات + لينكد إن",
+          "de": "Jobbörsen und Unternehmensseiten + LinkedIn",
+          "esp": "Bolsas de trabajo y sitios de empresas + LinkedIn",
+          "it": "Bacheche di lavoro e siti aziendali + LinkedIn",
+          "ko": "채용 게시판 및 회사 사이트 + LinkedIn",
+          "ja": "求人サイトと企業サイト + LinkedIn",
+          "zh": "求职板和公司网站 + LinkedIn",
+          "pt": "Quadros de empregos e sites de empresas + LinkedIn",
+          "tr": "İş ilanları ve şirket siteleri + LinkedIn",
+          "ru": "Доски объявлений и сайты компаний + LinkedIn"
         },
         {
-          "fr": "Demander un emploi immédiatement",
-          "en": "Ask for a job immediately",
-          "ar": "طلب وظيفة فورًا",
-          "de": "Ask for a job immediately",
-          "esp": "Ask for a job immediately",
-          "it": "Ask for a job immediately"
+          "fr": "Petites annonces dans le journal uniquement",
+          "en": "Classified ads in the newspaper only",
+          "ar": "إعلانات مبوبة في الصحيفة فقط",
+          "de": "Nur Kleinanzeigen in der Zeitung",
+          "esp": "Anuncios clasificados solo en el periódico.",
+          "it": "Solo annunci economici sui giornali",
+          "ko": "신문에만 게재되는 분류 광고",
+          "ja": "新聞広告のみ",
+          "zh": "仅在报纸上刊登分类广告",
+          "pt": "Anúncios classificados apenas no jornal",
+          "tr": "Yalnızca gazetedeki seri ilanlar",
+          "ru": "Только рекламные объявления в газете"
         }
       ],
       "correct": {
-        "fr": "Présenter en 30–60s ce que tu proposes et pourquoi c’est utile",
-        "en": "Present in 30–60s what you offer and why it’s useful",
-        "ar": "تقديم ما تعرضه ولماذا هو مفيد في 30-60 ثانية",
-        "de": "Present in 30–60s what you offer and why it’s useful",
-        "esp": "Present in 30–60s what you offer and why it’s useful",
-        "it": "Present in 30–60s what you offer and why it’s useful"
+        "fr": "Jobboards et sites d’entreprises + LinkedIn",
+        "en": "Job boards and company sites + LinkedIn",
+        "ar": "مواقع الوظائف ومواقع الشركات + لينكد إن",
+        "de": "Jobbörsen und Unternehmensseiten + LinkedIn",
+        "esp": "Bolsas de trabajo y sitios de empresas + LinkedIn",
+        "it": "Bacheche di lavoro e siti aziendali + LinkedIn",
+        "ko": "채용 게시판 및 회사 사이트 + LinkedIn",
+        "ja": "求人サイトと企業サイト + LinkedIn",
+        "zh": "求职板和公司网站 + LinkedIn",
+        "pt": "Quadros de empregos e sites de empresas + LinkedIn",
+        "tr": "İş ilanları ve şirket siteleri + LinkedIn",
+        "ru": "Доски объявлений и сайты компаний + LinkedIn"
       }
     },
     {
       "question": {
-        "fr": "Lors d’un premier contact téléphonique, tu dois :",
-        "en": "During a first phone contact, you should:",
-        "ar": "أثناء الاتصال الهاتفي الأول، يجب عليك:",
-        "de": "During a first phone contact, you should:",
-        "esp": "During a first phone contact, you should:",
-        "it": "During a first phone contact, you should:"
+        "fr": "Quel objet d’e-mail est recommandé pour postuler ?",
+        "en": "Which email subject is recommended for applying?",
+        "ar": "ما هو موضوع البريد الإلكتروني الموصى به للتقدم للوظيفة؟",
+        "de": "Welcher E-Mail-Betreff empfiehlt sich für die Bewerbung?",
+        "esp": "¿Qué asunto de correo electrónico se recomienda para postularse?",
+        "it": "Quale oggetto email è consigliato per candidarsi?",
+        "ko": "지원 시 어떤 이메일 제목을 추천하시나요?",
+        "ja": "応募にはどのようなメール件名が推奨されますか?",
+        "zh": "建议申请哪个电子邮件主题？",
+        "pt": "Qual assunto de e-mail é recomendado para inscrição?",
+        "tr": "Başvuru için hangi e-posta konusu önerilir?",
+        "ru": "Какую тему электронного письма рекомендуется использовать?"
       },
       "options": [
         {
-          "fr": "Parler de ta vie privée",
-          "en": "Talk about your private life",
-          "ar": "التحدث عن حياتك الخاصة",
-          "de": "Talk about your private life",
-          "esp": "Talk about your private life",
-          "it": "Talk about your private life"
+          "fr": "Vide",
+          "en": "Empty",
+          "ar": "فارغ",
+          "de": "Leer",
+          "esp": "Vacío",
+          "it": "Vuoto",
+          "ko": "비어 있는",
+          "ja": "空の",
+          "zh": "空的",
+          "pt": "Vazio",
+          "tr": "Boş",
+          "ru": "Пустой"
         },
         {
-          "fr": "Exposer brièvement ton intérêt et proposer d’envoyer ton CV",
-          "en": "Briefly state your interest and offer to send your CV",
-          "ar": "عرض اهتمامك بإيجاز وعرض إرسال سيرتك الذاتية",
-          "de": "Briefly state your interest and offer to send your CV",
-          "esp": "Briefly state your interest and offer to send your CV",
-          "it": "Briefly state your interest and offer to send your CV"
+          "fr": "Clair et précis (poste + nom)",
+          "en": "Clear and precise (position + name)",
+          "ar": "واضح ودقيق (المنصب + الاسم)",
+          "de": "Klar und präzise (Position + Name)",
+          "esp": "Claro y preciso (cargo + nombre)",
+          "it": "Chiaro e preciso (posizione + nome)",
+          "ko": "명확하고 정확함(위치 + 이름)",
+          "ja": "明確かつ正確 (役職 + 名前)",
+          "zh": "清晰准确（位置+名称）",
+          "pt": "Claro e preciso (posição + nome)",
+          "tr": "Açık ve kesin (konum + ad)",
+          "ru": "Ясно и точно (должность + имя)"
         },
         {
-          "fr": "Insister jusqu’à obtenir un entretien",
-          "en": "Insist until you get an interview",
-          "ar": "الإصرار حتى تحصل على مقابلة",
-          "de": "Insist until you get an interview",
-          "esp": "Insist until you get an interview",
-          "it": "Insist until you get an interview"
+          "fr": "Très long et détaillé",
+          "en": "Very long and detailed",
+          "ar": "طويل ومفصل جدًا",
+          "de": "Sehr lang und detailliert",
+          "esp": "muy largo y detallado",
+          "it": "Molto lungo e dettagliato",
+          "ko": "매우 길고 상세함",
+          "ja": "非常に長くて詳細な",
+          "zh": "很长很详细",
+          "pt": "Muito longo e detalhado",
+          "tr": "Çok uzun ve detaylı",
+          "ru": "Очень длинно и подробно"
         }
       ],
       "correct": {
-        "fr": "Exposer brièvement ton intérêt et proposer d’envoyer ton CV",
-        "en": "Briefly state your interest and offer to send your CV",
-        "ar": "عرض اهتمامك بإيجاز وعرض إرسال سيرتك الذاتية",
-        "de": "Briefly state your interest and offer to send your CV",
-        "esp": "Briefly state your interest and offer to send your CV",
-        "it": "Briefly state your interest and offer to send your CV"
+        "fr": "Clair et précis (poste + nom)",
+        "en": "Clear and precise (position + name)",
+        "ar": "واضح ودقيق (المنصب + الاسم)",
+        "de": "Klar und präzise (Position + Name)",
+        "esp": "Claro y preciso (cargo + nombre)",
+        "it": "Chiaro e preciso (posizione + nome)",
+        "ko": "명확하고 정확함(위치 + 이름)",
+        "ja": "明確かつ正確 (役職 + 名前)",
+        "zh": "清晰准确（位置+名称）",
+        "pt": "Claro e preciso (posição + nome)",
+        "tr": "Açık ve kesin (konum + ad)",
+        "ru": "Ясно и точно (должность + имя)"
       }
     },
     {
       "question": {
-        "fr": "Dans la prospection physique (porte-à-porte), il est essentiel de :",
-        "en": "In physical prospecting (door-to-door), it is essential to:",
-        "ar": "في التنقيب المادي (من الباب إلى الباب)، من الضروري:",
-        "de": "In physical prospecting (door-to-door), it is essential to:",
-        "esp": "In physical prospecting (door-to-door), it is essential to:",
-        "it": "In physical prospecting (door-to-door), it is essential to:"
+        "fr": "Pour une candidature spontanée, que faire en plus du CV ?",
+        "en": "For a spontaneous application, what to do in addition to the CV?",
+        "ar": "بالنسبة لطلب تلقائي، ماذا تفعل بالإضافة إلى السيرة الذاتية؟",
+        "de": "Was ist bei einer Spontanbewerbung zusätzlich zum Lebenslauf zu beachten?",
+        "esp": "Para una solicitud espontánea, ¿qué hacer además del CV?",
+        "it": "Per una candidatura spontanea cosa fare oltre al CV?",
+        "ko": "자발적인 지원을 하려면 이력서 외에 무엇을 해야 하나요?",
+        "ja": "自発的に応募する場合、履歴書に加えて何をすればよいですか?",
+        "zh": "对于自发申请，除了简历还需要做什么？",
+        "pt": "Para uma candidatura espontânea, o que fazer além do CV?",
+        "tr": "Spontan başvuru için CV'ye ek olarak neler yapılmalı?",
+        "ru": "Для спонтанной заявки, что нужно сделать помимо резюме?"
       },
       "options": [
         {
-          "fr": "Être pressant",
-          "en": "Be pushy",
-          "ar": "أن تكون ملحًا",
-          "de": "Be pushy",
-          "esp": "Be pushy",
-          "it": "Be pushy"
+          "fr": "Rien d’autre",
+          "en": "Nothing else",
+          "ar": "لا شيء آخر",
+          "de": "Sonst nichts",
+          "esp": "Nada más",
+          "it": "Nient'altro",
+          "ko": "다른 건 없어",
+          "ja": "他には何もありません",
+          "zh": "没有别的了",
+          "pt": "Nada mais",
+          "tr": "Başka hiçbir şey yok",
+          "ru": "Ничего больше"
         },
         {
-          "fr": "Présenter ton profil clairement et poliment",
-          "en": "Present your profile clearly and politely",
-          "ar": "عرض ملفك الشخصي بوضوح وبأدب",
-          "de": "Present your profile clearly and politely",
-          "esp": "Present your profile clearly and politely",
-          "it": "Present your profile clearly and politely"
+          "fr": "Rédiger une lettre expliquant ce que tu proposes",
+          "en": "Write a letter explaining what you offer",
+          "ar": "كتابة رسالة توضح ما الذي تقدمه",
+          "de": "Schreiben Sie einen Brief, in dem Sie Ihr Angebot erläutern",
+          "esp": "Escribe una carta explicando lo que ofreces.",
+          "it": "Scrivi una lettera spiegando cosa offri",
+          "ko": "당신이 제공하는 것을 설명하는 편지를 작성",
+          "ja": "あなたが提供するものを説明する手紙を書きます",
+          "zh": "写一封信解释您提供的服务",
+          "pt": "Escreva uma carta explicando o que você oferece",
+          "tr": "Ne sunduğunuzu açıklayan bir mektup yazın",
+          "ru": "Напишите письмо, объяснив, что вы предлагаете"
         },
         {
-          "fr": "Laisser ton CV sur une table sans dire un mot",
-          "en": "Leave your CV on a table without saying a word",
-          "ar": "ترك سيرتك الذاتية على طاولة دون قول كلمة",
-          "de": "Leave your CV on a table without saying a word",
-          "esp": "Leave your CV on a table without saying a word",
-          "it": "Leave your CV on a table without saying a word"
+          "fr": "Envoyer un message générique",
+          "en": "Send a generic message",
+          "ar": "إرسال رسالة عامة",
+          "de": "Senden Sie eine allgemeine Nachricht",
+          "esp": "Enviar un mensaje genérico",
+          "it": "Invia un messaggio generico",
+          "ko": "일반 메시지 보내기",
+          "ja": "一般的なメッセージを送信する",
+          "zh": "发送通用消息",
+          "pt": "Envie uma mensagem genérica",
+          "tr": "Genel bir mesaj gönderin",
+          "ru": "Отправить общее сообщение"
         }
       ],
       "correct": {
-        "fr": "Présenter ton profil clairement et poliment",
-        "en": "Present your profile clearly and politely",
-        "ar": "عرض ملفك الشخصي بوضوح وبأدب",
-        "de": "Present your profile clearly and politely",
-        "esp": "Present your profile clearly and politely",
-        "it": "Present your profile clearly and politely"
+        "fr": "Rédiger une lettre expliquant ce que tu proposes",
+        "en": "Write a letter explaining what you offer",
+        "ar": "كتابة رسالة توضح ما الذي تقدمه",
+        "de": "Schreiben Sie einen Brief, in dem Sie Ihr Angebot erläutern",
+        "esp": "Escribe una carta explicando lo que ofreces.",
+        "it": "Scrivi una lettera spiegando cosa offri",
+        "ko": "당신이 제공하는 것을 설명하는 편지를 작성",
+        "ja": "あなたが提供するものを説明する手紙を書きます",
+        "zh": "写一封信解释您提供的服务",
+        "pt": "Escreva uma carta explicando o que você oferece",
+        "tr": "Ne sunduğunuzu açıklayan bir mektup yazın",
+        "ru": "Напишите письмо, объяснив, что вы предлагаете"
       }
     },
     {
       "question": {
-        "fr": "Quelle information rechercher avant une prospection ?",
-        "en": "Which information to research before prospecting?",
-        "ar": "ما المعلومات التي يجب البحث عنها قبل التنقيب؟",
-        "de": "Which information to research before prospecting?",
-        "esp": "Which information to research before prospecting?",
-        "it": "Which information to research before prospecting?"
+        "fr": "Quel document est parfois demandé en plus du CV ?",
+        "en": "Which document is sometimes required in addition to the CV?",
+        "ar": "أي مستند يتم طلبه أحيانًا بالإضافة إلى السيرة الذاتية؟",
+        "de": "Welches Dokument wird manchmal zusätzlich zum Lebenslauf benötigt?",
+        "esp": "¿Qué documento se exige en ocasiones además del CV?",
+        "it": "Quale documento a volte è richiesto oltre al CV?",
+        "ko": "CV 외에 어떤 서류가 필요한 경우가 있나요?",
+        "ja": "履歴書以外にどの書類が必要になる場合がありますか?",
+        "zh": "除了简历之外，有时还需要哪些文件？",
+        "pt": "Que documento às vezes é exigido além do currículo?",
+        "tr": "Bazen CV'ye ek olarak hangi belge gereklidir?",
+        "ru": "Какой документ иногда требуется помимо резюме?"
       },
       "options": [
+        {
+          "fr": "Ton relevé de comptes",
+          "en": "Your bank statement",
+          "ar": "كشف حسابك البنكي",
+          "de": "Ihr Kontoauszug",
+          "esp": "Tu extracto bancario",
+          "it": "Il tuo estratto conto",
+          "ko": "은행 명세서",
+          "ja": "銀行取引明細書",
+          "zh": "您的银行对账单",
+          "pt": "Seu extrato bancário",
+          "tr": "Banka ekstreniz",
+          "ru": "Ваша банковская выписка"
+        },
+        {
+          "fr": "Attestations de stage ou certificats",
+          "en": "Internship certificates or attestations",
+          "ar": "شهادات التدريب أو الشهادات",
+          "de": "Praktikumszeugnisse oder Atteste",
+          "esp": "Certificados o atestados de prácticas",
+          "it": "Certificati o attestati di tirocinio",
+          "ko": "인턴십 증명서 또는 증명서",
+          "ja": "インターンシップ証明書または証明書",
+          "zh": "实习证明或证明",
+          "pt": "Certificados ou atestados de estágio",
+          "tr": "Staj sertifikaları veya tasdikler",
+          "ru": "Сертификаты или аттестаты о стажировке"
+        },
+        {
+          "fr": "Tes notes complètes de lycée",
+          "en": "Your full high school grades",
+          "ar": "درجاتك الكاملة في المدرسة الثانوية",
+          "de": "Deine vollständigen High-School-Noten",
+          "esp": "Tus calificaciones completas de secundaria",
+          "it": "I tuoi voti completi al liceo",
+          "ko": "전체 고등학교 성적",
+          "ja": "高校での完全な成績",
+          "zh": "您的完整高中成绩",
+          "pt": "Suas notas completas do ensino médio",
+          "tr": "Lise notlarınızın tamamı",
+          "ru": "Ваши полные оценки в средней школе"
+        }
+      ],
+      "correct": {
+        "fr": "Attestations de stage ou certificats",
+        "en": "Internship certificates or attestations",
+        "ar": "شهادات التدريب أو الشهادات",
+        "de": "Praktikumszeugnisse oder Atteste",
+        "esp": "Certificados o atestados de prácticas",
+        "it": "Certificati o attestati di tirocinio",
+        "ko": "인턴십 증명서 또는 증명서",
+        "ja": "インターンシップ証明書または証明書",
+        "zh": "实习证明或证明",
+        "pt": "Certificados ou atestados de estágio",
+        "tr": "Staj sertifikaları veya tasdikler",
+        "ru": "Сертификаты или аттестаты о стажировке"
+      }
+    },
+    {
+      "question": {
+        "fr": "Quand postuler à une offre, il est conseillé de :",
+        "en": "When applying to an offer, it is advisable to:",
+        "ar": "عند التقدم لعرض عمل، من المستحسن:",
+        "de": "Wenn Sie sich auf ein Angebot bewerben, ist es ratsam:",
+        "esp": "Al postularse a una oferta, es recomendable:",
+        "it": "Quando si candida ad un'offerta è consigliabile:",
+        "ko": "제안을 신청할 때 다음을 수행하는 것이 좋습니다.",
+        "ja": "オファーに応募するときは、次のことを行うことをお勧めします。",
+        "zh": "申请优惠时，建议：",
+        "pt": "Ao se candidatar a uma oferta, é aconselhável:",
+        "tr": "Bir teklife başvururken şunları yapmanız önerilir:",
+        "ru": "При подаче заявки желательно:"
+      },
+      "options": [
+        {
+          "fr": "Répondre immédiatement si tu es intéressé",
+          "en": "Respond immediately if you are interested",
+          "ar": "الرد فورًا إذا كنت مهتمًا",
+          "de": "Bei Interesse sofort antworten",
+          "esp": "Responde inmediatamente si estás interesado.",
+          "it": "Rispondi immediatamente se sei interessato",
+          "ko": "관심 있으면 즉시 응답하세요.",
+          "ja": "興味があればすぐに返信してください",
+          "zh": "如果您有兴趣，请立即回复",
+          "pt": "Responda imediatamente se estiver interessado",
+          "tr": "İlgileniyorsanız hemen yanıt verin",
+          "ru": "Ответьте немедленно, если вы заинтересованы"
+        },
+        {
+          "fr": "Attendre des mois",
+          "en": "Wait months",
+          "ar": "الانتظار لعدة أشهر",
+          "de": "Monate warten",
+          "esp": "Espera meses",
+          "it": "Aspetta mesi",
+          "ko": "몇 달 기다려",
+          "ja": "何ヶ月も待ちます",
+          "zh": "等待几个月",
+          "pt": "Espere meses",
+          "tr": "Aylarca bekle",
+          "ru": "Подождите несколько месяцев"
+        },
+        {
+          "fr": "Envoyer des messages privés sans dossier",
+          "en": "Send private messages without an application",
+          "ar": "إرسال رسائل خاصة بدون تقديم ملف",
+          "de": "Senden Sie private Nachrichten ohne Anwendung",
+          "esp": "Enviar mensajes privados sin aplicación",
+          "it": "Invia messaggi privati ​​senza un'applicazione",
+          "ko": "애플리케이션 없이 비공개 메시지 보내기",
+          "ja": "アプリケーションなしでプライベートメッセージを送信する",
+          "zh": "无需应用程序即可发送私人消息",
+          "pt": "Envie mensagens privadas sem um aplicativo",
+          "tr": "Uygulama olmadan özel mesaj gönderin",
+          "ru": "Отправляйте личные сообщения без приложения"
+        }
+      ],
+      "correct": {
+        "fr": "Répondre immédiatement si tu es intéressé",
+        "en": "Respond immediately if you are interested",
+        "ar": "الرد فورًا إذا كنت مهتمًا",
+        "de": "Bei Interesse sofort antworten",
+        "esp": "Responde inmediatamente si estás interesado.",
+        "it": "Rispondi immediatamente se sei interessato",
+        "ko": "관심 있으면 즉시 응답하세요.",
+        "ja": "興味があればすぐに返信してください",
+        "zh": "如果您有兴趣，请立即回复",
+        "pt": "Responda imediatamente se estiver interessado",
+        "tr": "İlgileniyorsanız hemen yanıt verin",
+        "ru": "Ответьте немедленно, если вы заинтересованы"
+      }
+    },
+    {
+      "question": {
+        "fr": "Quel est l’avantage d’appliquer via le site de l’entreprise ?",
+        "en": "What is the advantage of applying via the company's site?",
+        "ar": "ما فائدة التقديم عبر موقع الشركة؟",
+        "de": "Was ist der Vorteil einer Bewerbung über die Website des Unternehmens?",
+        "esp": "¿Cuál es la ventaja de presentar la solicitud a través del sitio de la empresa?",
+        "it": "Qual è il vantaggio di candidarsi tramite il sito dell'azienda?",
+        "ko": "회사 사이트를 통해 지원하면 어떤 이점이 있나요?",
+        "ja": "企業サイトから応募するメリットは何ですか？",
+        "zh": "通过公司网站申请有什么好处？",
+        "pt": "Qual a vantagem de se inscrever pelo site da empresa?",
+        "tr": "Şirketin sitesi üzerinden başvuru yapmanın avantajı nedir?",
+        "ru": "В чем преимущество подачи заявки через сайт компании?"
+      },
+      "options": [
+        {
+          "fr": "Aucune trace de ta candidature",
+          "en": "No trace of your application",
+          "ar": "لا أثر لطلبك",
+          "de": "Von Ihrer Bewerbung keine Spur",
+          "esp": "No hay rastro de tu solicitud.",
+          "it": "Nessuna traccia della tua candidatura",
+          "ko": "귀하의 신청서에 대한 흔적이 없습니다",
+          "ja": "アプリケーションの痕跡が残らない",
+          "zh": "没有您的应用程序的痕迹",
+          "pt": "Nenhum vestígio do seu aplicativo",
+          "tr": "Başvurunuzdan iz yok",
+          "ru": "Никаких следов вашего заявления"
+        },
+        {
+          "fr": "Ton dossier arrive directement au recruteur concerné",
+          "en": "Your file goes directly to the relevant recruiter",
+          "ar": "يصل ملفك مباشرة إلى المسؤول المعني",
+          "de": "Ihre Akte geht direkt an den zuständigen Personalvermittler",
+          "esp": "Su expediente va directamente al reclutador correspondiente",
+          "it": "Il tuo file va direttamente al reclutatore pertinente",
+          "ko": "귀하의 파일은 관련 채용 담당자에게 직접 전달됩니다.",
+          "ja": "あなたのファイルは関連する採用担当者に直接送信されます",
+          "zh": "您的文件将直接发送至相关招聘人员",
+          "pt": "Seu arquivo vai diretamente para o recrutador relevante",
+          "tr": "Dosyanız doğrudan ilgili işe alım görevlisine gider",
+          "ru": "Ваше дело передается непосредственно соответствующему рекрутеру."
+        },
+        {
+          "fr": "C’est plus long, donc meilleur",
+          "en": "It's longer, therefore better",
+          "ar": "أطول، لذلك أفضل",
+          "de": "Es ist länger, also besser",
+          "esp": "Es más largo, por lo tanto mejor.",
+          "it": "È più lungo, quindi migliore",
+          "ko": "더 길어서 더 좋아요",
+          "ja": "長いので良いです",
+          "zh": "它更长，因此更好",
+          "pt": "É mais longo, portanto melhor",
+          "tr": "Daha uzun, dolayısıyla daha iyi",
+          "ru": "Это длиннее, поэтому лучше"
+        }
+      ],
+      "correct": {
+        "fr": "Ton dossier arrive directement au recruteur concerné",
+        "en": "Your file goes directly to the relevant recruiter",
+        "ar": "يصل ملفك مباشرة إلى المسؤول المعني",
+        "de": "Ihre Akte geht direkt an den zuständigen Personalvermittler",
+        "esp": "Su expediente va directamente al reclutador correspondiente",
+        "it": "Il tuo file va direttamente al reclutatore pertinente",
+        "ko": "귀하의 파일은 관련 채용 담당자에게 직접 전달됩니다.",
+        "ja": "あなたのファイルは関連する採用担当者に直接送信されます",
+        "zh": "您的文件将直接发送至相关招聘人员",
+        "pt": "Seu arquivo vai diretamente para o recrutador relevante",
+        "tr": "Dosyanız doğrudan ilgili işe alım görevlisine gider",
+        "ru": "Ваше дело передается непосредственно соответствующему рекрутеру."
+      }
+    },
+    {
+      "question": {
+        "fr": "Que signifie “postuler stratégiquement” ?",
+        "en": "What does 'apply strategically' mean?",
+        "ar": "ماذا يعني 'التقدم بطريقة استراتيجية'؟",
+        "de": "Was bedeutet „strategisch anwenden“?",
+        "esp": "¿Qué significa \"aplicar estratégicamente\"?",
+        "it": "Cosa significa \"applicarsi strategicamente\"?",
+        "ko": "'전략적으로 적용'이란 무엇을 의미하나요?",
+        "ja": "「戦略的に適用する」とはどういう意味ですか?",
+        "zh": "“战略性应用”是什么意思？",
+        "pt": "O que significa 'aplicar estrategicamente'?",
+        "tr": "'Stratejik olarak uygulamak' ne anlama geliyor?",
+        "ru": "Что означает «применять стратегически»?"
+      },
+      "options": [
+        {
+          "fr": "Postuler massivement sans tri",
+          "en": "Apply massively without filtering",
+          "ar": "التقدم بشكل جماعي دون تصفية",
+          "de": "Massiv anwenden, ohne zu filtern",
+          "esp": "Aplicar masivamente sin filtrar",
+          "it": "Applicare in modo massiccio senza filtrare",
+          "ko": "필터링 없이 대량 적용",
+          "ja": "フィルタリングせずに大量に適用する",
+          "zh": "无需过滤即可大量应用",
+          "pt": "Aplicar massivamente sem filtrar",
+          "tr": "Filtrelemeden toplu olarak uygulayın",
+          "ru": "Массовое применение без фильтрации"
+        },
+        {
+          "fr": "Cibler les offres correspondant réellement à ton profil",
+          "en": "Target offers that truly match your profile",
+          "ar": "استهداف العروض التي تتوافق حقًا مع ملفك",
+          "de": "Suchen Sie gezielt nach Angeboten, die wirklich zu Ihrem Profil passen",
+          "esp": "Busque ofertas que realmente coincidan con su perfil",
+          "it": "Scegli offerte che corrispondono realmente al tuo profilo",
+          "ko": "귀하의 프로필과 정확히 일치하는 타겟 제안",
+          "ja": "あなたのプロフィールに本当に一致するオファーをターゲットにする",
+          "zh": "定位真正符合您个人资料的优惠",
+          "pt": "Almeje ofertas que realmente correspondam ao seu perfil",
+          "tr": "Profilinizle gerçekten eşleşen teklifleri hedefleyin",
+          "ru": "Целевые предложения, которые действительно соответствуют вашему профилю"
+        },
+        {
+          "fr": "Postuler uniquement aux postes les mieux payés",
+          "en": "Apply only to the highest paid positions",
+          "ar": "التقدم فقط للوظائف الأعلى أجرًا",
+          "de": "Bewerben Sie sich nur auf die bestbezahlten Positionen",
+          "esp": "Aplicar sólo a los puestos mejor pagados",
+          "it": "Applicare solo alle posizioni più pagate",
+          "ko": "가장 높은 급여를 받는 직위에만 적용",
+          "ja": "最も給与の高いポジションのみに応募する",
+          "zh": "仅适用于最高薪职位",
+          "pt": "Candidate-se apenas aos cargos mais bem pagos",
+          "tr": "Yalnızca en yüksek ücretli pozisyonlara uygula",
+          "ru": "Подавайте заявки только на самые высокооплачиваемые должности"
+        }
+      ],
+      "correct": {
+        "fr": "Cibler les offres correspondant réellement à ton profil",
+        "en": "Target offers that truly match your profile",
+        "ar": "استهداف العروض التي تتوافق حقًا مع ملفك",
+        "de": "Suchen Sie gezielt nach Angeboten, die wirklich zu Ihrem Profil passen",
+        "esp": "Busque ofertas que realmente coincidan con su perfil",
+        "it": "Scegli offerte che corrispondono realmente al tuo profilo",
+        "ko": "귀하의 프로필과 정확히 일치하는 타겟 제안",
+        "ja": "あなたのプロフィールに本当に一致するオファーをターゲットにする",
+        "zh": "定位真正符合您个人资料的优惠",
+        "pt": "Almeje ofertas que realmente correspondam ao seu perfil",
+        "tr": "Profilinizle gerçekten eşleşen teklifleri hedefleyin",
+        "ru": "Целевые предложения, которые действительно соответствуют вашему профилю"
+      }
+    },
+    {
+      "question": {
+        "fr": "Quelle info vérifier dans l’annonce avant d’envoyer ton dossier ?",
+        "en": "What info to check in the ad before sending your application?",
+        "ar": "أي معلومات يجب التحقق منها في الإعلان قبل إرسال طلبك؟",
+        "de": "Welche Informationen sollten Sie in der Anzeige überprüfen, bevor Sie Ihre Bewerbung absenden?",
+        "esp": "¿Qué información comprobar en el anuncio antes de enviar su solicitud?",
+        "it": "Quali informazioni controllare nell'annuncio prima di inviare la candidatura?",
+        "ko": "신청서를 보내기 전에 광고에서 어떤 정보를 확인해야 하나요?",
+        "ja": "申し込みを送信する前に広告で確認すべき情報は何ですか?",
+        "zh": "在发送申请之前，需要在广告中检查哪些信息？",
+        "pt": "Que informações verificar no anúncio antes de enviar sua inscrição?",
+        "tr": "Başvurunuzu göndermeden önce ilanda hangi bilgileri kontrol etmelisiniz?",
+        "ru": "Какую информацию проверить в объявлении перед отправкой заявки?"
+      },
+      "options": [
+        {
+          "fr": "La couleur du logo de l’entreprise",
+          "en": "The company's logo color",
+          "ar": "لون شعار الشركة",
+          "de": "Die Farbe des Firmenlogos",
+          "esp": "El color del logo de la empresa.",
+          "it": "Il colore del logo dell'azienda",
+          "ko": "회사 로고 색상",
+          "ja": "会社のロゴの色",
+          "zh": "公司标志颜色",
+          "pt": "Cor do logotipo da empresa",
+          "tr": "Şirketin logo rengi",
+          "ru": "Цвет логотипа компании"
+        },
+        {
+          "fr": "Les missions, compétences requises et modalités de candidature",
+          "en": "The tasks, required skills and application modalities",
+          "ar": "المهام، المهارات المطلوبة، وشروط التقديم",
+          "de": "Die Aufgaben, erforderlichen Fähigkeiten und Bewerbungsmodalitäten",
+          "esp": "Las tareas, habilidades requeridas y modalidades de aplicación.",
+          "it": "I compiti, le competenze richieste e le modalità di candidatura",
+          "ko": "작업, 필요한 기술 및 적용 방식",
+          "ja": "タスク、必要なスキル、応募方法",
+          "zh": "任务、所需技能和应用方式",
+          "pt": "As tarefas, competências exigidas e modalidades de aplicação",
+          "tr": "Görevler, gerekli beceriler ve uygulama yöntemleri",
+          "ru": "Задачи, необходимые навыки и способы применения"
+        },
         {
           "fr": "Le nombre d’employés uniquement",
-          "en": "Number of employees only",
+          "en": "The number of employees only",
           "ar": "عدد الموظفين فقط",
-          "de": "Number of employees only",
-          "esp": "Number of employees only",
-          "it": "Number of employees only"
-        },
-        {
-          "fr": "Les missions liées au poste et les valeurs de l’entreprise",
-          "en": "The tasks related to the position and the company's values",
-          "ar": "المهام المتعلقة بالمنصب وقيم الشركة",
-          "de": "The tasks related to the position and the company's values",
-          "esp": "The tasks related to the position and the company's values",
-          "it": "The tasks related to the position and the company's values"
-        },
-        {
-          "fr": "Les horaires d’ouverture seulement",
-          "en": "Opening hours only",
-          "ar": "ساعات العمل فقط",
-          "de": "Opening hours only",
-          "esp": "Opening hours only",
-          "it": "Opening hours only"
+          "de": "Nur die Anzahl der Mitarbeiter",
+          "esp": "Sólo el número de empleados.",
+          "it": "Solo il numero dei dipendenti",
+          "ko": "직원 수만",
+          "ja": "従業員数のみ",
+          "zh": "仅员工人数",
+          "pt": "Apenas o número de funcionários",
+          "tr": "Yalnızca çalışan sayısı",
+          "ru": "Только количество сотрудников"
         }
       ],
       "correct": {
-        "fr": "Les missions liées au poste et les valeurs de l’entreprise",
-        "en": "The tasks related to the position and the company's values",
-        "ar": "المهام المتعلقة بالمنصب وقيم الشركة",
-        "de": "The tasks related to the position and the company's values",
-        "esp": "The tasks related to the position and the company's values",
-        "it": "The tasks related to the position and the company's values"
+        "fr": "Les missions, compétences requises et modalités de candidature",
+        "en": "The tasks, required skills and application modalities",
+        "ar": "المهام، المهارات المطلوبة، وشروط التقديم",
+        "de": "Die Aufgaben, erforderlichen Fähigkeiten und Bewerbungsmodalitäten",
+        "esp": "Las tareas, habilidades requeridas y modalidades de aplicación.",
+        "it": "I compiti, le competenze richieste e le modalità di candidatura",
+        "ko": "작업, 필요한 기술 및 적용 방식",
+        "ja": "タスク、必要なスキル、応募方法",
+        "zh": "任务、所需技能和应用方式",
+        "pt": "As tarefas, competências exigidas e modalidades de aplicação",
+        "tr": "Görevler, gerekli beceriler ve uygulama yöntemleri",
+        "ru": "Задачи, необходимые навыки и способы применения"
       }
     },
     {
       "question": {
-        "fr": "Sur LinkedIn, pour approcher un recruteur, il est conseillé de :",
-        "en": "On LinkedIn, to approach a recruiter, it is advisable to:",
-        "ar": "على LinkedIn، للاقتراب من المجند، يُنصح بـ:",
-        "de": "On LinkedIn, to approach a recruiter, it is advisable to:",
-        "esp": "On LinkedIn, to approach a recruiter, it is advisable to:",
-        "it": "On LinkedIn, to approach a recruiter, it is advisable to:"
+        "fr": "Pourquoi est-il utile d’ajouter une phrase personnalisée dans l’e-mail de candidature ?",
+        "en": "Why is it useful to add a personalized sentence in the application email?",
+        "ar": "لماذا من المفيد إضافة جملة مخصصة في بريد التقديم؟",
+        "de": "Warum ist es sinnvoll, der Bewerbungs-E-Mail einen personalisierten Satz hinzuzufügen?",
+        "esp": "¿Por qué es útil añadir una frase personalizada en el correo electrónico de la solicitud?",
+        "it": "Perché è utile aggiungere una frase personalizzata nella email di candidatura?",
+        "ko": "지원서 이메일에 개인화된 문장을 추가하는 것이 왜 유용한가요?",
+        "ja": "アプリケーションの電子メールにパーソナライズされた文を追加するとなぜ便利ですか?",
+        "zh": "为什么在申请电子邮件中添加个性化句子很有用？",
+        "pt": "Por que é útil adicionar uma frase personalizada no e-mail do aplicativo?",
+        "tr": "Başvuru e-postasına kişiselleştirilmiş bir cümle eklemek neden faydalıdır?",
+        "ru": "Почему полезно добавлять персонализированное предложение в электронное письмо с заявкой?"
       },
       "options": [
         {
-          "fr": "Envoyer une invitation sans message",
-          "en": "Send an invitation without a message",
-          "ar": "إرسال دعوة بدون رسالة",
-          "de": "Send an invitation without a message",
-          "esp": "Send an invitation without a message",
-          "it": "Send an invitation without a message"
+          "fr": "Pour remplir des lignes",
+          "en": "To fill lines",
+          "ar": "لملء السطور",
+          "de": "Zum Füllen von Zeilen",
+          "esp": "Para llenar líneas",
+          "it": "Per riempire le righe",
+          "ko": "줄을 채우려면",
+          "ja": "線を埋めるには",
+          "zh": "填充线条",
+          "pt": "Para preencher linhas",
+          "tr": "Satırları doldurmak için",
+          "ru": "Для заполнения строк"
         },
         {
-          "fr": "Envoyer un message personnalisé expliquant ton intérêt",
-          "en": "Send a personalized message explaining your interest",
-          "ar": "إرسال رسالة مخصصة تشرح اهتمامك",
-          "de": "Send a personalized message explaining your interest",
-          "esp": "Send a personalized message explaining your interest",
-          "it": "Send a personalized message explaining your interest"
+          "fr": "Pour montrer que tu as compris l’offre et l’entreprise",
+          "en": "To show you understood the offer and the company",
+          "ar": "لإظهار أنك فهمت العرض والشركة",
+          "de": "Um zu zeigen, dass Sie das Angebot und das Unternehmen verstanden haben",
+          "esp": "Para demostrar que entendiste la oferta y la empresa.",
+          "it": "Per dimostrare che hai capito l'offerta e l'azienda",
+          "ko": "제안과 회사를 이해했음을 보여주기 위해",
+          "ja": "オファーと会社について理解していることを示すため",
+          "zh": "表明您了解该优惠和公司",
+          "pt": "Para mostrar que você entendeu a oferta e a empresa",
+          "tr": "Teklifi ve şirketi anladığınızı göstermek için",
+          "ru": "Чтобы показать, что вы поняли предложение и компанию"
         },
         {
-          "fr": "Liker toutes ses publications sans message",
-          "en": "Like all their posts without a message",
-          "ar": "الإعجاب بجميع منشوراتهم دون رسالة",
-          "de": "Like all their posts without a message",
-          "esp": "Like all their posts without a message",
-          "it": "Like all their posts without a message"
+          "fr": "Pour demander un salaire tout de suite",
+          "en": "To ask for a salary immediately",
+          "ar": "لطلب راتب فورًا",
+          "de": "Sofort ein Gehalt verlangen",
+          "esp": "Para pedir un salario inmediatamente",
+          "it": "Chiedere subito lo stipendio",
+          "ko": "즉시 급여를 요구하려면",
+          "ja": "すぐに給料を要求する",
+          "zh": "立即索要工资",
+          "pt": "Para pedir um salário imediatamente",
+          "tr": "Hemen maaş istemek",
+          "ru": "Просить зарплату немедленно"
         }
       ],
       "correct": {
-        "fr": "Envoyer un message personnalisé expliquant ton intérêt",
-        "en": "Send a personalized message explaining your interest",
-        "ar": "إرسال رسالة مخصصة تشرح اهتمامك",
-        "de": "Send a personalized message explaining your interest",
-        "esp": "Send a personalized message explaining your interest",
-        "it": "Send a personalized message explaining your interest"
+        "fr": "Pour montrer que tu as compris l’offre et l’entreprise",
+        "en": "To show you understood the offer and the company",
+        "ar": "لإظهار أنك فهمت العرض والشركة",
+        "de": "Um zu zeigen, dass Sie das Angebot und das Unternehmen verstanden haben",
+        "esp": "Para demostrar que entendiste la oferta y la empresa.",
+        "it": "Per dimostrare che hai capito l'offerta e l'azienda",
+        "ko": "제안과 회사를 이해했음을 보여주기 위해",
+        "ja": "オファーと会社について理解していることを示すため",
+        "zh": "表明您了解该优惠和公司",
+        "pt": "Para mostrar que você entendeu a oferta e a empresa",
+        "tr": "Teklifi ve şirketi anladığınızı göstermek için",
+        "ru": "Чтобы показать, что вы поняли предложение и компанию"
       }
     },
     {
       "question": {
-        "fr": "Quelle est une bonne pratique lors d’un appel RH ?",
-        "en": "What is a good practice during an HR call?",
-        "ar": "ما هي ممارسة جيدة أثناء مكالمة الموارد البشرية؟",
-        "de": "What is a good practice during an HR call?",
-        "esp": "What is a good practice during an HR call?",
-        "it": "What is a good practice during an HR call?"
+        "fr": "Quel format doit avoir ton portfolio numérique ?",
+        "en": "What format should your digital portfolio have?",
+        "ar": "ما هي صيغة ملفك الرقمي؟",
+        "de": "Welches Format sollte Ihr digitales Portfolio haben?",
+        "esp": "¿Qué formato debe tener tu portafolio digital?",
+        "it": "Che formato dovrebbe avere il tuo portfolio digitale?",
+        "ko": "디지털 포트폴리오에는 어떤 형식이 있어야 합니까?",
+        "ja": "デジタルポートフォリオはどのような形式にする必要がありますか?",
+        "zh": "您的数字作品集应该采用什么格式？",
+        "pt": "Qual formato seu portfólio digital deve ter?",
+        "tr": "Dijital portföyünüz hangi formatta olmalı?",
+        "ru": "В каком формате должно быть ваше цифровое портфолио?"
       },
       "options": [
         {
-          "fr": "Couper la personne pour parler",
-          "en": "Cut the person off to speak",
-          "ar": "مقاطعة الشخص للحديث",
-          "de": "Cut the person off to speak",
-          "esp": "Cut the person off to speak",
-          "it": "Cut the person off to speak"
+          "fr": "Un PDF ou un site web facile à parcourir",
+          "en": "A PDF or an easy-to-navigate website",
+          "ar": "PDF أو موقع ويب سهل التصفح",
+          "de": "Ein PDF oder eine einfach zu navigierende Website",
+          "esp": "Un PDF o un sitio web fácil de navegar",
+          "it": "Un PDF o un sito web facile da navigare",
+          "ko": "PDF 또는 탐색하기 쉬운 웹사이트",
+          "ja": "PDF またはナビゲートしやすい Web サイト",
+          "zh": "PDF 或易于浏览的网站",
+          "pt": "Um PDF ou um site fácil de navegar",
+          "tr": "Bir PDF veya gezinmesi kolay bir web sitesi",
+          "ru": "PDF-файл или веб-сайт с удобной навигацией."
         },
         {
-          "fr": "Poser une question claire en fin d’échange",
-          "en": "Ask a clear question at the end of the exchange",
-          "ar": "طرح سؤال واضح في نهاية الحوار",
-          "de": "Ask a clear question at the end of the exchange",
-          "esp": "Ask a clear question at the end of the exchange",
-          "it": "Ask a clear question at the end of the exchange"
+          "fr": "Un dossier compressé sans organisation",
+          "en": "A compressed folder without organization",
+          "ar": "مجلد مضغوط بدون تنظيم",
+          "de": "Ein komprimierter Ordner ohne Organisation",
+          "esp": "Una carpeta comprimida y sin organización",
+          "it": "Una cartella compressa senza organizzazione",
+          "ko": "정리되지 않은 압축폴더",
+          "ja": "整理されていない圧縮フォルダー",
+          "zh": "没有组织的压缩文件夹",
+          "pt": "Uma pasta compactada sem organização",
+          "tr": "Düzensiz sıkıştırılmış bir klasör",
+          "ru": "Сжатая папка без организации"
         },
         {
-          "fr": "Demander des informations confidentielles",
-          "en": "Ask for confidential information",
-          "ar": "طلب معلومات سرية",
-          "de": "Ask for confidential information",
-          "esp": "Ask for confidential information",
-          "it": "Ask for confidential information"
+          "fr": "Plusieurs fichiers non nommés",
+          "en": "Multiple unnamed files",
+          "ar": "عدة ملفات غير مسماة",
+          "de": "Mehrere unbenannte Dateien",
+          "esp": "Varios archivos sin nombre",
+          "it": "Più file senza nome",
+          "ko": "이름이 지정되지 않은 여러 파일",
+          "ja": "複数の名前のないファイル",
+          "zh": "多个未命名文件",
+          "pt": "Vários arquivos sem nome",
+          "tr": "Birden çok adsız dosya",
+          "ru": "Несколько безымянных файлов"
         }
       ],
       "correct": {
-        "fr": "Poser une question claire en fin d’échange",
-        "en": "Ask a clear question at the end of the exchange",
-        "ar": "طرح سؤال واضح في نهاية الحوار",
-        "de": "Ask a clear question at the end of the exchange",
-        "esp": "Ask a clear question at the end of the exchange",
-        "it": "Ask a clear question at the end of the exchange"
+        "fr": "Un PDF ou un site web facile à parcourir",
+        "en": "A PDF or an easy-to-navigate website",
+        "ar": "PDF أو موقع ويب سهل التصفح",
+        "de": "Ein PDF oder eine einfach zu navigierende Website",
+        "esp": "Un PDF o un sitio web fácil de navegar",
+        "it": "Un PDF o un sito web facile da navigare",
+        "ko": "PDF 또는 탐색하기 쉬운 웹사이트",
+        "ja": "PDF またはナビゲートしやすい Web サイト",
+        "zh": "PDF 或易于浏览的网站",
+        "pt": "Um PDF ou um site fácil de navegar",
+        "tr": "Bir PDF veya gezinmesi kolay bir web sitesi",
+        "ru": "PDF-файл или веб-сайт с удобной навигацией."
       }
     },
     {
       "question": {
-        "fr": "Si le recruteur demande d’envoyer un CV, tu dois :",
-        "en": "If the recruiter asks to send a CV, you should:",
-        "ar": "إذا طلب المجند إرسال السيرة الذاتية، يجب عليك:",
-        "de": "If the recruiter asks to send a CV, you should:",
-        "esp": "If the recruiter asks to send a CV, you should:",
-        "it": "If the recruiter asks to send a CV, you should:"
+        "fr": "Comment vérifier si ta candidature est parfaite ?",
+        "en": "How to check if your application is perfect?",
+        "ar": "كيف تتحقق مما إذا كان طلبك مثاليًا؟",
+        "de": "Wie überprüfen Sie, ob Ihre Bewerbung perfekt ist?",
+        "esp": "¿Cómo comprobar si tu aplicación es perfecta?",
+        "it": "Come verificare se la tua richiesta è perfetta?",
+        "ko": "귀하의 신청서가 완벽한지 확인하는 방법은 무엇입니까?",
+        "ja": "アプリケーションが完璧かどうかを確認するにはどうすればよいですか?",
+        "zh": "如何检查你的申请是否完美？",
+        "pt": "Como verificar se sua aplicação está perfeita?",
+        "tr": "Başvurunuzun mükemmel olup olmadığı nasıl kontrol edilir?",
+        "ru": "Как проверить, идеально ли ваше приложение?"
       },
       "options": [
         {
-          "fr": "L’envoyer en pièce jointe et remercier",
-          "en": "Send it as an attachment and thank them",
-          "ar": "إرساله كمرفق وشكرهم",
-          "de": "Send it as an attachment and thank them",
-          "esp": "Send it as an attachment and thank them",
-          "it": "Send it as an attachment and thank them"
+          "fr": "Envoyer sans relecture",
+          "en": "Send without proofreading",
+          "ar": "الإرسال بدون مراجعة",
+          "de": "Ohne Korrekturlesen senden",
+          "esp": "Enviar sin revisión",
+          "it": "Invia senza correzione di bozze",
+          "ko": "교정하지 않고 보내기",
+          "ja": "校正せずに送信",
+          "zh": "无需校对即可发送",
+          "pt": "Enviar sem revisão",
+          "tr": "Düzeltme yapmadan gönder",
+          "ru": "Отправить без корректуры"
         },
         {
-          "fr": "L’envoyer plus tard sans relance",
-          "en": "Send it later without follow-up",
-          "ar": "إرساله لاحقًا دون متابعة",
-          "de": "Send it later without follow-up",
-          "esp": "Send it later without follow-up",
-          "it": "Send it later without follow-up"
+          "fr": "Faire relire par quelqu’un et vérifier orthographe",
+          "en": "Have someone proofread and check spelling",
+          "ar": "جعل شخص ما يراجع والتحقق من الإملاء",
+          "de": "Lassen Sie jemanden Korrektur lesen und die Rechtschreibung überprüfen",
+          "esp": "Haga que alguien revise y revise la ortografía",
+          "it": "Chiedi a qualcuno di correggere le bozze e controllare l'ortografia",
+          "ko": "누군가 교정하고 철자를 확인하도록 하세요.",
+          "ja": "誰かに校正とスペルチェックをしてもらいます",
+          "zh": "请人校对并检查拼写",
+          "pt": "Peça a alguém para revisar e verificar a ortografia",
+          "tr": "Birisinin düzeltme okumasını ve yazımı kontrol etmesini sağlayın",
+          "ru": "Попросите кого-нибудь вычитать и проверить орфографию."
         },
         {
-          "fr": "Ne pas l’envoyer",
-          "en": "Do not send it",
-          "ar": "عدم إرساله",
-          "de": "Do not send it",
-          "esp": "Do not send it",
-          "it": "Do not send it"
+          "fr": "La publier sur un forum public",
+          "en": "Publish it on a public forum",
+          "ar": "نشرها على منتدى عام",
+          "de": "Veröffentlichen Sie es in einem öffentlichen Forum",
+          "esp": "Publicarlo en un foro público.",
+          "it": "Pubblicarlo su un forum pubblico",
+          "ko": "공개 포럼에 게시",
+          "ja": "公開フォーラムで公開する",
+          "zh": "将其发布到公共论坛上",
+          "pt": "Publique-o em um fórum público",
+          "tr": "Herkese açık bir forumda yayınlayın",
+          "ru": "Опубликуйте его на публичном форуме"
         }
       ],
       "correct": {
-        "fr": "L’envoyer en pièce jointe et remercier",
-        "en": "Send it as an attachment and thank them",
-        "ar": "إرساله كمرفق وشكرهم",
-        "de": "Send it as an attachment and thank them",
-        "esp": "Send it as an attachment and thank them",
-        "it": "Send it as an attachment and thank them"
+        "fr": "Faire relire par quelqu’un et vérifier orthographe",
+        "en": "Have someone proofread and check spelling",
+        "ar": "جعل شخص ما يراجع والتحقق من الإملاء",
+        "de": "Lassen Sie jemanden Korrektur lesen und die Rechtschreibung überprüfen",
+        "esp": "Haga que alguien revise y revise la ortografía",
+        "it": "Chiedi a qualcuno di correggere le bozze e controllare l'ortografia",
+        "ko": "누군가 교정하고 철자를 확인하도록 하세요.",
+        "ja": "誰かに校正とスペルチェックをしてもらいます",
+        "zh": "请人校对并检查拼写",
+        "pt": "Peça a alguém para revisar e verificar a ortografia",
+        "tr": "Birisinin düzeltme okumasını ve yazımı kontrol etmesini sağlayın",
+        "ru": "Попросите кого-нибудь вычитать и проверить орфографию."
       }
     },
     {
       "question": {
-        "fr": "Pourquoi préparer un script de prospection ?",
-        "en": "Why prepare a prospecting script?",
-        "ar": "لماذا تحضير نص للتنقيب؟",
-        "de": "Why prepare a prospecting script?",
-        "esp": "Why prepare a prospecting script?",
-        "it": "Why prepare a prospecting script?"
+        "fr": "Quel élément augmente tes chances d’être remarqué ?",
+        "en": "What increases your chances of being noticed?",
+        "ar": "ما الذي يزيد فرصك في لفت الانتباه؟",
+        "de": "Was erhöht Ihre Chancen, wahrgenommen zu werden?",
+        "esp": "¿Qué aumenta tus posibilidades de llamar la atención?",
+        "it": "Cosa aumenta le tue possibilità di essere notato?",
+        "ko": "주목받을 확률이 높아지는 이유는 무엇입니까?",
+        "ja": "注目される可能性を高めるにはどうすればよいでしょうか?",
+        "zh": "什么会增加你被注意到的机会？",
+        "pt": "O que aumenta suas chances de ser notado?",
+        "tr": "Fark edilme şansınızı ne artırır?",
+        "ru": "Что увеличивает ваши шансы быть замеченным?"
       },
       "options": [
         {
-          "fr": "Pour réciter mécaniquement",
-          "en": "To recite mechanically",
-          "ar": "للحفظ آليًا",
-          "de": "To recite mechanically",
-          "esp": "To recite mechanically",
-          "it": "To recite mechanically"
+          "fr": "Envoyer une candidature en retard",
+          "en": "Send a late application",
+          "ar": "إرسال طلب متأخر",
+          "de": "Senden Sie eine verspätete Bewerbung",
+          "esp": "Enviar una solicitud tardía",
+          "it": "Invia una domanda tardiva",
+          "ko": "늦은 지원서 보내기",
+          "ja": "遅れた申請書を送信する",
+          "zh": "发送逾期申请",
+          "pt": "Envie uma inscrição atrasada",
+          "tr": "Geç başvuru gönder",
+          "ru": "Отправить позднюю заявку"
         },
         {
-          "fr": "Pour se sentir plus confiant et structurer le message",
-          "en": "To feel more confident and structure the message",
-          "ar": "للشعور بمزيد من الثقة وتنظيم الرسالة",
-          "de": "To feel more confident and structure the message",
-          "esp": "To feel more confident and structure the message",
-          "it": "To feel more confident and structure the message"
+          "fr": "Adapter ton CV au poste et mentionner un projet concret",
+          "en": "Adapt your CV to the job and mention a concrete project",
+          "ar": "تكييف سيرتك الذاتية للوظيفة وذكر مشروع ملموس",
+          "de": "Passen Sie Ihren Lebenslauf an die Stelle an und erwähnen Sie ein konkretes Projekt",
+          "esp": "Adapta tu CV al puesto de trabajo y menciona un proyecto concreto.",
+          "it": "Adatta il tuo CV al lavoro e menziona un progetto concreto",
+          "ko": "이력서를 업무에 맞게 조정하고 구체적인 프로젝트를 언급하세요.",
+          "ja": "履歴書を職務に合わせて具体的なプロジェクトについて言及する",
+          "zh": "使您的简历适应工作并提及一个具体项目",
+          "pt": "Adapte o seu currículo à vaga e mencione um projeto concreto",
+          "tr": "CV'nizi işinize göre uyarlayın ve somut bir projeden bahsedin",
+          "ru": "Адаптируйте свое резюме к вакансии и упомяните конкретный проект"
         },
         {
-          "fr": "Pour éviter toute improvisation même naturelle",
-          "en": "To avoid any improvisation even if natural",
-          "ar": "لتجنب أي ارتجال حتى لو كان طبيعيًا",
-          "de": "To avoid any improvisation even if natural",
-          "esp": "To avoid any improvisation even if natural",
-          "it": "To avoid any improvisation even if natural"
+          "fr": "Mettre des couleurs vives partout",
+          "en": "Use bright colors everywhere",
+          "ar": "استخدام ألوان زاهية في كل مكان",
+          "de": "Verwenden Sie überall leuchtende Farben",
+          "esp": "Usa colores brillantes en todas partes",
+          "it": "Usa colori vivaci ovunque",
+          "ko": "어디에서나 밝은 색상을 사용하세요.",
+          "ja": "随所に明るい色を使用する",
+          "zh": "到处使用明亮的颜色",
+          "pt": "Use cores brilhantes em todos os lugares",
+          "tr": "Her yerde parlak renkler kullanın",
+          "ru": "Используйте яркие цвета везде"
         }
       ],
       "correct": {
-        "fr": "Pour se sentir plus confiant et structurer le message",
-        "en": "To feel more confident and structure the message",
-        "ar": "للشعور بمزيد من الثقة وتنظيم الرسالة",
-        "de": "To feel more confident and structure the message",
-        "esp": "To feel more confident and structure the message",
-        "it": "To feel more confident and structure the message"
+        "fr": "Adapter ton CV au poste et mentionner un projet concret",
+        "en": "Adapt your CV to the job and mention a concrete project",
+        "ar": "تكييف سيرتك الذاتية للوظيفة وذكر مشروع ملموس",
+        "de": "Passen Sie Ihren Lebenslauf an die Stelle an und erwähnen Sie ein konkretes Projekt",
+        "esp": "Adapta tu CV al puesto de trabajo y menciona un proyecto concreto.",
+        "it": "Adatta il tuo CV al lavoro e menziona un progetto concreto",
+        "ko": "이력서를 업무에 맞게 조정하고 구체적인 프로젝트를 언급하세요.",
+        "ja": "履歴書を職務に合わせて具体的なプロジェクトについて言及する",
+        "zh": "使您的简历适应工作并提及一个具体项目",
+        "pt": "Adapte o seu currículo à vaga e mencione um projeto concreto",
+        "tr": "CV'nizi işinize göre uyarlayın ve somut bir projeden bahsedin",
+        "ru": "Адаптируйте свое резюме к вакансии и упомяните конкретный проект"
       }
     },
     {
       "question": {
-        "fr": "Quelle attitude adopter face à un refus lors de prospection ?",
-        "en": "What attitude to adopt in the face of rejection during prospecting?",
-        "ar": "أي سلوك يجب اتباعه عند الرفض أثناء التنقيب؟",
-        "de": "What attitude to adopt in the face of rejection during prospecting?",
-        "esp": "What attitude to adopt in the face of rejection during prospecting?",
-        "it": "What attitude to adopt in the face of rejection during prospecting?"
+        "fr": "Que faire si l’annonce demande un document précis (ex. portfolio) ?",
+        "en": "What to do if the ad requests a specific document (e.g., portfolio)?",
+        "ar": "ماذا تفعل إذا طلب الإعلان مستندًا محددًا (مثل المحفظة)؟",
+        "de": "Was ist zu tun, wenn in der Anzeige ein bestimmtes Dokument (z. B. ein Portfolio) angefordert wird?",
+        "esp": "¿Qué hacer si el anuncio solicita un documento específico (por ejemplo, portafolio)?",
+        "it": "Cosa fare se l'annuncio richiede un documento specifico (ad esempio, portfolio)?",
+        "ko": "광고가 특정 문서(예: 포트폴리오)를 요청하는 경우 어떻게 해야 합니까?",
+        "ja": "広告で特定のドキュメント (ポートフォリオなど) が要求された場合はどうすればよいですか?",
+        "zh": "如果广告请求特定文档（例如作品集）该怎么办？",
+        "pt": "O que fazer se o anúncio solicitar um documento específico (por exemplo, portfólio)?",
+        "tr": "Reklam belirli bir belge (ör. portföy) isterse ne yapmalısınız?",
+        "ru": "Что делать, если в объявлении запрашивается конкретный документ (например, портфолио)?"
       },
       "options": [
         {
-          "fr": "S’emporter",
-          "en": "Lose your temper",
-          "ar": "فقدان التحكم",
-          "de": "Lose your temper",
-          "esp": "Lose your temper",
-          "it": "Lose your temper"
+          "fr": "L’ignorer",
+          "en": "Ignore it",
+          "ar": "تجاهله",
+          "de": "Ignoriere es",
+          "esp": "ignorarlo",
+          "it": "Ignoralo",
+          "ko": "무시하세요",
+          "ja": "無視してください",
+          "zh": "忽略它",
+          "pt": "Ignore",
+          "tr": "Görmezden gel",
+          "ru": "игнорировать это"
         },
         {
-          "fr": "Remercier, demander un feedback et rester positif",
-          "en": "Thank them, ask for feedback and stay positive",
-          "ar": "شكرهم، طلب ملاحظات والبقاء إيجابيًا",
-          "de": "Thank them, ask for feedback and stay positive",
-          "esp": "Thank them, ask for feedback and stay positive",
-          "it": "Thank them, ask for feedback and stay positive"
+          "fr": "Fournir exactement ce qui est demandé",
+          "en": "Provide exactly what is requested",
+          "ar": "توفير ما هو مطلوب تمامًا",
+          "de": "Geben Sie genau das an, was angefordert wird",
+          "esp": "Proporcionar exactamente lo que se solicita.",
+          "it": "Fornire esattamente quanto richiesto",
+          "ko": "요청한 내용을 정확하게 제공하세요.",
+          "ja": "要求されたものを正確に提供する",
+          "zh": "准确提供所要求的内容",
+          "pt": "Forneça exatamente o que é solicitado",
+          "tr": "Tam olarak isteneni sağlayın",
+          "ru": "Предоставьте именно то, что запрашивается"
         },
         {
-          "fr": "Continuer à insister agressivement",
-          "en": "Continue to insist aggressively",
-          "ar": "الاستمرار في الإصرار بشكل عدواني",
-          "de": "Continue to insist aggressively",
-          "esp": "Continue to insist aggressively",
-          "it": "Continue to insist aggressively"
+          "fr": "Remplacer par autre chose",
+          "en": "Replace with something else",
+          "ar": "استبداله بشيء آخر",
+          "de": "Durch etwas anderes ersetzen",
+          "esp": "Reemplazar con otra cosa",
+          "it": "Sostituisci con qualcos'altro",
+          "ko": "다른 것으로 교체하세요",
+          "ja": "別のものに置き換える",
+          "zh": "换成别的东西",
+          "pt": "Substitua por outra coisa",
+          "tr": "Başka bir şeyle değiştirin",
+          "ru": "Заменить чем-то другим"
         }
       ],
       "correct": {
-        "fr": "Remercier, demander un feedback et rester positif",
-        "en": "Thank them, ask for feedback and stay positive",
-        "ar": "شكرهم، طلب ملاحظات والبقاء إيجابيًا",
-        "de": "Thank them, ask for feedback and stay positive",
-        "esp": "Thank them, ask for feedback and stay positive",
-        "it": "Thank them, ask for feedback and stay positive"
+        "fr": "Fournir exactement ce qui est demandé",
+        "en": "Provide exactly what is requested",
+        "ar": "توفير ما هو مطلوب تمامًا",
+        "de": "Geben Sie genau das an, was angefordert wird",
+        "esp": "Proporcionar exactamente lo que se solicita.",
+        "it": "Fornire esattamente quanto richiesto",
+        "ko": "요청한 내용을 정확하게 제공하세요.",
+        "ja": "要求されたものを正確に提供する",
+        "zh": "准确提供所要求的内容",
+        "pt": "Forneça exatamente o que é solicitado",
+        "tr": "Tam olarak isteneni sağlayın",
+        "ru": "Предоставьте именно то, что запрашивается"
       }
     },
     {
       "question": {
-        "fr": "Lors d’une prospection, que vaut la qualité par rapport à la quantité ?",
-        "en": "In prospecting, what is the value of quality compared to quantity?",
-        "ar": "في التنقيب، ما قيمة الجودة مقارنة بالكمية؟",
-        "de": "In prospecting, what is the value of quality compared to quantity?",
-        "esp": "In prospecting, what is the value of quality compared to quantity?",
-        "it": "In prospecting, what is the value of quality compared to quantity?"
+        "fr": "Pour un envoi par LinkedIn, que faut-il faire ?",
+        "en": "For sending via LinkedIn, what should you do?",
+        "ar": "لإرسال عبر LinkedIn، ماذا يجب أن تفعل؟",
+        "de": "Was sollten Sie beim Senden über LinkedIn tun?",
+        "esp": "Para enviar a través de LinkedIn, ¿qué debes hacer?",
+        "it": "Per l'invio tramite LinkedIn, cosa devi fare?",
+        "ko": "LinkedIn을 통해 보내려면 어떻게 해야 합니까?",
+        "ja": "LinkedIn 経由で送信するにはどうすればよいですか?",
+        "zh": "如果通过 LinkedIn 发送，您应该做什么？",
+        "pt": "Para enviar via LinkedIn, o que você deve fazer?",
+        "tr": "LinkedIn üzerinden gönderim yapmak için ne yapmalısınız?",
+        "ru": "Что нужно сделать для отправки через LinkedIn?"
       },
       "options": [
         {
-          "fr": "La quantité l’emporte toujours",
-          "en": "Quantity always wins",
-          "ar": "الكمية دائمًا هي الفائزة",
-          "de": "Quantity always wins",
-          "esp": "Quantity always wins",
-          "it": "Quantity always wins"
+          "fr": "Envoyer le CV en message sans introduction",
+          "en": "Send the CV in a message without introduction",
+          "ar": "إرسال السيرة الذاتية في رسالة دون مقدمة",
+          "de": "Senden Sie den Lebenslauf in einer Nachricht ohne Einleitung",
+          "esp": "Enviar el CV en un mensaje sin presentación",
+          "it": "Inviare il CV in un messaggio senza presentazione",
+          "ko": "소개 없이 이력서를 메시지로 보내주세요",
+          "ja": "自己紹介なしで履歴書をメッセージで送信してください",
+          "zh": "短信发送简历，无需介绍",
+          "pt": "Envie o CV por mensagem sem apresentação",
+          "tr": "CV'nizi tanıtım yapmadan mesajla gönderin",
+          "ru": "Отправьте резюме в сообщении без представления"
         },
         {
-          "fr": "La qualité des contacts ciblés",
-          "en": "The quality of targeted contacts",
-          "ar": "جودة جهات الاتصال المستهدفة",
-          "de": "The quality of targeted contacts",
-          "esp": "The quality of targeted contacts",
-          "it": "The quality of targeted contacts"
+          "fr": "Écrire un court message personnalisé expliquant ton intérêt",
+          "en": "Write a short personalized message explaining your interest",
+          "ar": "اكتب رسالة قصيرة ومخصصة تشرح اهتمامك",
+          "de": "Schreiben Sie eine kurze personalisierte Nachricht, in der Sie Ihr Interesse erläutern",
+          "esp": "Escribe un breve mensaje personalizado explicando tu interés.",
+          "it": "Scrivi un breve messaggio personalizzato spiegando il tuo interesse",
+          "ko": "관심분야를 설명하는 짧은 맞춤 메시지를 작성하세요.",
+          "ja": "興味があることを説明する短いパーソナライズされたメッセージを書いてください",
+          "zh": "写一条简短的个性化消息来解释您的兴趣",
+          "pt": "Escreva uma pequena mensagem personalizada explicando seu interesse",
+          "tr": "İlginizi açıklayan kısa, kişiselleştirilmiş bir mesaj yazın",
+          "ru": "Напишите короткое персонализированное сообщение, объясняющее ваш интерес"
         },
         {
-          "fr": "Négligeable",
-          "en": "Negligible",
-          "ar": "لا يذكر",
-          "de": "Negligible",
-          "esp": "Negligible",
-          "it": "Negligible"
+          "fr": "Envoyer le CV en commentaire",
+          "en": "Send the CV in a comment",
+          "ar": "إرسال السيرة الذاتية في تعليق",
+          "de": "Senden Sie den Lebenslauf als Kommentar",
+          "esp": "Enviar el CV en un comentario",
+          "it": "Invia il CV in un commento",
+          "ko": "이력서를 댓글로 보내주세요",
+          "ja": "履歴書をコメントで送信してください",
+          "zh": "在评论中发送简历",
+          "pt": "Envie o currículo em um comentário",
+          "tr": "CV'nizi yorum olarak gönderin",
+          "ru": "Отправляйте резюме в комментарии"
         }
       ],
       "correct": {
-        "fr": "La qualité des contacts ciblés",
-        "en": "The quality of targeted contacts",
-        "ar": "جودة جهات الاتصال المستهدفة",
-        "de": "The quality of targeted contacts",
-        "esp": "The quality of targeted contacts",
-        "it": "The quality of targeted contacts"
+        "fr": "Écrire un court message personnalisé expliquant ton intérêt",
+        "en": "Write a short personalized message explaining your interest",
+        "ar": "اكتب رسالة قصيرة ومخصصة تشرح اهتمامك",
+        "de": "Schreiben Sie eine kurze personalisierte Nachricht, in der Sie Ihr Interesse erläutern",
+        "esp": "Escribe un breve mensaje personalizado explicando tu interés.",
+        "it": "Scrivi un breve messaggio personalizzato spiegando il tuo interesse",
+        "ko": "관심분야를 설명하는 짧은 맞춤 메시지를 작성하세요.",
+        "ja": "興味があることを説明する短いパーソナライズされたメッセージを書いてください",
+        "zh": "写一条简短的个性化消息来解释您的兴趣",
+        "pt": "Escreva uma pequena mensagem personalizada explicando seu interesse",
+        "tr": "İlginizi açıklayan kısa, kişiselleştirilmiş bir mesaj yazın",
+        "ru": "Напишите короткое персонализированное сообщение, объясняющее ваш интерес"
       }
     },
     {
       "question": {
-        "fr": "Quel canal peut compléter la prospection téléphonique ?",
-        "en": "Which channel can complement phone prospecting?",
-        "ar": "أي قناة يمكن أن تكمل التنقيب عبر الهاتف؟",
-        "de": "Which channel can complement phone prospecting?",
-        "esp": "Which channel can complement phone prospecting?",
-        "it": "Which channel can complement phone prospecting?"
+        "fr": "Quelle est la meilleure attitude lors de candidatures multiples ?",
+        "en": "What is the best attitude when applying to multiple jobs?",
+        "ar": "ما هو أفضل سلوك عند التقديم لعدة وظائف؟",
+        "de": "Was ist die beste Einstellung, wenn man sich auf mehrere Stellen bewirbt?",
+        "esp": "¿Cuál es la mejor actitud al postularse a múltiples trabajos?",
+        "it": "Qual è l'atteggiamento migliore quando ci si candida a più lavori?",
+        "ko": "여러 직무에 지원할 때 가장 좋은 태도는 무엇인가요?",
+        "ja": "複数の仕事に応募するときの最善の態度は何ですか?",
+        "zh": "申请多项工作时最好的态度是什么？",
+        "pt": "Qual é a melhor atitude ao se candidatar a vários empregos?",
+        "tr": "Birden fazla işe başvururken en iyi tutum nedir?",
+        "ru": "Как лучше всего относиться к поступлению на несколько вакансий?"
       },
       "options": [
         {
-          "fr": "Un seul canal suffit",
-          "en": "A single channel is enough",
-          "ar": "قناة واحدة كافية",
-          "de": "A single channel is enough",
-          "esp": "A single channel is enough",
-          "it": "A single channel is enough"
+          "fr": "Envoyer le même message automatique",
+          "en": "Send the same automated message",
+          "ar": "إرسال نفس الرسالة الآلية",
+          "de": "Senden Sie dieselbe automatisierte Nachricht",
+          "esp": "Enviar el mismo mensaje automático",
+          "it": "Invia lo stesso messaggio automatico",
+          "ko": "동일한 자동 메시지 보내기",
+          "ja": "同じ自動メッセージを送信する",
+          "zh": "发送相同的自动消息",
+          "pt": "Envie a mesma mensagem automática",
+          "tr": "Aynı otomatik mesajı gönder",
+          "ru": "Отправить то же автоматическое сообщение"
         },
         {
-          "fr": "E-mail de suivi et message LinkedIn",
-          "en": "Follow-up email and LinkedIn message",
-          "ar": "بريد متابعة ورسالة LinkedIn",
-          "de": "Follow-up email and LinkedIn message",
-          "esp": "Follow-up email and LinkedIn message",
-          "it": "Follow-up email and LinkedIn message"
+          "fr": "Adapter chaque candidature au poste ciblé",
+          "en": "Adapt each application to the targeted position",
+          "ar": "تكييف كل طلب للمنصب المستهدف",
+          "de": "Passen Sie jede Anwendung an die Zielposition an",
+          "esp": "Adapte cada aplicación a la posición deseada",
+          "it": "Adatta ogni applicazione alla posizione target",
+          "ko": "각 애플리케이션을 목표 위치에 맞게 조정",
+          "ja": "各アプリケーションをターゲットの位置に適応させる",
+          "zh": "使每个应用程序适应目标位置",
+          "pt": "Adapte cada aplicação à posição desejada",
+          "tr": "Her uygulamayı hedeflenen konuma uyarlayın",
+          "ru": "Адаптируйте каждое приложение к заданному положению"
         },
         {
-          "fr": "Poste une lettre manuscrite uniquement",
-          "en": "Send a handwritten letter only",
-          "ar": "إرسال رسالة مكتوبة بخط اليد فقط",
-          "de": "Send a handwritten letter only",
-          "esp": "Send a handwritten letter only",
-          "it": "Send a handwritten letter only"
+          "fr": "Postuler uniquement au hasard",
+          "en": "Apply only randomly",
+          "ar": "التقديم عشوائيًا فقط",
+          "de": "Bewerben Sie sich nur nach dem Zufallsprinzip",
+          "esp": "Aplicar solo al azar",
+          "it": "Applicare solo in modo casuale",
+          "ko": "랜덤으로만 적용",
+          "ja": "ランダムにのみ適用します",
+          "zh": "仅随机应用",
+          "pt": "Aplicar apenas aleatoriamente",
+          "tr": "Yalnızca rastgele uygula",
+          "ru": "Применять только случайным образом"
         }
       ],
       "correct": {
-        "fr": "E-mail de suivi et message LinkedIn",
-        "en": "Follow-up email and LinkedIn message",
-        "ar": "بريد متابعة ورسالة LinkedIn",
-        "de": "Follow-up email and LinkedIn message",
-        "esp": "Follow-up email and LinkedIn message",
-        "it": "Follow-up email and LinkedIn message"
+        "fr": "Adapter chaque candidature au poste ciblé",
+        "en": "Adapt each application to the targeted position",
+        "ar": "تكييف كل طلب للمنصب المستهدف",
+        "de": "Passen Sie jede Anwendung an die Zielposition an",
+        "esp": "Adapte cada aplicación a la posición deseada",
+        "it": "Adatta ogni applicazione alla posizione target",
+        "ko": "각 애플리케이션을 목표 위치에 맞게 조정",
+        "ja": "各アプリケーションをターゲットの位置に適応させる",
+        "zh": "使每个应用程序适应目标位置",
+        "pt": "Adapte cada aplicação à posição desejada",
+        "tr": "Her uygulamayı hedeflenen konuma uyarlayın",
+        "ru": "Адаптируйте каждое приложение к заданному положению"
       }
     },
     {
       "question": {
-        "fr": "Comment capter l’attention rapidement dans un pitch ?",
-        "en": "How to capture attention quickly in a pitch?",
-        "ar": "كيفية جذب الانتباه بسرعة في العرض؟",
-        "de": "How to capture attention quickly in a pitch?",
-        "esp": "How to capture attention quickly in a pitch?",
-        "it": "How to capture attention quickly in a pitch?"
+        "fr": "Pourquoi indiquer un titre de poste précis dans ton CV ?",
+        "en": "Why indicate a specific job title in your CV?",
+        "ar": "لماذا تشير إلى عنوان وظيفة محدد في سيرتك الذاتية؟",
+        "de": "Warum sollten Sie in Ihrem Lebenslauf eine bestimmte Berufsbezeichnung angeben?",
+        "esp": "¿Por qué indicar un puesto de trabajo específico en tu CV?",
+        "it": "Perché indicare una qualifica lavorativa specifica nel tuo CV?",
+        "ko": "이력서에 특정 직위를 표시하는 이유는 무엇입니까?",
+        "ja": "履歴書に特定の役職名を記載するのはなぜですか?",
+        "zh": "为什么要在简历中注明具体职位？",
+        "pt": "Por que indicar um cargo específico em seu currículo?",
+        "tr": "CV'nizde neden belirli bir iş unvanını belirtmelisiniz?",
+        "ru": "Зачем указывать в резюме конкретную должность?"
       },
       "options": [
         {
-          "fr": "Commencer par une anecdote longue",
-          "en": "Start with a long anecdote",
-          "ar": "البدء بحكاية طويلة",
-          "de": "Start with a long anecdote",
-          "esp": "Start with a long anecdote",
-          "it": "Start with a long anecdote"
+          "fr": "Pour tromper le recruteur",
+          "en": "To deceive the recruiter",
+          "ar": "لتضليل المجند",
+          "de": "Um den Personalvermittler zu täuschen",
+          "esp": "Para engañar al reclutador",
+          "it": "Per ingannare il reclutatore",
+          "ko": "채용 담당자를 속이려고",
+          "ja": "採用担当者を騙すため",
+          "zh": "欺骗招聘人员",
+          "pt": "Para enganar o recrutador",
+          "tr": "İşvereni aldatmak",
+          "ru": "Обмануть рекрутера"
         },
         {
-          "fr": "Utiliser une phrase d’accroche claire sur ta valeur",
-          "en": "Use a clear hook about your value",
-          "ar": "استخدم جملة تعريفية واضحة حول قيمتك",
-          "de": "Use a clear hook about your value",
-          "esp": "Use a clear hook about your value",
-          "it": "Use a clear hook about your value"
+          "fr": "Pour montrer clairement le rôle que tu vises",
+          "en": "To clearly show the role you target",
+          "ar": "لإظهار الدور الذي تستهدفه بوضوح",
+          "de": "Um die Rolle, die Sie anstreben, klar darzustellen",
+          "esp": "Para mostrar claramente el rol al que se dirige",
+          "it": "Per mostrare chiaramente il ruolo a cui ti rivolgi",
+          "ko": "목표로 하는 역할을 명확하게 보여주기 위해",
+          "ja": "目指す役割を明確に示すため",
+          "zh": "清楚地展示您的目标角色",
+          "pt": "Para mostrar claramente a função que você almeja",
+          "tr": "Hedeflediğiniz rolü açıkça göstermek için",
+          "ru": "Чтобы четко показать роль, на которую вы нацелены"
         },
         {
-          "fr": "Donner ton CV sans parler",
-          "en": "Give your CV without speaking",
-          "ar": "إعطاء سيرتك الذاتية دون التحدث",
-          "de": "Give your CV without speaking",
-          "esp": "Give your CV without speaking",
-          "it": "Give your CV without speaking"
+          "fr": "Pour masquer ta situation",
+          "en": "To hide your situation",
+          "ar": "لإخفاء وضعك",
+          "de": "Um deine Situation zu verbergen",
+          "esp": "Para ocultar tu situación",
+          "it": "Per nascondere la tua situazione",
+          "ko": "당신의 상황을 숨기려고",
+          "ja": "自分の状況を隠すため",
+          "zh": "隐藏你的情况",
+          "pt": "Para esconder sua situação",
+          "tr": "Durumunuzu gizlemek için",
+          "ru": "Чтобы скрыть свою ситуацию"
         }
       ],
       "correct": {
-        "fr": "Utiliser une phrase d’accroche claire sur ta valeur",
-        "en": "Use a clear hook about your value",
-        "ar": "استخدم جملة تعريفية واضحة حول قيمتك",
-        "de": "Use a clear hook about your value",
-        "esp": "Use a clear hook about your value",
-        "it": "Use a clear hook about your value"
+        "fr": "Pour montrer clairement le rôle que tu vises",
+        "en": "To clearly show the role you target",
+        "ar": "لإظهار الدور الذي تستهدفه بوضوح",
+        "de": "Um die Rolle, die Sie anstreben, klar darzustellen",
+        "esp": "Para mostrar claramente el rol al que se dirige",
+        "it": "Per mostrare chiaramente il ruolo a cui ti rivolgi",
+        "ko": "목표로 하는 역할을 명확하게 보여주기 위해",
+        "ja": "目指す役割を明確に示すため",
+        "zh": "清楚地展示您的目标角色",
+        "pt": "Para mostrar claramente a função que você almeja",
+        "tr": "Hedeflediğiniz rolü açıkça göstermek için",
+        "ru": "Чтобы четко показать роль, на которую вы нацелены"
       }
     },
     {
       "question": {
-        "fr": "Que faut-il éviter lors d’un message de prospection LinkedIn ?",
-        "en": "What should you avoid in a prospecting LinkedIn message?",
-        "ar": "ما الذي يجب تجنبه في رسالة LinkedIn للتنقيب؟",
-        "de": "What should you avoid in a prospecting LinkedIn message?",
-        "esp": "What should you avoid in a prospecting LinkedIn message?",
-        "it": "What should you avoid in a prospecting LinkedIn message?"
+        "fr": "Quand suivre sa candidature après l’envoi ?",
+        "en": "When to follow up on your application after sending?",
+        "ar": "متى تتابع طلبك بعد الإرسال؟",
+        "de": "Wann müssen Sie Ihre Bewerbung nach dem Absenden weiterbearbeiten?",
+        "esp": "¿Cuándo dar seguimiento a su solicitud después de enviarla?",
+        "it": "Quando dare seguito alla domanda dopo l'invio?",
+        "ko": "신청서를 보낸 후 언제 후속 조치를 취해야 합니까?",
+        "ja": "申請書を送信した後、いつフォローアップする必要がありますか?",
+        "zh": "发送申请后何时跟进？",
+        "pt": "Quando acompanhar sua inscrição após o envio?",
+        "tr": "Başvurunuzu gönderdikten sonra ne zaman takip etmelisiniz?",
+        "ru": "Когда следует следить за вашей заявкой после отправки?"
       },
       "options": [
-        {
-          "fr": "Être poli",
-          "en": "Being polite",
-          "ar": "أن تكون مهذبًا",
-          "de": "Being polite",
-          "esp": "Being polite",
-          "it": "Being polite"
-        },
-        {
-          "fr": "Un message trop long et impersonnel",
-          "en": "A message that is too long and impersonal",
-          "ar": "رسالة طويلة جدًا وغير شخصية",
-          "de": "A message that is too long and impersonal",
-          "esp": "A message that is too long and impersonal",
-          "it": "A message that is too long and impersonal"
-        },
-        {
-          "fr": "Indiquer clairement la raison du contact",
-          "en": "Clearly state the reason for contact",
-          "ar": "الإشارة بوضوح إلى سبب الاتصال",
-          "de": "Clearly state the reason for contact",
-          "esp": "Clearly state the reason for contact",
-          "it": "Clearly state the reason for contact"
-        }
-      ],
-      "correct": {
-        "fr": "Un message trop long et impersonnel",
-        "en": "A message that is too long and impersonal",
-        "ar": "رسالة طويلة جدًا وغير شخصية",
-        "de": "A message that is too long and impersonal",
-        "esp": "A message that is too long and impersonal",
-        "it": "A message that is too long and impersonal"
-      }
-    },
-    {
-      "question": {
-        "fr": "Pourquoi garder un suivi après une prospection ?",
-        "en": "Why keep follow-up after prospecting?",
-        "ar": "لماذا الاحتفاظ بمتابعة بعد التنقيب؟",
-        "de": "Why keep follow-up after prospecting?",
-        "esp": "Why keep follow-up after prospecting?",
-        "it": "Why keep follow-up after prospecting?"
-      },
-      "options": [
-        {
-          "fr": "Pour harceler le recruteur",
-          "en": "To harass the recruiter",
-          "ar": "لمضايقة المجند",
-          "de": "To harass the recruiter",
-          "esp": "To harass the recruiter",
-          "it": "To harass the recruiter"
-        },
-        {
-          "fr": "Pour montrer ton intérêt et rester dans les radars",
-          "en": "To show your interest and stay on the radar",
-          "ar": "لإظهار اهتمامك والبقاء في الرادار",
-          "de": "To show your interest and stay on the radar",
-          "esp": "To show your interest and stay on the radar",
-          "it": "To show your interest and stay on the radar"
-        },
-        {
-          "fr": "Il n’est pas utile",
-          "en": "It is not useful",
-          "ar": "ليس مفيدًا",
-          "de": "It is not useful",
-          "esp": "It is not useful",
-          "it": "It is not useful"
-        }
-      ],
-      "correct": {
-        "fr": "Pour montrer ton intérêt et rester dans les radars",
-        "en": "To show your interest and stay on the radar",
-        "ar": "لإظهار اهتمامك والبقاء في الرادار",
-        "de": "To show your interest and stay on the radar",
-        "esp": "To show your interest and stay on the radar",
-        "it": "To show your interest and stay on the radar"
-      }
-    },
-    {
-      "question": {
-        "fr": "Quel élément inclure dans un e-mail de prospection ?",
-        "en": "What element to include in a prospecting email?",
-        "ar": "ما العنصر الذي يجب تضمينه في بريد التنقيب؟",
-        "de": "What element to include in a prospecting email?",
-        "esp": "What element to include in a prospecting email?",
-        "it": "What element to include in a prospecting email?"
-      },
-      "options": [
-        {
-          "fr": "Un seul mot",
-          "en": "A single word",
-          "ar": "كلمة واحدة",
-          "de": "A single word",
-          "esp": "A single word",
-          "it": "A single word"
-        },
-        {
-          "fr": "Une présentation courte, ton CV en pièce jointe, proposition d’action",
-          "en": "A short introduction, your CV attached, proposed action",
-          "ar": "مقدمة قصيرة، سيرتك الذاتية كمرفق، اقتراح إجراء",
-          "de": "A short introduction, your CV attached, proposed action",
-          "esp": "A short introduction, your CV attached, proposed action",
-          "it": "A short introduction, your CV attached, proposed action"
-        },
-        {
-          "fr": "Un lien vers des pages non professionnelles",
-          "en": "A link to non-professional pages",
-          "ar": "رابط لصفحات غير مهنية",
-          "de": "A link to non-professional pages",
-          "esp": "A link to non-professional pages",
-          "it": "A link to non-professional pages"
-        }
-      ],
-      "correct": {
-        "fr": "Une présentation courte, ton CV en pièce jointe, proposition d’action",
-        "en": "A short introduction, your CV attached, proposed action",
-        "ar": "مقدمة قصيرة، سيرتك الذاتية كمرفق، اقتراح إجراء",
-        "de": "A short introduction, your CV attached, proposed action",
-        "esp": "A short introduction, your CV attached, proposed action",
-        "it": "A short introduction, your CV attached, proposed action"
-      }
-    },
-    {
-      "question": {
-        "fr": "Quelle est la meilleure durée d’un premier appel professionnel ?",
-        "en": "What is the best duration for a first professional call?",
-        "ar": "ما هي أفضل مدة للمكالمة المهنية الأولى؟",
-        "de": "What is the best duration for a first professional call?",
-        "esp": "What is the best duration for a first professional call?",
-        "it": "What is the best duration for a first professional call?"
-      },
-      "options": [
-        {
-          "fr": "1–2 minutes si simple, jusqu’à 10 minutes si opportunité",
-          "en": "1–2 minutes if simple, up to 10 minutes if opportunity",
-          "ar": "1-2 دقيقة إذا كانت بسيطة، حتى 10 دقائق إذا كانت هناك فرصة",
-          "de": "1–2 minutes if simple, up to 10 minutes if opportunity",
-          "esp": "1–2 minutes if simple, up to 10 minutes if opportunity",
-          "it": "1–2 minutes if simple, up to 10 minutes if opportunity"
-        },
-        {
-          "fr": "1 heure systématiquement",
-          "en": "1 hour systematically",
-          "ar": "ساعة واحدة بشكل دائم",
-          "de": "1 hour systematically",
-          "esp": "1 hour systematically",
-          "it": "1 hour systematically"
-        },
-        {
-          "fr": "30 secondes toujours",
-          "en": "30 seconds always",
-          "ar": "30 ثانية دائمًا",
-          "de": "30 seconds always",
-          "esp": "30 seconds always",
-          "it": "30 seconds always"
-        }
-      ],
-      "correct": {
-        "fr": "1–2 minutes si simple, jusqu’à 10 minutes si opportunité",
-        "en": "1–2 minutes if simple, up to 10 minutes if opportunity",
-        "ar": "1-2 دقيقة إذا كانت بسيطة، حتى 10 دقائق إذا كانت هناك فرصة",
-        "de": "1–2 minutes if simple, up to 10 minutes if opportunity",
-        "esp": "1–2 minutes if simple, up to 10 minutes if opportunity",
-        "it": "1–2 minutes if simple, up to 10 minutes if opportunity"
-      }
-    },
-    {
-      "question": {
-        "fr": "Lors d’une prospection B2B, il est utile de :",
-        "en": "During B2B prospecting, it is useful to:",
-        "ar": "أثناء التنقيب بين الشركات، من المفيد:",
-        "de": "During B2B prospecting, it is useful to:",
-        "esp": "During B2B prospecting, it is useful to:",
-        "it": "During B2B prospecting, it is useful to:"
-      },
-      "options": [
-        {
-          "fr": "Ignorer la hiérarchie",
-          "en": "Ignore the hierarchy",
-          "ar": "تجاهل الهيكل التنظيمي",
-          "de": "Ignore the hierarchy",
-          "esp": "Ignore the hierarchy",
-          "it": "Ignore the hierarchy"
-        },
-        {
-          "fr": "Identifier la bonne personne à contacter (RRH, manager)",
-          "en": "Identify the right person to contact (HR, manager)",
-          "ar": "تحديد الشخص المناسب للاتصال به (الموارد البشرية، المدير)",
-          "de": "Identify the right person to contact (HR, manager)",
-          "esp": "Identify the right person to contact (HR, manager)",
-          "it": "Identify the right person to contact (HR, manager)"
-        },
-        {
-          "fr": "Appeler le standard sans préparation",
-          "en": "Call the switchboard without preparation",
-          "ar": "الاتصال بالمكتب الرئيسي دون تحضير",
-          "de": "Call the switchboard without preparation",
-          "esp": "Call the switchboard without preparation",
-          "it": "Call the switchboard without preparation"
-        }
-      ],
-      "correct": {
-        "fr": "Identifier la bonne personne à contacter (RRH, manager)",
-        "en": "Identify the right person to contact (HR, manager)",
-        "ar": "تحديد الشخص المناسب للاتصال به (الموارد البشرية، المدير)",
-        "de": "Identify the right person to contact (HR, manager)",
-        "esp": "Identify the right person to contact (HR, manager)",
-        "it": "Identify the right person to contact (HR, manager)"
-      }
-    },
-    {
-      "question": {
-        "fr": "En prospection, une relance efficace se fait :",
-        "en": "In prospecting, an effective follow-up is done:",
-        "ar": "في التنقيب، يتم إجراء متابعة فعالة:",
-        "de": "In prospecting, an effective follow-up is done:",
-        "esp": "In prospecting, an effective follow-up is done:",
-        "it": "In prospecting, an effective follow-up is done:"
-      },
-      "options": [
-        {
-          "fr": "Tous les jours sans cesse",
-          "en": "Every day without stopping",
-          "ar": "كل يوم دون توقف",
-          "de": "Every day without stopping",
-          "esp": "Every day without stopping",
-          "it": "Every day without stopping"
-        },
-        {
-          "fr": "Après un délai poli (par ex. 7–10 jours) avec un message court",
-          "en": "After a polite delay (e.g., 7–10 days) with a short message",
-          "ar": "بعد مهلة مهذبة (مثلا 7-10 أيام) مع رسالة قصيرة",
-          "de": "After a polite delay (e.g., 7–10 days) with a short message",
-          "esp": "After a polite delay (e.g., 7–10 days) with a short message",
-          "it": "After a polite delay (e.g., 7–10 days) with a short message"
-        },
         {
           "fr": "Jamais",
           "en": "Never",
           "ar": "أبدًا",
-          "de": "Never",
-          "esp": "Never",
-          "it": "Never"
+          "de": "Niemals",
+          "esp": "Nunca",
+          "it": "Mai",
+          "ko": "절대",
+          "ja": "一度もない",
+          "zh": "绝不",
+          "pt": "Nunca",
+          "tr": "Asla",
+          "ru": "Никогда"
+        },
+        {
+          "fr": "Après une semaine ou deux, par mail poli",
+          "en": "After a week or two, by polite email",
+          "ar": "بعد أسبوع أو أسبوعين، عبر بريد إلكتروني مهذب",
+          "de": "Nach ein oder zwei Wochen per höflicher E-Mail",
+          "esp": "Después de una semana o dos, por correo electrónico cortés",
+          "it": "Dopo una settimana o due, tramite email educata",
+          "ko": "1~2주 후 정중한 이메일로",
+          "ja": "1～2週間後に丁寧なメールで",
+          "zh": "一两周后，通过礼貌的电子邮件",
+          "pt": "Depois de uma ou duas semanas, por e-mail educado",
+          "tr": "Bir veya iki hafta sonra kibar bir e-postayla",
+          "ru": "Через неделю или две, по вежливому электронному письму."
+        },
+        {
+          "fr": "Tous les jours par téléphone",
+          "en": "Every day by phone",
+          "ar": "كل يوم عبر الهاتف",
+          "de": "Jeden Tag telefonisch",
+          "esp": "Todos los dias por telefono",
+          "it": "Tutti i giorni per telefono",
+          "ko": "매일 전화로",
+          "ja": "毎日電話で",
+          "zh": "每天通过电话",
+          "pt": "Todos os dias por telefone",
+          "tr": "Her gün telefonla",
+          "ru": "Каждый день по телефону"
         }
       ],
       "correct": {
-        "fr": "Après un délai poli (par ex. 7–10 jours) avec un message court",
-        "en": "After a polite delay (e.g., 7–10 days) with a short message",
-        "ar": "بعد مهلة مهذبة (مثلا 7-10 أيام) مع رسالة قصيرة",
-        "de": "After a polite delay (e.g., 7–10 days) with a short message",
-        "esp": "After a polite delay (e.g., 7–10 days) with a short message",
-        "it": "After a polite delay (e.g., 7–10 days) with a short message"
+        "fr": "Après une semaine ou deux, par mail poli",
+        "en": "After a week or two, by polite email",
+        "ar": "بعد أسبوع أو أسبوعين، عبر بريد إلكتروني مهذب",
+        "de": "Nach ein oder zwei Wochen per höflicher E-Mail",
+        "esp": "Después de una semana o dos, por correo electrónico cortés",
+        "it": "Dopo una settimana o due, tramite email educata",
+        "ko": "1~2주 후 정중한 이메일로",
+        "ja": "1～2週間後に丁寧なメールで",
+        "zh": "一两周后，通过礼貌的电子邮件",
+        "pt": "Depois de uma ou duas semanas, por e-mail educado",
+        "tr": "Bir veya iki hafta sonra kibar bir e-postayla",
+        "ru": "Через неделю или две, по вежливому электронному письму."
       }
     },
     {
       "question": {
-        "fr": "Quelle attitude favorise la réussite d’une prospection ?",
-        "en": "Which attitude favors the success of prospecting?",
-        "ar": "أي سلوك يعزز نجاح التنقيب؟",
-        "de": "Which attitude favors the success of prospecting?",
-        "esp": "Which attitude favors the success of prospecting?",
-        "it": "Which attitude favors the success of prospecting?"
+        "fr": "Quel est l’intérêt d’écrire une accroche synthétique dans ton CV ?",
+        "en": "What is the benefit of writing a concise headline in your CV?",
+        "ar": "ما فائدة كتابة ملخص موجز في سيرتك الذاتية؟",
+        "de": "Welchen Nutzen hat es, in Ihrem Lebenslauf eine prägnante Überschrift zu schreiben?",
+        "esp": "¿Cuál es el beneficio de escribir un título conciso en tu CV?",
+        "it": "Qual è il vantaggio di scrivere un titolo conciso nel tuo CV?",
+        "ko": "이력서에 간결한 헤드라인을 작성하면 어떤 이점이 있나요?",
+        "ja": "履歴書に簡潔な見出しを書くメリットは何ですか?",
+        "zh": "在简历中写一个简洁的标题有什么好处？",
+        "pt": "Qual é a vantagem de escrever um título conciso em seu currículo?",
+        "tr": "CV'nize kısa bir başlık yazmanın faydası nedir?",
+        "ru": "Какая польза от написания краткого заголовка в вашем резюме?"
       },
       "options": [
         {
-          "fr": "Être agressif",
-          "en": "Be aggressive",
-          "ar": "كن عدوانيًا",
-          "de": "Be aggressive",
-          "esp": "Be aggressive",
-          "it": "Be aggressive"
+          "fr": "Remplir l’espace",
+          "en": "Fill space",
+          "ar": "ملء المساحة",
+          "de": "Platz füllen",
+          "esp": "Llenar el espacio",
+          "it": "Riempi lo spazio",
+          "ko": "공간 채우기",
+          "ja": "スペースを埋める",
+          "zh": "填充空间",
+          "pt": "Preencha o espaço",
+          "tr": "Alanı doldur",
+          "ru": "Заполните пространство"
         },
         {
-          "fr": "Être professionnel, préparé et persévérant",
-          "en": "Be professional, prepared and persistent",
-          "ar": "كن محترفًا، مستعدًا ومصرًا",
-          "de": "Be professional, prepared and persistent",
-          "esp": "Be professional, prepared and persistent",
-          "it": "Be professional, prepared and persistent"
+          "fr": "Résumer ta proposition de valeur en 2-3 lignes",
+          "en": "Summarize your value proposition in 2-3 lines",
+          "ar": "تلخيص عرض القيمة الخاص بك في 2-3 أسطر",
+          "de": "Fassen Sie Ihr Wertversprechen in 2-3 Zeilen zusammen",
+          "esp": "Resume tu propuesta de valor en 2-3 líneas",
+          "it": "Riassumi la tua proposta di valore in 2-3 righe",
+          "ko": "가치 제안을 2~3줄로 요약하세요.",
+          "ja": "価値提案を 2 ～ 3 行に要約してください",
+          "zh": "用 2-3 行总结您的价值主张",
+          "pt": "Resuma sua proposta de valor em 2 a 3 linhas",
+          "tr": "Değer önerinizi 2-3 satırda özetleyin",
+          "ru": "Кратко изложите свое ценностное предложение в 2–3 строках."
         },
         {
-          "fr": "Être passif",
-          "en": "Be passive",
-          "ar": "كن سلبيًا",
-          "de": "Be passive",
-          "esp": "Be passive",
-          "it": "Be passive"
+          "fr": "Mettre un slogan",
+          "en": "Put a slogan",
+          "ar": "وضع شعار",
+          "de": "Setzen Sie einen Slogan",
+          "esp": "Pon un eslogan",
+          "it": "Metti uno slogan",
+          "ko": "슬로건을 넣어라",
+          "ja": "スローガンを入れる",
+          "zh": "贴个口号",
+          "pt": "Coloque um slogan",
+          "tr": "Bir slogan koyun",
+          "ru": "Поместите слоган"
         }
       ],
       "correct": {
-        "fr": "Être professionnel, préparé et persévérant",
-        "en": "Be professional, prepared and persistent",
-        "ar": "كن محترفًا، مستعدًا ومصرًا",
-        "de": "Be professional, prepared and persistent",
-        "esp": "Be professional, prepared and persistent",
-        "it": "Be professional, prepared and persistent"
+        "fr": "Résumer ta proposition de valeur en 2-3 lignes",
+        "en": "Summarize your value proposition in 2-3 lines",
+        "ar": "تلخيص عرض القيمة الخاص بك في 2-3 أسطر",
+        "de": "Fassen Sie Ihr Wertversprechen in 2-3 Zeilen zusammen",
+        "esp": "Resume tu propuesta de valor en 2-3 líneas",
+        "it": "Riassumi la tua proposta di valore in 2-3 righe",
+        "ko": "가치 제안을 2~3줄로 요약하세요.",
+        "ja": "価値提案を 2 ～ 3 行に要約してください",
+        "zh": "用 2-3 行总结您的价值主张",
+        "pt": "Resuma sua proposta de valor em 2 a 3 linhas",
+        "tr": "Değer önerinizi 2-3 satırda özetleyin",
+        "ru": "Кратко изложите свое ценностное предложение в 2–3 строках."
+      }
+    },
+    {
+      "question": {
+        "fr": "Quel est l’impact d’un CV mal formaté pour la postulation en ligne ?",
+        "en": "What is the impact of a poorly formatted CV for online applications?",
+        "ar": "ما تأثير سيرة ذاتية غير منسقة بشكل جيد على التقديم عبر الإنترنت؟",
+        "de": "Welche Auswirkungen hat ein schlecht formatierter Lebenslauf auf Online-Bewerbungen?",
+        "esp": "¿Cuál es el impacto de un CV mal formateado para las solicitudes en línea?",
+        "it": "Qual è l’impatto di un CV mal formattato per le candidature online?",
+        "ko": "온라인 지원 시 형식이 잘못된 이력서는 어떤 영향을 미치나요?",
+        "ja": "オンライン申請の場合、CV のフォーマットが不適切だとどのような影響がありますか?",
+        "zh": "格式不当的简历对在线申请有何影响？",
+        "pt": "Qual é o impacto de um CV mal formatado nas candidaturas online?",
+        "tr": "Kötü biçimlendirilmiş bir CV'nin çevrimiçi başvurular üzerindeki etkisi nedir?",
+        "ru": "Как влияет плохо отформатированное резюме на онлайн-заявки?"
+      },
+      "options": [
+        {
+          "fr": "Aucun",
+          "en": "None",
+          "ar": "لا شيء",
+          "de": "Keiner",
+          "esp": "Ninguno",
+          "it": "Nessuno",
+          "ko": "없음",
+          "ja": "なし",
+          "zh": "没有任何",
+          "pt": "Nenhum",
+          "tr": "Hiçbiri",
+          "ru": "Никто"
+        },
+        {
+          "fr": "Ton CV peut être rejeté ou mal lu",
+          "en": "Your CV may be rejected or poorly read",
+          "ar": "قد يتم رفض سيرتك الذاتية أو قراءتها بشكل خاطئ",
+          "de": "Ihr Lebenslauf wird möglicherweise abgelehnt oder schlecht gelesen",
+          "esp": "Tu CV puede ser rechazado o mal leído",
+          "it": "Il tuo CV potrebbe essere rifiutato o letto male",
+          "ko": "귀하의 이력서가 거부되거나 제대로 읽혀지지 않을 수 있습니다.",
+          "ja": "あなたの履歴書は拒否されるか、よく読まれない可能性があります",
+          "zh": "您的简历可能会被拒绝或阅读不当",
+          "pt": "Seu currículo pode ser rejeitado ou mal lido",
+          "tr": "CV'niz reddedilebilir veya kötü okunabilir",
+          "ru": "Ваше резюме может быть отклонено или плохо прочитано"
+        },
+        {
+          "fr": "Il sera préféré car original",
+          "en": "It will be preferred because it is original",
+          "ar": "سيتم تفضيله لكونه أصليًا",
+          "de": "Es wird bevorzugt, weil es original ist",
+          "esp": "Se preferirá porque es original.",
+          "it": "Sarà preferito perché originale",
+          "ko": "원본이므로 선호됩니다.",
+          "ja": "オリジナルなので優先されます",
+          "zh": "它将被优先选择，因为它是原创的",
+          "pt": "Será preferido porque é original",
+          "tr": "Orjinal olduğu için tercih edilecektir",
+          "ru": "Он будет предпочтительнее, потому что он оригинален."
+        }
+      ],
+      "correct": {
+        "fr": "Ton CV peut être rejeté ou mal lu",
+        "en": "Your CV may be rejected or poorly read",
+        "ar": "قد يتم رفض سيرتك الذاتية أو قراءتها بشكل خاطئ",
+        "de": "Ihr Lebenslauf wird möglicherweise abgelehnt oder schlecht gelesen",
+        "esp": "Tu CV puede ser rechazado o mal leído",
+        "it": "Il tuo CV potrebbe essere rifiutato o letto male",
+        "ko": "귀하의 이력서가 거부되거나 제대로 읽혀지지 않을 수 있습니다.",
+        "ja": "あなたの履歴書は拒否されるか、よく読まれない可能性があります",
+        "zh": "您的简历可能会被拒绝或阅读不当",
+        "pt": "Seu currículo pode ser rejeitado ou mal lido",
+        "tr": "CV'niz reddedilebilir veya kötü okunabilir",
+        "ru": "Ваше резюме может быть отклонено или плохо прочитано"
       }
     }
   ]

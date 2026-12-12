@@ -17,7 +17,7 @@ router.post('/initialize', authMiddleware, challengeController.initializeChallen
  * @route   GET /api/challenges
  * @desc    Get all challenges for user's personality color
  * @access  Private
- * @query   lang=fr|en|ar (optional, default: fr)
+ * @query   lang=fr|en|ar|de|esp|it|ko|ja|zh|pt|tr|ru (optional, default: fr)
  */
 router.get('/', authMiddleware, challengeController.getAllChallenges);
 
@@ -36,11 +36,40 @@ router.get('/progress', authMiddleware, challengeController.getChallengeProgress
 router.get('/config', authMiddleware, challengeController.getCloudinaryConfig);
 
 /**
+ * @route   GET /api/challenges/payment-status/me
+ * @desc    Get authenticated user's Empowering Challenge payment status
+ * @access  Private
+ */
+router.get('/payment-status/me', authMiddleware, challengeController.getEmpoweringPaymentStatus);
+
+/**
+ * @route   GET /api/challenges/payment-status/:userId
+ * @desc    Admin reads a user's Empowering Challenge payment status
+ * @access  Private
+ */
+router.get(
+  '/payment-status/:userId',
+  authMiddleware,
+  challengeController.getEmpoweringPaymentStatus
+);
+
+/**
+ * @route   POST /api/challenges/payment-status/:userId
+ * @desc    Admin sets/toggles a user's Empowering Challenge payment status
+ * @access  Private
+ */
+router.post(
+  '/payment-status/:userId',
+  authMiddleware,
+  challengeController.updateEmpoweringPaymentStatus
+);
+
+/**
  * @route   GET /api/challenges/:day
  * @desc    Get a specific challenge by day (1-21)
  * @access  Private
  * @params  day - Day number (1-21)
- * @query   lang=fr|en|ar (optional, default: fr)
+ * @query   lang=fr|en|ar|de|esp|it|ko|ja|zh|pt|tr|ru (optional, default: fr)
  */
 router.get('/:day(\\d+)', authMiddleware, challengeController.getChallengeByDay);
 

@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const NEW_LANGUAGES = ['de', 'esp', 'it'];
+const NEW_LANGUAGES = ['de', 'esp', 'it', 'ko', 'ja', 'zh', 'pt', 'tr', 'ru'];
 const FALLBACK_LANGUAGE = 'en';
 
 // Function to add new language fields to a localized text object
@@ -146,7 +146,7 @@ function processUpskillingFiles() {
 }
 
 // Main execution
-console.log('Adding new language fields (de, esp, it) to JSON files...');
+console.log('Adding new language fields (de, esp, it, ko, ja, zh, pt, tr, ru) to JSON files...');
 console.log('Using English as fallback for translations.\n');
 
 try {

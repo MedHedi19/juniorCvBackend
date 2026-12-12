@@ -1,5 +1,7 @@
 const QuizModule = require('../models/quizModule');
 
+const QUIZ_LOCALES = ['fr', 'en', 'ar', 'de', 'esp', 'it', 'ko', 'ja', 'zh', 'pt', 'tr', 'ru'];
+
 const MAX_QUESTIONS_PER_ATTEMPT = 10;
 
 const ensureQuizModulesSeeded = async () => {
@@ -24,23 +26,14 @@ const getQuizModuleByOrder = async (order) => {
   return QuizModule.findOne({ order, isActive: true }).lean();
 };
 
+const localizeSnapshot = (value) =>
+  Object.fromEntries(QUIZ_LOCALES.map((locale) => [locale, value?.[locale]]));
+
 const createQuestionSnapshot = (question) => ({
   questionId: question._id,
-  question: {
-    fr: question.question.fr,
-    en: question.question.en,
-    ar: question.question.ar,
-  },
-  options: question.options.map((option) => ({
-    fr: option.fr,
-    en: option.en,
-    ar: option.ar,
-  })),
-  correct: {
-    fr: question.correct.fr,
-    en: question.correct.en,
-    ar: question.correct.ar,
-  },
+  question: localizeSnapshot(question.question),
+  options: question.options.map((option) => localizeSnapshot(option)),
+  correct: localizeSnapshot(question.correct),
 });
 
 const buildQuestionSnapshotsFromIds = (quizModule, questionIds = []) => {

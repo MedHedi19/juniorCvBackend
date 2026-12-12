@@ -9,7 +9,9 @@ const {
   pickRandomQuestionSnapshots,
 } = require('../utils/quizModuleService');
 
-const SUPPORTED_LANGUAGES = new Set(['fr', 'en', 'ar', 'de', 'esp', 'it']);
+const SUPPORTED_LANGUAGES = new Set([
+  'fr', 'en', 'ar', 'de', 'esp', 'it', 'ko', 'ja', 'zh', 'pt', 'tr', 'ru',
+]);
 const DEFAULT_LANGUAGE = 'fr';
 
 const normalizeLanguage = (language) =>
@@ -30,8 +32,8 @@ const getLocalizedText = (value, language) => {
     return value[language];
   }
 
-  // Fallback chain: requested language -> fr -> en -> ar -> de -> esp -> it -> null
-  const fallbackLanguages = ['fr', 'en', 'ar', 'de', 'esp', 'it'];
+  // Fallback chain: requested language -> all supported locales -> null
+  const fallbackLanguages = ['fr', 'en', 'ar', 'de', 'esp', 'it', 'ko', 'ja', 'zh', 'pt', 'tr', 'ru'];
   for (const lang of fallbackLanguages) {
     if (value[lang]) {
       return value[lang];

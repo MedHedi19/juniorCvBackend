@@ -2,7 +2,7 @@ require('dotenv').config();
 const mongoose = require('mongoose');
 const QuizModule = require('../src/models/quizModule');
 
-const NEW_LANGUAGES = ['de', 'esp', 'it'];
+const NEW_LANGUAGES = ['de', 'esp', 'it', 'ko', 'ja', 'zh', 'pt', 'tr', 'ru'];
 const FALLBACK_LANGUAGE = 'en';
 
 // Function to add new language fields to a localized text object
@@ -107,6 +107,6 @@ async function migrateDatabase() {
 }
 
 // Run migration
-console.log('Starting migration for new languages (de, esp, it)...');
-console.log('Using English as fallback for translations.\n');
+console.log('Starting migration for new languages (de, esp, it, ko, ja, zh, pt, tr, ru)...');
+console.log('Using English as fallback for missing translations.\n');
 migrateDatabase();

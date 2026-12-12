@@ -2,15 +2,16 @@ const UpskillingProgress = require('../models/upskillingProgress');
 const User = require('../models/user');
 const fs = require('fs');
 const path = require('path');
+const FALLBACK_LANGUAGES = ['fr', 'en', 'ar', 'de', 'esp', 'it', 'ko', 'ja', 'zh', 'pt', 'tr', 'ru'];
 
 // Business rule: users can try the first FREE_CHALLENGE_DAYS days for free.
-// From day FREE_CHALLENGE_DAYS + 1 onward, payment (certificatePaid) is required.
-const FREE_CHALLENGE_DAYS = 3;
+// From day FREE_CHALLENGE_DAYS + 1 onward, payment (empoweringPaid) is required.
+const FREE_CHALLENGE_DAYS = 1;
 
-// Returns true when the admin has confirmed the user's single payment
+// Returns true when the admin has confirmed the user's Empowering Challenge payment
 const hasActivePayment = async (userId) => {
-  const user = await User.findById(userId).select('certificatePaid').lean();
-  return Boolean(user && user.certificatePaid);
+  const user = await User.findById(userId).select('empoweringPaid').lean();
+  return Boolean(user && user.empoweringPaid);
 };
 
 const isPaymentLockedDay = (dayNumber, completed, paid) =>
@@ -53,8 +54,8 @@ function calculateIsLocked(day, completed, nextAllowedDay, hasCompletedChallenge
   if (isPaymentLockedDay(day, completed, paid)) return true;
   // Rule 1: We must do challenges in order
   if (day > nextAllowedDay) return true;
-  // Rule 2: We can only do one challenge per day, EXCEPT for the first 3 days (for testing/onboarding)
-  if (day === nextAllowedDay && hasCompletedChallengeToday && day > 3) return true;
+  // Rule 2: We can only do one challenge per day, EXCEPT for the free trial day(s)
+  if (day === nextAllowedDay && hasCompletedChallengeToday && day > FREE_CHALLENGE_DAYS) return true;
 
   return false;
 }
@@ -211,9 +212,9 @@ exports.getAllChallenges = async (req, res) => {
 
       return {
         day: challenge.day,
-        intro: challenge.intro ? challenge.intro[lang] || challenge.intro.fr || challenge.intro.en || challenge.intro.ar || challenge.intro.de || challenge.intro.esp || challenge.intro.it : undefined,
-        proverb: challenge.proverb[lang] || challenge.proverb.fr || challenge.proverb.en || challenge.proverb.ar || challenge.proverb.de || challenge.proverb.esp || challenge.proverb.it,
-        challenge: challenge.challenge[lang] || challenge.challenge.fr || challenge.challenge.en || challenge.challenge.ar || challenge.challenge.de || challenge.challenge.esp || challenge.challenge.it,
+        intro: challenge.intro ? challenge.intro[lang] || FALLBACK_LANGUAGES.map((locale) => challenge.intro[locale]).find(Boolean) : undefined,
+        proverb: challenge.proverb[lang] || FALLBACK_LANGUAGES.map((locale) => challenge.proverb[locale]).find(Boolean),
+        challenge: challenge.challenge[lang] || FALLBACK_LANGUAGES.map((locale) => challenge.challenge[locale]).find(Boolean),
         type: challenge.type,
         completed: userChallengeProgress.completed,
         completedAt: userChallengeProgress.completedAt,
@@ -293,7 +294,7 @@ exports.getChallengeByDay = async (req, res) => {
       return res.status(403).json({
         success: false,
         code: 'PAYMENT_REQUIRED',
-        message: 'Payment required to access this challenge. The first 3 days are free.',
+        message: 'Payment required to access this challenge. The first day is free.',
       });
     }
 
@@ -307,9 +308,9 @@ exports.getChallengeByDay = async (req, res) => {
       success: true,
       data: {
         day: challenge.day,
-        intro: challenge.intro ? challenge.intro[lang] || challenge.intro.fr || challenge.intro.en || challenge.intro.ar || challenge.intro.de || challenge.intro.esp || challenge.intro.it : undefined,
-        proverb: challenge.proverb[lang] || challenge.proverb.fr || challenge.proverb.en || challenge.proverb.ar || challenge.proverb.de || challenge.proverb.esp || challenge.proverb.it,
-        challenge: challenge.challenge[lang] || challenge.challenge.fr || challenge.challenge.en || challenge.challenge.ar || challenge.challenge.de || challenge.challenge.esp || challenge.challenge.it,
+        intro: challenge.intro ? challenge.intro[lang] || FALLBACK_LANGUAGES.map((locale) => challenge.intro[locale]).find(Boolean) : undefined,
+        proverb: challenge.proverb[lang] || FALLBACK_LANGUAGES.map((locale) => challenge.proverb[locale]).find(Boolean),
+        challenge: challenge.challenge[lang] || FALLBACK_LANGUAGES.map((locale) => challenge.challenge[locale]).find(Boolean),
         type: challenge.type,
         completed: userChallengeProgress.completed,
         completedAt: userChallengeProgress.completedAt,
@@ -358,7 +359,7 @@ exports.completeChallenge = async (req, res) => {
       return res.status(403).json({
         success: false,
         code: 'PAYMENT_REQUIRED',
-        message: 'Payment required to access this challenge. The first 3 days are free.',
+        message: 'Payment required to access this challenge. The first day is free.',
       });
     }
 
@@ -519,7 +520,7 @@ exports.submitText = async (req, res) => {
       return res.status(403).json({
         success: false,
         code: 'PAYMENT_REQUIRED',
-        message: 'Payment required to access this challenge. The first 3 days are free.',
+        message: 'Payment required to access this challenge. The first day is free.',
       });
     }
 
@@ -617,7 +618,7 @@ exports.submitMedia = async (req, res) => {
       return res.status(403).json({
         success: false,
         code: 'PAYMENT_REQUIRED',
-        message: 'Payment required to access this challenge. The first 3 days are free.',
+        message: 'Payment required to access this challenge. The first day is free.',
       });
     }
 
@@ -755,6 +756,86 @@ exports.getCloudinaryConfig = async (req, res) => {
       success: false,
       message: 'Error fetching configuration',
       error: error.message,
+    });
+  }
+};
+
+// Get Empowering Challenge payment status (for mobile app & admin dashboard)
+exports.getEmpoweringPaymentStatus = async (req, res) => {
+  try {
+    const userId =
+      req.params.userId === 'me'
+        ? req.user && req.user.id
+        : req.params.userId || (req.user && req.user.id);
+    if (!userId) {
+      return res.status(400).json({ success: false, message: 'Missing userId' });
+    }
+
+    const user = await User.findById(userId).select(
+      'empoweringPaid empoweringPaidAt empoweringPaidNote firstName lastName email'
+    );
+    if (!user) {
+      return res.status(404).json({ success: false, message: 'User not found' });
+    }
+
+    return res.json({
+      success: true,
+      empoweringPaid: user.empoweringPaid || false,
+      empoweringPaidAt: user.empoweringPaidAt || null,
+      empoweringPaidNote: user.empoweringPaidNote || null,
+      user: { firstName: user.firstName, lastName: user.lastName, email: user.email },
+    });
+  } catch (err) {
+    console.error('getEmpoweringPaymentStatus error:', err);
+    return res.status(500).json({
+      success: false,
+      message: 'Internal server error',
+      error: err.message,
+    });
+  }
+};
+
+// ADMIN: Toggle (or explicitly set) Empowering Challenge payment status for a user
+exports.updateEmpoweringPaymentStatus = async (req, res) => {
+  try {
+    const userId = req.params.userId;
+    if (!userId) {
+      return res.status(400).json({ success: false, message: 'Missing userId' });
+    }
+
+    const { paid, note } = req.body || {};
+
+    const user = await User.findById(userId);
+    if (!user) {
+      return res.status(404).json({ success: false, message: 'User not found' });
+    }
+
+    const newPaid = typeof paid === 'boolean' ? paid : !user.empoweringPaid;
+    const paidAt = newPaid ? new Date() : null;
+
+    await User.updateOne(
+      { _id: user._id },
+      {
+        empoweringPaid: newPaid,
+        empoweringPaidAt: paidAt,
+        empoweringPaidNote: note !== undefined ? note : user.empoweringPaidNote,
+      }
+    );
+
+    return res.json({
+      success: true,
+      empoweringPaid: newPaid,
+      empoweringPaidAt: paidAt,
+      message: newPaid
+        ? 'Empowering Challenge payment confirmed'
+        : 'Empowering Challenge payment removed',
+    });
+  } catch (err) {
+    console.error('updateEmpoweringPaymentStatus error:', err);
+    return res.status(500).json({
+      success: false,
+      message: 'Internal server error',
+      error: err.message,
     });
   }
 };
