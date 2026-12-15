@@ -1,15 +1,25 @@
 const User = require('../models/user');
 
+const GUIDE_SELECT_FIELDS =
+  'hasGuideShown domaine speciality domainCode specialtyId catalogVersion';
+
+const formatGuideFields = (user) => ({
+  domaine: user.domaine ?? null,
+  speciality: user.speciality ?? null,
+  domainCode: user.domainCode ?? null,
+  specialtyId: user.specialtyId ?? null,
+  catalogVersion: user.catalogVersion ?? null,
+});
+
 // GET /guide/status
-// Returns hasGuideShown, domaine, speciality for the authenticated user
+// Returns hasGuideShown and guide selection fields for the authenticated user
 const getGuideStatus = async (req, res) => {
   try {
-    const user = await User.findById(req.user.id).select('hasGuideShown domaine speciality');
+    const user = await User.findById(req.user.id).select(GUIDE_SELECT_FIELDS);
     if (!user) return res.status(404).json({ message: 'User not found' });
     res.json({
       hasGuideShown: user.hasGuideShown,
-      domaine: user.domaine,
-      speciality: user.speciality,
+      ...formatGuideFields(user),
     });
   } catch (error) {
     res.status(500).json({ message: 'Server error', error: error.message });
@@ -17,25 +27,25 @@ const getGuideStatus = async (req, res) => {
 };
 
 // GET /guide/profile
-// Returns domaine and speciality indices for the authenticated user
+// Returns guide domain/specialty indices and 2030 catalog identifiers for the authenticated user
 const getGuideProfile = async (req, res) => {
   try {
-    const user = await User.findById(req.user.id).select('domaine speciality');
+    const user = await User.findById(req.user.id).select(
+      'domaine speciality domainCode specialtyId catalogVersion'
+    );
     if (!user) return res.status(404).json({ message: 'User not found' });
-    res.json({
-      domaine: user.domaine,
-      speciality: user.speciality,
-    });
+    res.json(formatGuideFields(user));
   } catch (error) {
     res.status(500).json({ message: 'Server error', error: error.message });
   }
 };
 
 // PUT /guide/profile
-// Update domaine and speciality together in one call (stored as numeric indices)
+// Update domaine/speciality indices and optional 2030 catalog identifiers
 const updateGuideProfile = async (req, res) => {
   try {
-    const { domaine, speciality, hasGuideShown } = req.body;
+    const { domaine, speciality, domainCode, specialtyId, catalogVersion, hasGuideShown } =
+      req.body;
     const update = {};
 
     if (domaine !== undefined) {
@@ -50,6 +60,40 @@ const updateGuideProfile = async (req, res) => {
       }
       update.speciality = speciality;
     }
+    if (domainCode !== undefined) {
+      if (domainCode !== null && (typeof domainCode !== 'string' || !domainCode.trim())) {
+        return res.status(400).json({ message: 'domainCode must be a non-empty string' });
+      }
+      update.domainCode = domainCode === null ? null : domainCode.trim();
+    }
+    if (specialtyId !== undefined) {
+      if (specialtyId !== null && (typeof specialtyId !== 'string' || !specialtyId.trim())) {
+        return res.status(400).json({ message: 'specialtyId must be a non-empty string' });
+      }
+      update.specialtyId = specialtyId === null ? null : specialtyId.trim();
+    }
+    if (catalogVersion !== undefined) {
+      if (
+        catalogVersion !== null &&
+        (typeof catalogVersion !== 'string' || !['legacy', '2030'].includes(catalogVersion.trim()))
+      ) {
+        return res
+          .status(400)
+          .json({ message: 'catalogVersion must be either "legacy" or "2030"' });
+      }
+      update.catalogVersion = catalogVersion === null ? null : catalogVersion.trim();
+    }
+    if (
+      (domaine !== undefined || speciality !== undefined) &&
+      domainCode === undefined &&
+      specialtyId === undefined &&
+      catalogVersion === undefined
+    ) {
+      // Clear 2030 metadata when a legacy client explicitly updates numeric indices only
+      update.domainCode = null;
+      update.specialtyId = null;
+      update.catalogVersion = null;
+    }
     if (hasGuideShown !== undefined) {
       if (typeof hasGuideShown !== 'boolean') {
         return res.status(400).json({ message: 'hasGuideShown must be a boolean' });
@@ -61,13 +105,12 @@ const updateGuideProfile = async (req, res) => {
       req.user.id,
       { $set: update },
       { new: true, runValidators: true }
-    ).select('hasGuideShown domaine speciality');
+    ).select(GUIDE_SELECT_FIELDS);
 
     if (!user) return res.status(404).json({ message: 'User not found' });
     res.json({
       message: 'Profile updated',
-      domaine: user.domaine,
-      speciality: user.speciality,
+      ...formatGuideFields(user),
       hasGuideShown: user.hasGuideShown,
     });
   } catch (error) {

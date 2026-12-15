@@ -12,7 +12,7 @@ const getUsers = async (req, res) => {
   try {
     const users = await User.find()
       .select(
-        'firstName lastName email phone profilePhoto createdAt certificateSentCount certificatePaid empoweringPaid domaine speciality'
+        'firstName lastName email phone profilePhoto createdAt certificateSentCount certificatePaid empoweringPaid domaine speciality domainCode specialtyId catalogVersion'
       )
       .sort({ createdAt: -1 })
       .lean();
@@ -83,6 +83,9 @@ const getUsers = async (req, res) => {
         empoweringPaid: user.empoweringPaid === true,
         domaine: user.domaine,
         speciality: user.speciality,
+        domainCode: user.domainCode || null,
+        specialtyId: user.specialtyId || null,
+        catalogVersion: user.catalogVersion || null,
         personality: personality
           ? {
               dominantColor: personality.dominantColor,
@@ -154,6 +157,9 @@ const getUserById = async (req, res) => {
         empoweringPaidNote: user.empoweringPaidNote || null,
         domaine: user.domaine,
         speciality: user.speciality,
+        domainCode: user.domainCode || null,
+        specialtyId: user.specialtyId || null,
+        catalogVersion: user.catalogVersion || null,
         socialAuth: {
           google: !!user.socialAuth?.googleId,
           facebook: !!user.socialAuth?.facebookId,

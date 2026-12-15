@@ -1,0 +1,151 @@
+const mockUserFind = jest.fn();
+const mockUserFindById = jest.fn();
+const mockPersonalityFind = jest.fn();
+const mockPersonalityFindOne = jest.fn();
+const mockUpskillingFind = jest.fn();
+const mockVarkFind = jest.fn();
+const mockUserProgressFind = jest.fn();
+
+jest.mock('../../../src/models/user', () => ({
+  find: (...args) => mockUserFind(...args),
+  findById: (...args) => mockUserFindById(...args),
+}));
+
+jest.mock('../../../src/models/personalityTest', () => ({
+  find: (...args) => mockPersonalityFind(...args),
+  findOne: (...args) => mockPersonalityFindOne(...args),
+}));
+
+jest.mock('../../../src/models/upskillingProgress', () => ({
+  find: (...args) => mockUpskillingFind(...args),
+}));
+
+jest.mock('../../../src/models/varkTest', () => ({
+  find: (...args) => mockVarkFind(...args),
+}));
+
+jest.mock('../../../src/models/userProgress', () => ({
+  find: (...args) => mockUserProgressFind(...args),
+}));
+
+const {
+  getUsers,
+  getUserById,
+} = require('../../../src/controllers/partnerController');
+
+const createResponse = () => {
+  const res = {};
+  res.status = jest.fn(() => res);
+  res.json = jest.fn((body) => body);
+  return res;
+};
+
+const chainableLean = (value) => ({
+  select: jest.fn(() => ({
+    sort: jest.fn(() => ({
+      lean: jest.fn().mockResolvedValue(value),
+    })),
+    lean: jest.fn().mockResolvedValue(value),
+  })),
+  lean: jest.fn().mockResolvedValue(value),
+});
+
+beforeEach(() => {
+  jest.clearAllMocks();
+});
+
+describe('partnerController domain & catalogVersion exposure', () => {
+  test('getUsers includes domainCode, specialtyId, and catalogVersion for both 2030 and legacy users', async () => {
+    mockUserFind.mockReturnValue(
+      chainableLean([
+        {
+          _id: 'u-2030',
+          firstName: 'Amina',
+          lastName: 'Ben',
+          email: 'amina@example.com',
+          createdAt: new Date('2026-12-12'),
+          domaine: 14,
+          speciality: 0,
+          domainCode: 'F15',
+          specialtyId: 'F15-S001',
+          catalogVersion: '2030',
+        },
+        {
+          _id: 'u-legacy',
+          firstName: 'Youssef',
+          lastName: 'Ali',
+          email: 'youssef@example.com',
+          createdAt: new Date('2026-06-01'),
+          domaine: 1,
+          speciality: 2,
+        },
+      ])
+    );
+    mockPersonalityFind.mockReturnValue(chainableLean([]));
+    mockUpskillingFind.mockReturnValue(chainableLean([]));
+    mockVarkFind.mockReturnValue(chainableLean([]));
+    mockUserProgressFind.mockReturnValue(chainableLean([]));
+
+    const res = createResponse();
+    await getUsers({}, res);
+
+    expect(res.json).toHaveBeenCalledWith(
+      expect.objectContaining({
+        total: 2,
+        users: [
+          expect.objectContaining({
+            id: 'u-2030',
+            domaine: 14,
+            speciality: 0,
+            domainCode: 'F15',
+            specialtyId: 'F15-S001',
+            catalogVersion: '2030',
+          }),
+          expect.objectContaining({
+            id: 'u-legacy',
+            domaine: 1,
+            speciality: 2,
+            domainCode: null,
+            specialtyId: null,
+            catalogVersion: null,
+          }),
+        ],
+      })
+    );
+  });
+
+  test('getUserById includes domainCode, specialtyId, and catalogVersion', async () => {
+    mockUserFindById.mockReturnValue(
+      chainableLean({
+        _id: 'u-2030',
+        firstName: 'Amina',
+        lastName: 'Ben',
+        email: 'amina@example.com',
+        createdAt: new Date('2026-12-12'),
+        updatedAt: new Date('2026-12-12'),
+        domaine: 0,
+        speciality: 0,
+        domainCode: 'F01',
+        specialtyId: 'F01-S001',
+        catalogVersion: '2030',
+      })
+    );
+    mockPersonalityFindOne.mockReturnValue(chainableLean(null));
+
+    const res = createResponse();
+    await getUserById({ params: { id: 'u-2030' } }, res);
+
+    expect(res.json).toHaveBeenCalledWith(
+      expect.objectContaining({
+        user: expect.objectContaining({
+          id: 'u-2030',
+          domaine: 0,
+          speciality: 0,
+          domainCode: 'F01',
+          specialtyId: 'F01-S001',
+          catalogVersion: '2030',
+        }),
+      })
+    );
+  });
+});

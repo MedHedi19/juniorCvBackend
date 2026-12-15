@@ -82,6 +82,18 @@ const userSchema = new mongoose.Schema(
       type: Number,
       default: null,
     },
+    domainCode: {
+      type: String,
+      default: null,
+    },
+    specialtyId: {
+      type: String,
+      default: null,
+    },
+    catalogVersion: {
+      type: String,
+      default: null,
+    },
     hasGuideShown: {
       type: Boolean,
       default: false,
