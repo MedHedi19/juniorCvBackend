@@ -74,9 +74,21 @@ function decodeReport(buffer) {
 }
 
 async function getStorageClient() {
-  if (!process.env.GOOGLE_APPLICATION_CREDENTIALS || !REPORT_BUCKET || !REPORT_PREFIX) return null;
+  const inlineCredentials = process.env.GOOGLE_SERVICE_ACCOUNT_JSON;
+  if (!inlineCredentials || !REPORT_BUCKET || !REPORT_PREFIX) return null;
+
+  let credentials;
+  try {
+    credentials = JSON.parse(inlineCredentials);
+    if (credentials.private_key) {
+      credentials.private_key = credentials.private_key.replace(/\\n/g, '\n');
+    }
+  } catch (error) {
+    throw new Error(`GOOGLE_SERVICE_ACCOUNT_JSON is not valid JSON: ${error.message}`);
+  }
 
   const auth = new GoogleAuth({
+    credentials,
     scopes: ['https://www.googleapis.com/auth/devstorage.read_only'],
   });
   return auth.getClient();
