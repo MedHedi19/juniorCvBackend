@@ -1,7 +1,9 @@
 const { GoogleAuth } = require('google-auth-library');
 
 const REPORT_BUCKET = process.env.GOOGLE_PLAY_BUCKET;
-const REPORT_PREFIX = process.env.GOOGLE_PLAY_REPORT_PREFIX;
+const INSTALLS_PREFIX = process.env.GOOGLE_PLAY_REPORT_PREFIX || 'stats/installs/';
+const STORE_PERF_PREFIX =
+  process.env.GOOGLE_PLAY_STORE_PERF_PREFIX || 'stats/store_performance/';
 
 function parseCsvLine(line) {
   const values = [];
@@ -49,7 +51,7 @@ function parseCsv(text) {
 
 function numberFromRow(row, names) {
   const key = Object.keys(row).find((candidate) =>
-    names.some((name) => candidate === name || candidate.includes(name)),
+    names.some((name) => candidate === name || candidate.includes(name))
   );
 
   if (!key) return 0;
@@ -57,16 +59,15 @@ function numberFromRow(row, names) {
   return Number.isFinite(value) ? value : 0;
 }
 
-function monthFromRow(row, fallback) {
+function dateFromRow(row) {
   const dateKey = Object.keys(row).find((key) => key === 'date' || key.includes('date'));
-  const dateValue = dateKey ? row[dateKey] : fallback;
-  const parsed = new Date(dateValue);
-  if (Number.isNaN(parsed.getTime())) return fallback;
-  return parsed.toISOString().slice(0, 7);
+  if (!dateKey || !row[dateKey]) return null;
+  const parsed = new Date(row[dateKey]);
+  if (Number.isNaN(parsed.getTime())) return null;
+  return parsed.toISOString().slice(0, 10);
 }
 
 function decodeReport(buffer) {
-  // Google Play reports may be UTF-16LE and can include a BOM.
   if (buffer.length > 1 && buffer[0] === 0xff && buffer[1] === 0xfe) {
     return buffer.toString('utf16le');
   }
@@ -75,7 +76,7 @@ function decodeReport(buffer) {
 
 async function getStorageClient() {
   const inlineCredentials = process.env.GOOGLE_SERVICE_ACCOUNT_JSON;
-  if (!inlineCredentials || !REPORT_BUCKET || !REPORT_PREFIX) return null;
+  if (!inlineCredentials || !REPORT_BUCKET) return null;
 
   let credentials;
   try {
@@ -94,18 +95,11 @@ async function getStorageClient() {
   return auth.getClient();
 }
 
-async function fetchPlayInstallStats() {
-  const client = await getStorageClient();
-  if (!client) {
-    return { configured: false, monthly: [], lastImportedAt: null };
-  }
-
-  const tokenResponse = await client.getAccessToken();
-  const accessToken = typeof tokenResponse === 'string' ? tokenResponse : tokenResponse.token;
-  if (!accessToken) throw new Error('Google Play service account did not return an access token');
-
-  const listUrl = new URL(`https://storage.googleapis.com/storage/v1/b/${encodeURIComponent(REPORT_BUCKET)}/o`);
-  listUrl.searchParams.set('prefix', REPORT_PREFIX);
+async function listCsvObjects(accessToken, prefix) {
+  const listUrl = new URL(
+    `https://storage.googleapis.com/storage/v1/b/${encodeURIComponent(REPORT_BUCKET)}/o`
+  );
+  listUrl.searchParams.set('prefix', prefix);
   listUrl.searchParams.set('maxResults', '1000');
 
   const listResponse = await fetch(listUrl, {
@@ -116,33 +110,164 @@ async function fetchPlayInstallStats() {
   }
 
   const list = await listResponse.json();
-  const objects = (list.items || []).filter((item) => /\.csv$/i.test(item.name));
-  const monthly = new Map();
+  const csvs = (list.items || []).filter((item) => /\.csv$/i.test(item.name));
+  // Prefer _overview.csv to avoid double-counting dimension breakdowns (country/device/os)
+  const overviews = csvs.filter((item) => /overview\.csv$/i.test(item.name));
+  return overviews.length > 0 ? overviews : csvs;
+}
 
-  for (const object of objects) {
-    const reportResponse = await fetch(
-      `https://storage.googleapis.com/storage/v1/b/${encodeURIComponent(REPORT_BUCKET)}/o/${encodeURIComponent(object.name)}?alt=media`,
-      { headers: { Authorization: `Bearer ${accessToken}` } },
-    );
-    if (!reportResponse.ok) continue;
+async function fetchCsvRows(accessToken, objectName) {
+  const reportResponse = await fetch(
+    `https://storage.googleapis.com/storage/v1/b/${encodeURIComponent(REPORT_BUCKET)}/o/${encodeURIComponent(objectName)}?alt=media`,
+    { headers: { Authorization: `Bearer ${accessToken}` } }
+  );
+  if (!reportResponse.ok) return [];
+  return parseCsv(decodeReport(Buffer.from(await reportResponse.arrayBuffer())));
+}
 
-    const rows = parseCsv(decodeReport(Buffer.from(await reportResponse.arrayBuffer())));
-    const fallbackMonth = object.name.match(/(20\d{2})(\d{2})/)?.slice(1).join('-') || 'unknown';
+function pctChange(current, previous) {
+  if (!previous) return current > 0 ? 100 : null;
+  return Math.round(((current - previous) / previous) * 100);
+}
 
+function summarizePlay28Days(dailyEntries) {
+  const sorted = [...dailyEntries].sort((a, b) => a.date.localeCompare(b.date));
+  const recent28 = sorted.slice(-28);
+  const prev28 = sorted.slice(-56, -28);
+
+  const sum = (arr, field) => arr.reduce((acc, item) => acc + (item[field] || 0), 0);
+  const latestActive = recent28.at(-1)?.activeDevices || 0;
+  const prevActive = prev28.at(-1)?.activeDevices || 0;
+
+  const impressions = sum(recent28, 'impressions');
+  const prevImpressions = sum(prev28, 'impressions');
+  const acquisitions = sum(recent28, 'acquisitions');
+  const prevAcquisitions = sum(prev28, 'acquisitions');
+  const installs = sum(recent28, 'installs');
+  const prevInstalls = sum(prev28, 'installs');
+  const updates = sum(recent28, 'updates');
+  const prevUpdates = sum(prev28, 'updates');
+
+  return {
+    impressions,
+    impressionsChangePct: pctChange(impressions, prevImpressions),
+    acquisitions: acquisitions || installs,
+    acquisitionsChangePct: pctChange(acquisitions || installs, prevAcquisitions || prevInstalls),
+    installs,
+    installsChangePct: pctChange(installs, prevInstalls),
+    activeDevices: latestActive,
+    activeDevicesChangePct: pctChange(latestActive, prevActive),
+    updates,
+    updatesChangePct: pctChange(updates, prevUpdates),
+    conversionRate:
+      impressions > 0 ? Number((((acquisitions || installs) / impressions) * 100).toFixed(1)) : 0,
+    daily: recent28,
+  };
+}
+
+async function fetchPlayInstallStats() {
+  const client = await getStorageClient();
+  if (!client) {
+    return { configured: false, monthly: [], summary28d: null, lastImportedAt: null };
+  }
+
+  const tokenResponse = await client.getAccessToken();
+  const accessToken = typeof tokenResponse === 'string' ? tokenResponse : tokenResponse.token;
+  if (!accessToken) throw new Error('Google Play service account did not return an access token');
+
+  const [installObjects, storeObjects] = await Promise.all([
+    listCsvObjects(accessToken, INSTALLS_PREFIX),
+    listCsvObjects(accessToken, STORE_PERF_PREFIX).catch(() => []),
+  ]);
+
+  const dailyMap = new Map();
+  const ensureDay = (date) => {
+    const existing = dailyMap.get(date) || {
+      date,
+      installs: 0,
+      uninstalls: 0,
+      updates: 0,
+      activeDevices: 0,
+      impressions: 0,
+      acquisitions: 0,
+    };
+    dailyMap.set(date, existing);
+    return existing;
+  };
+
+  for (const object of installObjects) {
+    const rows = await fetchCsvRows(accessToken, object.name);
     for (const row of rows) {
-      const month = monthFromRow(row, fallbackMonth);
-      const current = monthly.get(month) || { month, installs: 0, uninstalls: 0 };
-      current.installs += numberFromRow(row, ['daily device installs', 'daily user installs', 'new installs']);
-      current.uninstalls += numberFromRow(row, ['daily device uninstalls', 'daily user uninstalls', 'uninstalls']);
-      monthly.set(month, current);
+      const date = dateFromRow(row);
+      if (!date) continue;
+      const entry = ensureDay(date);
+      entry.installs += numberFromRow(row, [
+        'daily device installs',
+        'daily user installs',
+        'install events',
+        'new installs',
+      ]);
+      entry.uninstalls += numberFromRow(row, [
+        'daily device uninstalls',
+        'daily user uninstalls',
+        'uninstall events',
+        'uninstalls',
+      ]);
+      entry.updates += numberFromRow(row, [
+        'daily device upgrades',
+        'update events',
+        'updates',
+      ]);
+      const active = numberFromRow(row, ['active device installs', 'active devices']);
+      if (active > entry.activeDevices) entry.activeDevices = active;
     }
+  }
+
+  for (const object of storeObjects) {
+    const rows = await fetchCsvRows(accessToken, object.name);
+    for (const row of rows) {
+      const date = dateFromRow(row);
+      if (!date) continue;
+      const entry = ensureDay(date);
+      entry.impressions += numberFromRow(row, [
+        'store listing visitors',
+        'impressions',
+        'device impressions',
+      ]);
+      entry.acquisitions += numberFromRow(row, [
+        'store listing acquisitions',
+        'acquisitions',
+      ]);
+    }
+  }
+
+  const monthlyMap = new Map();
+  for (const day of dailyMap.values()) {
+    const month = day.date.slice(0, 7);
+    const current = monthlyMap.get(month) || {
+      month,
+      installs: 0,
+      uninstalls: 0,
+      updates: 0,
+      activeDevices: 0,
+      impressions: 0,
+      acquisitions: 0,
+    };
+    current.installs += day.installs;
+    current.uninstalls += day.uninstalls;
+    current.updates += day.updates;
+    current.impressions += day.impressions;
+    current.acquisitions += day.acquisitions;
+    if (day.activeDevices > current.activeDevices) current.activeDevices = day.activeDevices;
+    monthlyMap.set(month, current);
   }
 
   return {
     configured: true,
-    monthly: [...monthly.values()].filter((item) => item.month !== 'unknown').sort((a, b) => a.month.localeCompare(b.month)),
+    monthly: [...monthlyMap.values()].sort((a, b) => a.month.localeCompare(b.month)),
+    summary28d: summarizePlay28Days(dailyMap.values()),
     lastImportedAt: new Date().toISOString(),
   };
 }
 
-module.exports = { fetchPlayInstallStats };
+module.exports = { fetchPlayInstallStats, summarizePlay28Days };
