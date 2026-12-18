@@ -10,6 +10,9 @@ const {
   getUserChallenges,
   getUserQuizProgress,
 } = require('../controllers/partnerController');
+const { getAnalytics } = require('../controllers/analyticsController');
+
+router.get('/analytics', getAnalytics);
 
 /**
  * @route   GET /partner/users
