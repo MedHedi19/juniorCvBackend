@@ -1,118 +1,278 @@
 const User = require('../models/user');
 const PersonalityTest = require('../models/personalityTest');
 const UpskillingProgress = require('../models/upskillingProgress');
-const VarkTest = require('../models/varkTest');
 const UserProgress = require('../models/userProgress');
 
 /**
  * GET /partner/users
- * Returns a lightweight list of all users for the partner dashboard.
+ * Returns a paginated, filtered list of users for the partner dashboard.
+ *
+ * Pagination and filtering are intentionally performed in MongoDB. The old
+ * implementation loaded every user and every progress document into Node.js,
+ * which becomes increasingly expensive as the platform grows.
  */
 const getUsers = async (req, res) => {
   try {
-    const users = await User.find()
-      .select(
-        'firstName lastName email phone profilePhoto createdAt certificateSentCount certificatePaid empoweringPaid domaine speciality domainCode specialtyId catalogVersion'
-      )
-      .sort({ createdAt: -1 })
-      .lean();
+    const toPositiveInt = (value, fallback) => {
+      const parsed = Number.parseInt(value, 10);
+      return Number.isFinite(parsed) && parsed > 0 ? parsed : fallback;
+    };
 
-    // For each user, also grab personality + challenge progress summary
-    const userIds = users.map((u) => u._id);
+    const page = toPositiveInt(req.query?.page, 1);
+    const limit = Math.min(toPositiveInt(req.query?.limit, 25), 100);
+    const search = String(req.query?.search || '').trim();
+    const name = String(req.query?.name || '').trim();
+    const email = String(req.query?.email || '').trim();
+    const normalizeDisc = (value) => ({
+      R: 'R', RED: 'R', ROUGE: 'R',
+      J: 'J', Y: 'J', YELLOW: 'J', JAUNE: 'J',
+      V: 'V', G: 'V', GREEN: 'V', VERT: 'V',
+      B: 'B', BLUE: 'B', BLEU: 'B',
+    })[String(value || '').trim().toUpperCase()] || String(value || '').trim().toUpperCase();
+    const discResult = normalizeDisc(req.query?.discResult);
+    const discColor = normalizeDisc(req.query?.discColor);
 
-    const [personalityTests, upskillingProgresses, varkTests, userProgresses] = await Promise.all([
-      PersonalityTest.find({ userId: { $in: userIds } })
-        .select('userId dominantColor completed')
-        .lean(),
-      UpskillingProgress.find({ userId: { $in: userIds } })
-        .select('userId challenges personalityColor')
-        .lean(),
-      VarkTest.find({ userId: { $in: userIds } })
-        .select('userId dominantStyle completed styleCounts')
-        .lean(),
-      UserProgress.find({ userId: { $in: userIds } })
-        .select('userId quizProgress currentQuizIndex')
-        .lean(),
-    ]);
+    const range = (value, fallback) => {
+      if (value === undefined || value === '') return fallback;
+      const parsed = Number(value);
+      return Number.isFinite(parsed) ? Math.max(0, Math.min(100, parsed)) : fallback;
+    };
 
-    const personalityMap = {};
-    personalityTests.forEach((p) => {
-      personalityMap[p.userId.toString()] = p;
-    });
+    const minProgression = range(req.query?.minProgression, null);
+    const maxProgression = range(req.query?.maxProgression, null);
+    const minCoachingProgression = range(req.query?.minCoachingProgression, null);
+    const maxCoachingProgression = range(req.query?.maxCoachingProgression, null);
+    const minEmpoweringProgression = range(req.query?.minEmpoweringProgression, null);
+    const maxEmpoweringProgression = range(req.query?.maxEmpoweringProgression, null);
 
-    const upskillingMap = {};
-    upskillingProgresses.forEach((u) => {
-      upskillingMap[u.userId.toString()] = u;
-    });
+    const escapeRegex = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const regex = (value) => new RegExp(escapeRegex(value), 'i');
+    const userMatch = {};
 
-    const varkMap = {};
-    varkTests.forEach((v) => {
-      varkMap[v.userId.toString()] = v;
-    });
+    if (search) {
+      const searchRegex = regex(search);
+      userMatch.$or = [
+        { firstName: searchRegex },
+        { lastName: searchRegex },
+        { email: searchRegex },
+        { $expr: { $regexMatch: { input: { $concat: ['$firstName', ' ', '$lastName'] }, regex: escapeRegex(search), options: 'i' } } },
+      ];
+    }
+    if (name) {
+      userMatch.$and = [...(userMatch.$and || []), { $or: [{ firstName: regex(name) }, { lastName: regex(name) }] }];
+    }
+    if (email) userMatch.email = regex(email);
 
-    const userProgressMap = {};
-    userProgresses.forEach((up) => {
-      userProgressMap[up.userId.toString()] = up;
-    });
-
-    const result = users.map((user) => {
-      const uid = user._id.toString();
-      const personality = personalityMap[uid];
-      const upskilling = upskillingMap[uid];
-      const vark = varkMap[uid];
-      const userProgress = userProgressMap[uid];
-
-      const completedChallenges = upskilling
-        ? upskilling.challenges.filter((c) => c.completed).length
-        : 0;
-
-      const quizProgress = userProgress?.quizProgress || [];
-      const completedQuizzes = quizProgress.filter((q) => q.completed).length;
-      const totalQuizzes = quizProgress.length;
-
-      return {
-        id: uid,
-        firstName: user.firstName,
-        lastName: user.lastName,
-        email: user.email,
-        phone: user.phone || null,
-        profilePhoto: user.profilePhoto || null,
-        joinDate: user.createdAt,
-        certificates: user.certificateSentCount || 0,
-        certificatePaid: user.certificatePaid === true,
-        empoweringPaid: user.empoweringPaid === true,
-        domaine: user.domaine,
-        speciality: user.speciality,
-        domainCode: user.domainCode || null,
-        specialtyId: user.specialtyId || null,
-        catalogVersion: user.catalogVersion || null,
-        personality: personality
-          ? {
-              dominantColor: personality.dominantColor,
-              completed: personality.completed,
-            }
-          : null,
-        challenges: {
-          completed: completedChallenges,
-          total: 21,
-          personalityColor: upskilling ? upskilling.personalityColor : null,
-          initialized: !!upskilling,
+    const pipeline = [
+      { $match: userMatch },
+      {
+        $lookup: {
+          from: 'personalitytests',
+          localField: '_id',
+          foreignField: 'userId',
+          as: 'personalityDocs',
         },
-        vark: vark
-          ? {
-              dominantStyle: vark.dominantStyle,
-              completed: vark.completed,
-              styleCounts: vark.styleCounts,
-            }
-          : null,
-        quiz7p: {
-          completed: completedQuizzes,
-          total: totalQuizzes,
+      },
+      {
+        $lookup: {
+          from: 'upskillingprogresses',
+          localField: '_id',
+          foreignField: 'userId',
+          as: 'empoweringDocs',
         },
-      };
+      },
+      {
+        $lookup: {
+          from: 'userprogresses',
+          localField: '_id',
+          foreignField: 'userId',
+          as: 'coachingDocs',
+        },
+      },
+      {
+        $lookup: {
+          from: 'varktests',
+          localField: '_id',
+          foreignField: 'userId',
+          as: 'varkDocs',
+        },
+      },
+      {
+        $set: {
+          personality: { $arrayElemAt: ['$personalityDocs', 0] },
+          empowering: { $arrayElemAt: ['$empoweringDocs', 0] },
+          coaching: { $arrayElemAt: ['$coachingDocs', 0] },
+          vark: { $arrayElemAt: ['$varkDocs', 0] },
+        },
+      },
+      {
+        $set: {
+          discCompleted: { $eq: ['$personality.completed', true] },
+          discResultValue: {
+            $switch: {
+              branches: [
+                { case: { $eq: ['$personality.dominantColor', 'G'] }, then: 'V' },
+                { case: { $eq: ['$personality.dominantColor', 'Y'] }, then: 'J' },
+              ],
+              default: { $ifNull: ['$personality.dominantColor', null] },
+            },
+          },
+          coachingEntries: { $ifNull: ['$coaching.quizProgress', []] },
+          empoweringEntries: { $ifNull: ['$empowering.challenges', []] },
+        },
+      },
+      {
+        $set: {
+          coachingCompleted: {
+            $size: { $filter: { input: '$coachingEntries', as: 'item', cond: { $eq: ['$$item.completed', true] } } },
+          },
+          empoweringCompleted: {
+            $size: { $filter: { input: '$empoweringEntries', as: 'item', cond: { $eq: ['$$item.completed', true] } } },
+          },
+        },
+      },
+      {
+        $set: {
+          discProgression: { $cond: ['$discCompleted', 100, 0] },
+          coachingProgression: { $round: [{ $multiply: [{ $divide: ['$coachingCompleted', 7] }, 100] }, 0] },
+          empoweringProgression: { $round: [{ $multiply: [{ $divide: ['$empoweringCompleted', 21] }, 100] }, 0] },
+          varkProgression: { $cond: [{ $eq: ['$vark.completed', true] }, 100, 0] },
+        },
+      },
+      {
+        $set: {
+          overallProgression: {
+            $round: [
+              { $divide: [{ $add: ['$discProgression', '$coachingProgression', '$empoweringProgression', '$varkProgression'] }, 4] },
+              0,
+            ],
+          },
+        },
+      },
+    ];
+
+    const computedMatch = {};
+    if (discResult) computedMatch.discResultValue = discResult;
+    if (discColor) computedMatch.discResultValue = discColor;
+    if (minProgression !== null || maxProgression !== null) {
+      computedMatch.overallProgression = {};
+      if (minProgression !== null) computedMatch.overallProgression.$gte = minProgression;
+      if (maxProgression !== null) computedMatch.overallProgression.$lte = maxProgression;
+    }
+    if (minCoachingProgression !== null || maxCoachingProgression !== null) {
+      computedMatch.coachingProgression = {};
+      if (minCoachingProgression !== null) computedMatch.coachingProgression.$gte = minCoachingProgression;
+      if (maxCoachingProgression !== null) computedMatch.coachingProgression.$lte = maxCoachingProgression;
+    }
+    if (minEmpoweringProgression !== null || maxEmpoweringProgression !== null) {
+      computedMatch.empoweringProgression = {};
+      if (minEmpoweringProgression !== null) computedMatch.empoweringProgression.$gte = minEmpoweringProgression;
+      if (maxEmpoweringProgression !== null) computedMatch.empoweringProgression.$lte = maxEmpoweringProgression;
+    }
+    if (Object.keys(computedMatch).length > 0) pipeline.push({ $match: computedMatch });
+
+    pipeline.push({
+      $facet: {
+        metadata: [{ $count: 'total' }],
+        users: [
+          { $sort: { createdAt: -1, _id: 1 } },
+          { $skip: (page - 1) * limit },
+          { $limit: limit },
+          {
+            $project: {
+              firstName: 1,
+              lastName: 1,
+              email: 1,
+              phone: 1,
+              profilePhoto: 1,
+              createdAt: 1,
+              certificateSentCount: 1,
+              certificatePaid: 1,
+              empoweringPaid: 1,
+              domaine: 1,
+              speciality: 1,
+              domainCode: 1,
+              specialtyId: 1,
+              catalogVersion: 1,
+              personality: 1,
+              empowering: 1,
+              vark: 1,
+              discCompleted: 1,
+              discResultValue: 1,
+              discProgression: 1,
+              coachingCompleted: 1,
+              empoweringCompleted: 1,
+              coachingProgression: 1,
+              empoweringProgression: 1,
+              varkProgression: 1,
+              overallProgression: 1,
+            },
+          },
+        ],
+      },
     });
 
-    return res.json({ users: result, total: result.length });
+    const [aggregation] = await User.aggregate(pipeline).allowDiskUse(true);
+    const total = aggregation?.metadata?.[0]?.total || 0;
+    const result = (aggregation?.users || []).map((user) => ({
+      id: user._id.toString(),
+      firstName: user.firstName,
+      lastName: user.lastName,
+      email: user.email,
+      phone: user.phone || null,
+      profilePhoto: user.profilePhoto || null,
+      joinDate: user.createdAt,
+      certificates: user.certificateSentCount || 0,
+      certificatePaid: user.certificatePaid === true,
+      empoweringPaid: user.empoweringPaid === true,
+      domaine: user.domaine,
+      speciality: user.speciality,
+      domainCode: user.domainCode || null,
+      specialtyId: user.specialtyId || null,
+      catalogVersion: user.catalogVersion || null,
+      personality: user.personality
+        ? { dominantColor: user.personality.dominantColor, completed: user.personality.completed }
+        : null,
+      challenges: {
+        completed: user.empoweringCompleted || 0,
+        total: 21,
+        personalityColor: user.empowering?.personalityColor || null,
+        initialized: !!user.empowering,
+        progression: user.empoweringProgression || 0,
+      },
+      quiz7p: {
+        completed: user.coachingCompleted || 0,
+        total: 7,
+        started: !!user.coaching,
+        progression: user.coachingProgression || 0,
+      },
+      vark: user.vark
+        ? {
+            dominantStyle: user.vark.dominantStyle,
+            completed: user.vark.completed,
+            styleCounts: user.vark.styleCounts,
+            progression: user.varkProgression || 0,
+          }
+        : null,
+      progression: {
+        disc: user.discProgression || 0,
+        coaching7p: user.coachingProgression || 0,
+        empowering21d: user.empoweringProgression || 0,
+        vark: user.varkProgression || 0,
+        overall: user.overallProgression || 0,
+      },
+    }));
+
+    return res.json({
+      users: result,
+      total,
+      page,
+      limit,
+      totalPages: total === 0 ? 0 : Math.ceil(total / limit),
+      hasNextPage: page * limit < total,
+      hasPreviousPage: page > 1,
+      filters: { search, name, email, discResult, discColor, minProgression, maxProgression },
+    });
   } catch (error) {
     console.error('Partner: Error fetching users:', error);
     return res.status(500).json({ message: 'Server error', error: error.message });

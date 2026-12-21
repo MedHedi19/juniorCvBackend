@@ -3,6 +3,7 @@ const express = require('express');
 const router = express.Router();
 const { sendWelcomeEmail } = require('../utils/emailService');
 const fs = require('fs');
+const { GoogleAuth } = require('google-auth-library');
 
 // Direct debug function that writes to a file
 function debugToFile(message) {
@@ -66,6 +67,82 @@ router.get('/env-check', (req, res) => {
   console.log('DIAGNOSTIC: env-check endpoint called');
 
   return res.status(200).json(envInfo);
+});
+
+// Route to check Google Play configuration
+router.get('/google-play-check', async (req, res) => {
+  const bucket = process.env.GOOGLE_PLAY_BUCKET;
+  const credentialsSet = !!process.env.GOOGLE_SERVICE_ACCOUNT_JSON;
+  let credentialsValid = false;
+  let tokenValid = false;
+  let clientEmail = null;
+  let error = null;
+  let bucketAccessTest = null;
+
+  if (credentialsSet) {
+    try {
+      const credentials = JSON.parse(process.env.GOOGLE_SERVICE_ACCOUNT_JSON);
+      clientEmail = credentials.client_email || null;
+      credentialsValid = !!(credentials.private_key && credentials.client_email);
+      
+      if (credentialsValid) {
+        try {
+          const auth = new GoogleAuth({
+            credentials,
+            scopes: ['https://www.googleapis.com/auth/devstorage.read_only'],
+          });
+          const client = await auth.getClient();
+          const tokenResponse = await client.getAccessToken();
+          const accessToken = typeof tokenResponse === 'string' ? tokenResponse : tokenResponse.token;
+          tokenValid = !!accessToken;
+
+          // Test actual bucket access
+          if (tokenValid && bucket) {
+            try {
+              const testUrl = new URL(
+                `https://storage.googleapis.com/storage/v1/b/${encodeURIComponent(bucket)}/o?maxResults=1`
+              );
+              const testResponse = await fetch(testUrl, {
+                headers: { Authorization: `Bearer ${accessToken}` },
+              });
+              bucketAccessTest = {
+                success: testResponse.ok,
+                status: testResponse.status,
+                statusText: testResponse.statusText,
+              };
+            } catch (testError) {
+              bucketAccessTest = {
+                success: false,
+                error: testError.message,
+              };
+            }
+          }
+        } catch (tokenError) {
+          error = `Token generation failed: ${tokenError.message}`;
+        }
+      } else {
+        error = 'Credentials missing private_key or client_email';
+      }
+    } catch (parseError) {
+      error = `Invalid JSON in GOOGLE_SERVICE_ACCOUNT_JSON: ${parseError.message}`;
+      credentialsValid = false;
+    }
+  }
+
+  const checkResult = {
+    bucket: bucket || 'not set',
+    credentialsSet,
+    credentialsValid,
+    tokenValid,
+    clientEmail,
+    bucketAccessTest,
+    error,
+  };
+
+  debugToFile(`DIAGNOSTIC: google-play-check result: ${JSON.stringify(checkResult)}`);
+  console.log('DIAGNOSTIC: google-play-check endpoint called');
+
+  return res.status(200).json(checkResult);
 });
 
 module.exports = router;

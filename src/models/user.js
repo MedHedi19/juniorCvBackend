@@ -16,7 +16,6 @@ const userSchema = new mongoose.Schema(
     phone: {
       type: String,
       required: false, // Made optional for social auth users
-      sparse: true, // Using sparse index so null/undefined values don't cause uniqueness conflicts
     },
     email: {
       type: String,
@@ -41,19 +40,15 @@ const userSchema = new mongoose.Schema(
     socialAuth: {
       googleId: {
         type: String,
-        sparse: true,
       },
       appleId: {
         type: String,
-        sparse: true,
       },
       facebookId: {
         type: String,
-        sparse: true,
       },
       linkedinId: {
         type: String,
-        sparse: true,
       },
     },
     profilePhoto: {
@@ -144,6 +139,9 @@ userSchema.index({ 'socialAuth.googleId': 1 }, { sparse: true, unique: true });
 userSchema.index({ 'socialAuth.appleId': 1 }, { sparse: true, unique: true });
 userSchema.index({ 'socialAuth.facebookId': 1 }, { sparse: true, unique: true });
 userSchema.index({ 'socialAuth.linkedinId': 1 }, { sparse: true, unique: true });
+// Dashboard list queries sort by newest users and commonly search by email/name.
+userSchema.index({ createdAt: -1, _id: 1 });
+userSchema.index({ firstName: 1, lastName: 1 });
 
 // Async middleware must not use `next` — Mongoose 9+ doesn't pass it (causes "next is not a function")
 userSchema.pre('save', async function () {

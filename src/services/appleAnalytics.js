@@ -142,6 +142,14 @@ async function getOngoingRequest(token, appId) {
   return response.data?.[0] || null;
 }
 
+async function getOnceReports(token, appId) {
+  const response = await appleRequest(
+    `/apps/${appId}/analyticsReportRequests?filter[accessType]=ONE_TIME_SNAPSHOT&limit=200`,
+    token
+  );
+  return response.data || [];
+}
+
 async function createOngoingRequest(token, appId) {
   return appleRequest('/analyticsReportRequests', token, {
     method: 'POST',
@@ -150,6 +158,24 @@ async function createOngoingRequest(token, appId) {
       data: {
         type: 'analyticsReportRequests',
         attributes: { accessType: 'ONGOING' },
+        relationships: { app: { data: { type: 'apps', id: appId } } },
+      },
+    }),
+  });
+}
+
+async function createOnceReport(token, appId, startDate, endDate) {
+  return appleRequest('/analyticsReportRequests', token, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      data: {
+        type: 'analyticsReportRequests',
+        attributes: {
+          accessType: 'ONE_TIME_SNAPSHOT',
+          startDate,
+          endDate,
+        },
         relationships: { app: { data: { type: 'apps', id: appId } } },
       },
     }),
@@ -368,22 +394,115 @@ async function fetchAppleAnalytics() {
       return { configured: true, status: 'app-not-found', monthly: [], summary28d: null, appId: null };
     }
 
-    let request = await getOngoingRequest(token, appId);
-    if (!request && process.env.APPLE_CREATE_ANALYTICS_REQUEST === 'true') {
-      request = (await createOngoingRequest(token, appId)).data;
-    }
-    if (!request) {
-      return {
-        configured: true,
-        status: 'report-request-required',
-        monthly: [],
-        summary28d: null,
-        appId,
-      };
+    // Fetch ongoing request for recent data
+    let ongoingRequest = await getOngoingRequest(token, appId);
+    if (!ongoingRequest && process.env.APPLE_CREATE_ANALYTICS_REQUEST === 'true') {
+      ongoingRequest = (await createOngoingRequest(token, appId)).data;
     }
 
-    const report = await downloadReports(token, request.id);
-    return { configured: true, ...report, appId, requestId: request.id };
+    // Fetch existing ONCE reports for historical data
+    const onceReports = await getOnceReports(token, appId);
+
+    // Check if we need to create historical reports
+    const now = new Date();
+    const appLaunchDate = new Date(process.env.APPLE_LAUNCH_DATE || '2024-03-01');
+    const monthsToCover = Math.floor((now - appLaunchDate) / (30 * 24 * 60 * 60 * 1000));
+    
+    let dailyMap = new Map();
+    let monthlyMap = new Map();
+    let reportsProcessed = 0;
+
+    // Process ONGOING report for recent data
+    if (ongoingRequest) {
+      try {
+        const ongoingData = await downloadReports(token, ongoingRequest.id);
+        if (ongoingData.status === 'connected' && ongoingData.summary28d) {
+          for (const day of ongoingData.summary28d.daily) {
+            dailyMap.set(day.date, day);
+          }
+        }
+        if (ongoingData.status === 'connected') {
+          for (const month of ongoingData.monthly) {
+            monthlyMap.set(month.month, month);
+          }
+        }
+        reportsProcessed += 1;
+      } catch (err) {
+        console.warn('Failed to process ongoing report:', err.message);
+      }
+    }
+
+    // Process ONCE reports for historical data
+    for (const onceReport of onceReports) {
+      try {
+        const onceData = await downloadReports(token, onceReport.id);
+        if (onceData.status === 'connected' && onceData.summary28d) {
+          for (const day of onceData.summary28d.daily) {
+            if (!dailyMap.has(day.date)) {
+              dailyMap.set(day.date, day);
+            }
+          }
+        }
+        if (onceData.status === 'connected') {
+          for (const month of onceData.monthly) {
+            if (!monthlyMap.has(month.month)) {
+              monthlyMap.set(month.month, month);
+            }
+          }
+        }
+        reportsProcessed += 1;
+      } catch (err) {
+        console.warn('Failed to process ONCE report:', err.message);
+      }
+    }
+
+    // If no historical reports exist and auto-create is enabled, create them
+    if (onceReports.length === 0 && process.env.APPLE_AUTO_CREATE_HISTORICAL === 'true') {
+      const createdReports = [];
+      for (let i = 0; i < Math.min(monthsToCover, 12); i++) {
+        const monthStart = new Date(now.getFullYear(), now.getMonth() - i - 1, 1);
+        const monthEnd = new Date(now.getFullYear(), now.getMonth() - i, 0);
+        const startDate = monthStart.toISOString().slice(0, 10);
+        const endDate = monthEnd.toISOString().slice(0, 10);
+        
+        try {
+          const created = await createOnceReport(token, appId, startDate, endDate);
+          createdReports.push(created.data);
+        } catch (err) {
+          console.warn(`Failed to create report for ${startDate} - ${endDate}:`, err.message);
+        }
+      }
+      
+      if (createdReports.length > 0) {
+        return {
+          configured: true,
+          status: 'historical-reports-created',
+          monthly: [],
+          summary28d: null,
+          appId,
+          requestId: ongoingRequest?.id,
+          createdReportsCount: createdReports.length,
+          message: `Created ${createdReports.length} historical reports. Please wait 24-48 hours for data to populate.`,
+        };
+      }
+    }
+
+    // Build summary from combined data
+    const allDaily = [...dailyMap.values()].sort((a, b) => a.date.localeCompare(b.date));
+    const allMonthly = [...monthlyMap.values()].sort((a, b) => a.month.localeCompare(b.month));
+
+    const summary28d = allDaily.length > 0 ? summarizeApple28Days(dailyMap) : null;
+
+    return {
+      configured: true,
+      status: allDaily.length > 0 || allMonthly.length > 0 ? 'connected' : 'no-data',
+      monthly: allMonthly,
+      summary28d,
+      appId,
+      requestId: ongoingRequest?.id,
+      onceReportsCount: onceReports.length,
+      ongoingReportExists: !!ongoingRequest,
+    };
   } catch (error) {
     return {
       configured: true,

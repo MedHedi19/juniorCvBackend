@@ -1,4 +1,5 @@
 const mockUserFind = jest.fn();
+const mockUserAggregate = jest.fn();
 const mockUserFindById = jest.fn();
 const mockPersonalityFind = jest.fn();
 const mockPersonalityFindOne = jest.fn();
@@ -8,6 +9,7 @@ const mockUserProgressFind = jest.fn();
 
 jest.mock('../../../src/models/user', () => ({
   find: (...args) => mockUserFind(...args),
+  aggregate: (...args) => mockUserAggregate(...args),
   findById: (...args) => mockUserFindById(...args),
 }));
 
@@ -56,8 +58,11 @@ beforeEach(() => {
 
 describe('partnerController domain & catalogVersion exposure', () => {
   test('getUsers includes domainCode, specialtyId, and catalogVersion for both 2030 and legacy users', async () => {
-    mockUserFind.mockReturnValue(
-      chainableLean([
+    mockUserAggregate.mockReturnValue({
+      allowDiskUse: jest.fn().mockResolvedValue([
+        {
+          metadata: [{ total: 2 }],
+          users: [
         {
           _id: 'u-2030',
           firstName: 'Amina',
@@ -69,6 +74,11 @@ describe('partnerController domain & catalogVersion exposure', () => {
           domainCode: 'F15',
           specialtyId: 'F15-S001',
           catalogVersion: '2030',
+          discProgression: 100,
+          coachingProgression: 0,
+          empoweringProgression: 0,
+          varkProgression: 0,
+          overallProgression: 25,
         },
         {
           _id: 'u-legacy',
@@ -78,13 +88,16 @@ describe('partnerController domain & catalogVersion exposure', () => {
           createdAt: new Date('2026-06-01'),
           domaine: 1,
           speciality: 2,
+          discProgression: 0,
+          coachingProgression: 0,
+          empoweringProgression: 0,
+          varkProgression: 0,
+          overallProgression: 0,
         },
-      ])
-    );
-    mockPersonalityFind.mockReturnValue(chainableLean([]));
-    mockUpskillingFind.mockReturnValue(chainableLean([]));
-    mockVarkFind.mockReturnValue(chainableLean([]));
-    mockUserProgressFind.mockReturnValue(chainableLean([]));
+          ],
+        },
+      ]),
+    });
 
     const res = createResponse();
     await getUsers({}, res);

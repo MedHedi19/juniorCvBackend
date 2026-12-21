@@ -20,6 +20,7 @@ const varkRoutes = require('./routes/varkRoutes');
 const accountDeletionRoutes = require('./routes/accountDeletion');
 const guideRoutes = require('./routes/guide');
 const partnerRoutes = require('./routes/partnerRoutes');
+const diagnosticRoutes = require('./routes/diagnostic');
 
 // Initialize Passport
 require('./config/passport')(app);
@@ -138,6 +139,7 @@ app.use('/challenges', challengeRoutes);
 app.use('/vark', varkRoutes);
 app.use('/guide', guideRoutes);
 app.use('/partner', partnerRoutes);
+app.use('/diagnostic', diagnosticRoutes);
 
 // Public Account Deletion Routes (Google Play Compliance)
 // URL to declare: https://yourdomain.com/account-deletion

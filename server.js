@@ -10,7 +10,7 @@ dbConfig();
 // Start the server (for local development)
 // Only start server if this file is run directly (not imported)
 if (require.main === module) {
-    app.listen(PORT, '0.0.0.0', () => {
+    app.listen(PORT, process.env.HOST || '127.0.0.1', () => {
         console.log(`Server is running on port ${PORT}`);
     });
 }   
