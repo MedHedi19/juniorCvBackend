@@ -18,9 +18,10 @@ async function main() {
   await mongoose.connect(mongo.getUri());
 
   try {
-    const [amina, youssef] = await User.create([
+    const [amina, youssef, noTest] = await User.create([
       { firstName: 'Amina', lastName: 'Blue', email: 'amina@example.com' },
       { firstName: 'Youssef', lastName: 'Red', email: 'youssef@example.com' },
+      { firstName: 'No', lastName: 'Test', email: 'notest@example.com' },
     ]);
 
     await PersonalityTest.create([
@@ -61,9 +62,16 @@ async function main() {
 
     const secondPage = await request(app).get('/partner/users?page=2&limit=1').expect(200);
 
-    assert.equal(secondPage.body.total, 2);
+    assert.equal(secondPage.body.total, 3);
     assert.equal(secondPage.body.users.length, 1);
     assert.equal(secondPage.body.hasPreviousPage, true);
+
+    const unfinished = await request(app)
+      .get('/partner/users?discStatus=not_completed')
+      .expect(200);
+
+    assert.equal(unfinished.body.total, 1);
+    assert.equal(unfinished.body.users[0].email, 'notest@example.com');
 
     console.log('partner users E2E: PASS');
   } finally {

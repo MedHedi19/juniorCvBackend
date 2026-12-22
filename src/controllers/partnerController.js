@@ -31,6 +31,7 @@ const getUsers = async (req, res) => {
     })[String(value || '').trim().toUpperCase()] || String(value || '').trim().toUpperCase();
     const discResult = normalizeDisc(req.query?.discResult);
     const discColor = normalizeDisc(req.query?.discColor);
+    const discStatus = String(req.query?.discStatus || '').trim().toLowerCase();
 
     const range = (value, fallback) => {
       if (value === undefined || value === '') return fallback;
@@ -107,7 +108,9 @@ const getUsers = async (req, res) => {
       },
       {
         $set: {
-          discCompleted: { $eq: ['$personality.completed', true] },
+          discCompleted: {
+            $eq: [{ $ifNull: ['$personality.completed', false] }, true],
+          },
           discResultValue: {
             $switch: {
               branches: [
@@ -154,6 +157,9 @@ const getUsers = async (req, res) => {
     const computedMatch = {};
     if (discResult) computedMatch.discResultValue = discResult;
     if (discColor) computedMatch.discResultValue = discColor;
+    if (discStatus === 'completed' || discStatus === 'not_completed') {
+      computedMatch.discCompleted = discStatus === 'completed';
+    }
     if (minProgression !== null || maxProgression !== null) {
       computedMatch.overallProgression = {};
       if (minProgression !== null) computedMatch.overallProgression.$gte = minProgression;
@@ -197,6 +203,7 @@ const getUsers = async (req, res) => {
               personality: 1,
               empowering: 1,
               vark: 1,
+              payment: 1,
               discCompleted: 1,
               discResultValue: 1,
               discProgression: 1,
@@ -254,6 +261,9 @@ const getUsers = async (req, res) => {
             progression: user.varkProgression || 0,
           }
         : null,
+      subscriptionType: user.payment?.subscriptionType || 'free',
+      subscriptionStatus: user.payment?.subscriptionStatus || 'active',
+      totalSpent: user.payment?.totalSpent || 0,
       progression: {
         disc: user.discProgression || 0,
         coaching7p: user.coachingProgression || 0,
@@ -271,7 +281,16 @@ const getUsers = async (req, res) => {
       totalPages: total === 0 ? 0 : Math.ceil(total / limit),
       hasNextPage: page * limit < total,
       hasPreviousPage: page > 1,
-      filters: { search, name, email, discResult, discColor, minProgression, maxProgression },
+      filters: {
+        search,
+        name,
+        email,
+        discResult,
+        discColor,
+        discStatus,
+        minProgression,
+        maxProgression,
+      },
     });
   } catch (error) {
     console.error('Partner: Error fetching users:', error);
