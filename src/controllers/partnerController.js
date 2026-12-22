@@ -176,7 +176,7 @@ const getEmpoweringUsers = async (req, res) => {
             { $sort: { createdAt: -1, _id: 1 } },
             { $skip: (page - 1) * limit },
             { $limit: limit },
-            { $project: { firstName: 1, lastName: 1, email: 1, profilePhoto: 1, createdAt: 1, certificateSentCount: 1, payment: 1, completedChallenges: 1, totalChallenges: 1 } },
+            { $project: { firstName: 1, lastName: 1, email: 1, profilePhoto: 1, createdAt: 1, certificateSentCount: 1, empoweringPaid: 1, payment: 1, completedChallenges: 1, totalChallenges: 1 } },
           ],
           filteredTotal: [...computedStages, ...scopeStages, { $count: 'total' }],
         },
@@ -188,7 +188,7 @@ const getEmpoweringUsers = async (req, res) => {
     const users = (aggregation?.users || []).map((user) => ({
       _id: user._id.toString(), firstName: user.firstName, lastName: user.lastName, email: user.email,
       profilePhoto: user.profilePhoto || null, createdAt: user.createdAt,
-      certificateSentCount: user.certificateSentCount || 0, payment: user.payment || null,
+      certificateSentCount: user.certificateSentCount || 0, empoweringPaid: user.empoweringPaid === true, payment: user.payment || null,
       completedChallenges: user.completedChallenges || 0, totalChallenges: user.totalChallenges || 21,
     }));
 
