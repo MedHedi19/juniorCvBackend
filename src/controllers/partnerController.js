@@ -128,6 +128,9 @@ const getEmpoweringUsers = async (req, res) => {
     };
     const completedMin = numericQuery(req.query?.completedMin);
     const completedMax = numericQuery(req.query?.completedMax);
+    const paymentFilter = (value) => ['paid', 'unpaid'].includes(String(value)) ? String(value) : '';
+    const certificatePaidFilter = paymentFilter(req.query?.certificatePaid);
+    const empoweringPaidFilter = paymentFilter(req.query?.empoweringPaid);
     const escapedSearch = search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const userMatch = search ? {
       $or: [
@@ -155,6 +158,8 @@ const getEmpoweringUsers = async (req, res) => {
     const computedMatch = {};
     if (completedMin !== null) computedMatch.completedChallenges = { ...(computedMatch.completedChallenges || {}), $gte: completedMin };
     if (completedMax !== null) computedMatch.completedChallenges = { ...(computedMatch.completedChallenges || {}), $lte: completedMax };
+    if (certificatePaidFilter) computedMatch.certificatePaid = certificatePaidFilter === 'paid';
+    if (empoweringPaidFilter) computedMatch.empoweringPaid = empoweringPaidFilter === 'paid';
     const computedStages = Object.keys(computedMatch).length ? [{ $match: computedMatch }] : [];
     const scopeStages = scope === 'certified'
       ? [{ $match: { completedChallenges: { $gte: 21 } } }]
@@ -168,9 +173,9 @@ const getEmpoweringUsers = async (req, res) => {
         $facet: {
           summary: [
             ...computedStages,
-            { $group: { _id: null, total: { $sum: 1 }, certified: { $sum: { $cond: [{ $gte: ['$completedChallenges', 21] }, 1, 0] } } } },
+            { $group: { _id: null, total: { $sum: 1 }, certified: { $sum: { $cond: [{ $gte: ['$completedChallenges', 21] }, 1, 0] } }, certificatePaidCount: { $sum: { $cond: ['$certificatePaid', 1, 0] } }, empoweringPaidCount: { $sum: { $cond: ['$empoweringPaid', 1, 0] } } } },
             { $set: { inProgress: { $subtract: ['$total', '$certified'] } } },
-            { $project: { _id: 0, total: 1, certified: 1, inProgress: 1 } },
+            { $project: { _id: 0, total: 1, certified: 1, inProgress: 1, certificatePaidCount: 1, empoweringPaidCount: 1 } },
           ],
           users: [
             ...computedStages,
@@ -185,7 +190,7 @@ const getEmpoweringUsers = async (req, res) => {
       },
     ]).allowDiskUse(true);
 
-    const summary = aggregation?.summary?.[0] || { total: 0, certified: 0, inProgress: 0 };
+    const summary = aggregation?.summary?.[0] || { total: 0, certified: 0, inProgress: 0, certificatePaidCount: 0, empoweringPaidCount: 0 };
     const total = aggregation?.filteredTotal?.[0]?.total || 0;
     const users = (aggregation?.users || []).map((user) => ({
       _id: user._id.toString(), firstName: user.firstName, lastName: user.lastName, email: user.email,
@@ -200,7 +205,7 @@ const getEmpoweringUsers = async (req, res) => {
       users,
       summary,
       pagination: { page, limit, total, totalPages: total ? Math.ceil(total / limit) : 0, hasNextPage: page * limit < total, hasPreviousPage: page > 1 },
-      filters: { search, scope, completedMin, completedMax },
+      filters: { search, scope, completedMin, completedMax, certificatePaid: certificatePaidFilter, empoweringPaid: empoweringPaidFilter },
     });
   } catch (error) {
     console.error('Partner: Error fetching paginated empowering users:', error);
