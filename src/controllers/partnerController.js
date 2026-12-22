@@ -110,6 +110,101 @@ const getCoachingUsers = async (req, res) => {
 };
 
 /**
+ * GET /partner/empowering-users
+ * Returns 21-day challenge users with server-side search, progress filters and pagination.
+ */
+const getEmpoweringUsers = async (req, res) => {
+  try {
+    const page = parsePositiveInt(req.query?.page, 1);
+    const limit = Math.min(parsePositiveInt(req.query?.limit, 12), 100);
+    const search = String(req.query?.search || '').trim();
+    const scope = ['all', 'certified', 'inProgress'].includes(String(req.query?.scope))
+      ? String(req.query?.scope)
+      : 'all';
+    const numericQuery = (value) => {
+      if (value === undefined || value === '') return null;
+      const parsed = Number(value);
+      return Number.isFinite(parsed) ? Math.max(0, Math.min(21, parsed)) : null;
+    };
+    const completedMin = numericQuery(req.query?.completedMin);
+    const completedMax = numericQuery(req.query?.completedMax);
+    const escapedSearch = search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const userMatch = search ? {
+      $or: [
+        { firstName: { $regex: escapedSearch, $options: 'i' } },
+        { lastName: { $regex: escapedSearch, $options: 'i' } },
+        { email: { $regex: escapedSearch, $options: 'i' } },
+        { $expr: { $regexMatch: { input: { $concat: ['$firstName', ' ', '$lastName'] }, regex: escapedSearch, options: 'i' } } },
+      ],
+    } : {};
+
+    const pipeline = [
+      { $match: userMatch },
+      { $lookup: { from: 'upskillingprogresses', localField: '_id', foreignField: 'userId', as: 'progressDocs' } },
+      { $set: { progress: { $arrayElemAt: ['$progressDocs', 0] } } },
+      { $set: { challengeEntries: { $ifNull: ['$progress.challenges', []] }, totalChallenges: 21 } },
+      {
+        $set: {
+          completedChallenges: { $size: { $filter: { input: '$challengeEntries', as: 'challenge', cond: { $eq: ['$$challenge.completed', true] } } } },
+        },
+      },
+    ];
+
+    const computedMatch = {};
+    if (completedMin !== null) computedMatch.completedChallenges = { ...(computedMatch.completedChallenges || {}), $gte: completedMin };
+    if (completedMax !== null) computedMatch.completedChallenges = { ...(computedMatch.completedChallenges || {}), $lte: completedMax };
+    const computedStages = Object.keys(computedMatch).length ? [{ $match: computedMatch }] : [];
+    const scopeStages = scope === 'certified'
+      ? [{ $match: { completedChallenges: { $gte: 21 } } }]
+      : scope === 'inProgress'
+        ? [{ $match: { completedChallenges: { $lt: 21 } } }]
+        : [];
+
+    const [aggregation] = await User.aggregate([
+      ...pipeline,
+      {
+        $facet: {
+          summary: [
+            ...computedStages,
+            { $group: { _id: null, total: { $sum: 1 }, certified: { $sum: { $cond: [{ $gte: ['$completedChallenges', 21] }, 1, 0] } } } },
+            { $set: { inProgress: { $subtract: ['$total', '$certified'] } } },
+            { $project: { _id: 0, total: 1, certified: 1, inProgress: 1 } },
+          ],
+          users: [
+            ...computedStages,
+            ...scopeStages,
+            { $sort: { createdAt: -1, _id: 1 } },
+            { $skip: (page - 1) * limit },
+            { $limit: limit },
+            { $project: { firstName: 1, lastName: 1, email: 1, profilePhoto: 1, createdAt: 1, certificateSentCount: 1, payment: 1, completedChallenges: 1, totalChallenges: 1 } },
+          ],
+          filteredTotal: [...computedStages, ...scopeStages, { $count: 'total' }],
+        },
+      },
+    ]).allowDiskUse(true);
+
+    const summary = aggregation?.summary?.[0] || { total: 0, certified: 0, inProgress: 0 };
+    const total = aggregation?.filteredTotal?.[0]?.total || 0;
+    const users = (aggregation?.users || []).map((user) => ({
+      _id: user._id.toString(), firstName: user.firstName, lastName: user.lastName, email: user.email,
+      profilePhoto: user.profilePhoto || null, createdAt: user.createdAt,
+      certificateSentCount: user.certificateSentCount || 0, payment: user.payment || null,
+      completedChallenges: user.completedChallenges || 0, totalChallenges: user.totalChallenges || 21,
+    }));
+
+    return res.json({
+      users,
+      summary,
+      pagination: { page, limit, total, totalPages: total ? Math.ceil(total / limit) : 0, hasNextPage: page * limit < total, hasPreviousPage: page > 1 },
+      filters: { search, scope, completedMin, completedMax },
+    });
+  } catch (error) {
+    console.error('Partner: Error fetching paginated empowering users:', error);
+    return res.status(500).json({ message: 'Server error', error: error.message });
+  }
+};
+
+/**
  * GET /partner/users
  * Returns a paginated, filtered list of users for the partner dashboard.
  *
@@ -714,6 +809,7 @@ const getUserQuizProgress = async (req, res) => {
 module.exports = {
   getUsers,
   getCoachingUsers,
+  getEmpoweringUsers,
   getUserById,
   getUserPaymentStatus,
   updateUserPaymentStatus,

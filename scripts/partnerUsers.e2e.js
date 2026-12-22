@@ -86,7 +86,16 @@ async function main() {
     assert.equal(coachingPage.body.users[0].totalQuizzes, 7);
     assert.equal(coachingPage.body.users[0].globalScore, 46);
 
-    console.log('partner users and coaching users E2E: PASS');
+    const empoweringPage = await request(app)
+      .get('/partner/empowering-users?search=amina&completedMin=5&page=1&limit=1')
+      .expect(200);
+
+    assert.equal(empoweringPage.body.pagination.total, 1);
+    assert.equal(empoweringPage.body.users[0].email, 'amina@example.com');
+    assert.equal(empoweringPage.body.users[0].completedChallenges, 10);
+    assert.equal(empoweringPage.body.users[0].totalChallenges, 21);
+
+    console.log('partner, coaching and empowering users E2E: PASS');
   } finally {
     await mongoose.disconnect();
     await mongo.stop();

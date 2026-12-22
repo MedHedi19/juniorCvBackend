@@ -3,6 +3,7 @@ const router = express.Router();
 const {
   getUsers,
   getCoachingUsers,
+  getEmpoweringUsers,
   getUserById,
   getUserPaymentStatus,
   updateUserPaymentStatus,
@@ -22,6 +23,7 @@ router.get('/analytics', getAnalytics);
  */
 router.get('/users', getUsers);
 router.get('/coaching-users', getCoachingUsers);
+router.get('/empowering-users', getEmpoweringUsers);
 
 /**
  * @route   GET /partner/users/:id
