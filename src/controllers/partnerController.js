@@ -141,7 +141,9 @@ const getEmpoweringUsers = async (req, res) => {
     const pipeline = [
       { $match: userMatch },
       { $lookup: { from: 'upskillingprogresses', localField: '_id', foreignField: 'userId', as: 'progressDocs' } },
+      { $lookup: { from: 'personalitytests', localField: '_id', foreignField: 'userId', as: 'personalityDocs' } },
       { $set: { progress: { $arrayElemAt: ['$progressDocs', 0] } } },
+      { $set: { personality: { $arrayElemAt: ['$personalityDocs', 0] } } },
       { $set: { challengeEntries: { $ifNull: ['$progress.challenges', []] }, totalChallenges: 21 } },
       {
         $set: {
@@ -176,7 +178,7 @@ const getEmpoweringUsers = async (req, res) => {
             { $sort: { createdAt: -1, _id: 1 } },
             { $skip: (page - 1) * limit },
             { $limit: limit },
-            { $project: { firstName: 1, lastName: 1, email: 1, profilePhoto: 1, createdAt: 1, certificateSentCount: 1, empoweringPaid: 1, payment: 1, completedChallenges: 1, totalChallenges: 1 } },
+            { $project: { firstName: 1, lastName: 1, email: 1, profilePhoto: 1, createdAt: 1, certificateSentCount: 1, certificatePaid: 1, empoweringPaid: 1, payment: 1, personality: 1, completedChallenges: 1, totalChallenges: 1 } },
           ],
           filteredTotal: [...computedStages, ...scopeStages, { $count: 'total' }],
         },
@@ -188,7 +190,9 @@ const getEmpoweringUsers = async (req, res) => {
     const users = (aggregation?.users || []).map((user) => ({
       _id: user._id.toString(), firstName: user.firstName, lastName: user.lastName, email: user.email,
       profilePhoto: user.profilePhoto || null, createdAt: user.createdAt,
-      certificateSentCount: user.certificateSentCount || 0, empoweringPaid: user.empoweringPaid === true, payment: user.payment || null,
+      certificateSentCount: user.certificateSentCount || 0, certificatePaid: user.certificatePaid === true,
+      empoweringPaid: user.empoweringPaid === true, payment: user.payment || null,
+      discColor: user.personality?.dominantColor || null,
       completedChallenges: user.completedChallenges || 0, totalChallenges: user.totalChallenges || 21,
     }));
 

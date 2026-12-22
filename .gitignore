@@ -15,6 +15,8 @@ yarn-error.log*
 # Tests / coverage
 coverage/
 .nyc_output/
+/scripts/
+/tests/
 
 # OS
 .DS_Store
