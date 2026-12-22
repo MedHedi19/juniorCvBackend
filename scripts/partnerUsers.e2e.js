@@ -33,6 +33,7 @@ async function main() {
       quizProgress: Array.from({ length: 7 }, (_, index) => ({
         quizName: `P${index + 1}`,
         completed: index < 4,
+        percentage: index < 4 ? 80 : 0,
       })),
     });
     await UpskillingProgress.create({
@@ -73,7 +74,19 @@ async function main() {
     assert.equal(unfinished.body.total, 1);
     assert.equal(unfinished.body.users[0].email, 'notest@example.com');
 
-    console.log('partner users E2E: PASS');
+    const coachingPage = await request(app)
+      .get('/partner/coaching-users?search=amina&completedMin=1&page=1&limit=1')
+      .expect(200);
+
+    assert.equal(coachingPage.body.pagination.total, 1);
+    assert.equal(coachingPage.body.pagination.page, 1);
+    assert.equal(coachingPage.body.pagination.limit, 1);
+    assert.equal(coachingPage.body.users[0].email, 'amina@example.com');
+    assert.equal(coachingPage.body.users[0].completedQuizzes, 4);
+    assert.equal(coachingPage.body.users[0].totalQuizzes, 7);
+    assert.equal(coachingPage.body.users[0].globalScore, 46);
+
+    console.log('partner users and coaching users E2E: PASS');
   } finally {
     await mongoose.disconnect();
     await mongo.stop();

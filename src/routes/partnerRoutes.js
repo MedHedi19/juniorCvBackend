@@ -2,6 +2,7 @@ const express = require('express');
 const router = express.Router();
 const {
   getUsers,
+  getCoachingUsers,
   getUserById,
   getUserPaymentStatus,
   updateUserPaymentStatus,
@@ -20,6 +21,7 @@ router.get('/analytics', getAnalytics);
  * @access  Public (partner dashboard - no auth required for now)
  */
 router.get('/users', getUsers);
+router.get('/coaching-users', getCoachingUsers);
 
 /**
  * @route   GET /partner/users/:id

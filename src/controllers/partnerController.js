@@ -3,6 +3,112 @@ const PersonalityTest = require('../models/personalityTest');
 const UpskillingProgress = require('../models/upskillingProgress');
 const UserProgress = require('../models/userProgress');
 
+const parsePositiveInt = (value, fallback) => {
+  const parsed = Number.parseInt(value, 10);
+  return Number.isFinite(parsed) && parsed > 0 ? parsed : fallback;
+};
+
+/**
+ * GET /partner/coaching-users
+ * Returns the 7P coaching users with server-side search, filters and pagination.
+ */
+const getCoachingUsers = async (req, res) => {
+  try {
+    const page = parsePositiveInt(req.query?.page, 1);
+    const limit = Math.min(parsePositiveInt(req.query?.limit, 12), 100);
+    const search = String(req.query?.search || '').trim();
+    const scope = ['all', 'validated', 'nonValidated'].includes(String(req.query?.scope))
+      ? String(req.query.scope)
+      : 'all';
+    const numericQuery = (value, min, max) => {
+      if (value === undefined || value === '') return null;
+      const parsed = Number(value);
+      return Number.isFinite(parsed) ? Math.max(min, Math.min(max, parsed)) : null;
+    };
+    const ratingMin = numericQuery(req.query?.ratingMin, 0, 100);
+    const ratingMax = numericQuery(req.query?.ratingMax, 0, 100);
+    const completedMin = numericQuery(req.query?.completedMin, 0, 7);
+    const completedMax = numericQuery(req.query?.completedMax, 0, 7);
+    const escapedSearch = search.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const userMatch = search ? {
+      $or: [
+        { firstName: { $regex: escapedSearch, $options: 'i' } },
+        { lastName: { $regex: escapedSearch, $options: 'i' } },
+        { email: { $regex: escapedSearch, $options: 'i' } },
+        { $expr: { $regexMatch: { input: { $concat: ['$firstName', ' ', '$lastName'] }, regex: escapedSearch, options: 'i' } } },
+      ],
+    } : {};
+
+    const pipeline = [
+      { $match: userMatch },
+      { $lookup: { from: 'userprogresses', localField: '_id', foreignField: 'userId', as: 'progressDocs' } },
+      { $set: { progress: { $arrayElemAt: ['$progressDocs', 0] } } },
+      { $set: { quizEntries: { $ifNull: ['$progress.quizProgress', []] }, totalQuizzes: 7 } },
+      {
+        $set: {
+          completedQuizzes: { $size: { $filter: { input: '$quizEntries', as: 'quiz', cond: { $eq: ['$$quiz.completed', true] } } } },
+          globalScore: { $round: [{ $ifNull: [{ $avg: '$quizEntries.percentage' }, 0] }, 0] },
+        },
+      },
+    ];
+
+    const computedMatch = {};
+    if (ratingMin !== null) computedMatch.globalScore = { ...(computedMatch.globalScore || {}), $gte: ratingMin };
+    if (ratingMax !== null) computedMatch.globalScore = { ...(computedMatch.globalScore || {}), $lte: ratingMax };
+    if (completedMin !== null) computedMatch.completedQuizzes = { ...(computedMatch.completedQuizzes || {}), $gte: completedMin };
+    if (completedMax !== null) computedMatch.completedQuizzes = { ...(computedMatch.completedQuizzes || {}), $lte: completedMax };
+    const computedStages = Object.keys(computedMatch).length ? [{ $match: computedMatch }] : [];
+    const scopeStages = scope === 'validated'
+      ? [{ $match: { globalScore: { $gte: 85 } } }]
+      : scope === 'nonValidated'
+        ? [{ $match: { globalScore: { $lt: 85 } } }]
+        : [];
+
+    const [aggregation] = await User.aggregate([
+      ...pipeline,
+      {
+        $facet: {
+          summary: [
+            ...computedStages,
+            { $group: { _id: null, total: { $sum: 1 }, validated: { $sum: { $cond: [{ $gte: ['$globalScore', 85] }, 1, 0] } } } },
+            { $set: { nonValidated: { $subtract: ['$total', '$validated'] } } },
+            { $project: { _id: 0, total: 1, validated: 1, nonValidated: 1 } },
+          ],
+          users: [
+            ...computedStages,
+            ...scopeStages,
+            { $sort: { createdAt: -1, _id: 1 } },
+            { $skip: (page - 1) * limit },
+            { $limit: limit },
+            { $project: { firstName: 1, lastName: 1, email: 1, profilePhoto: 1, createdAt: 1, certificateSentCount: 1, certificatePaid: 1, payment: 1, completedQuizzes: 1, totalQuizzes: 1, globalScore: 1 } },
+          ],
+          filteredTotal: [...computedStages, ...scopeStages, { $count: 'total' }],
+        },
+      },
+    ]).allowDiskUse(true);
+
+    const summary = aggregation?.summary?.[0] || { total: 0, validated: 0, nonValidated: 0 };
+    const total = aggregation?.filteredTotal?.[0]?.total || 0;
+    const users = (aggregation?.users || []).map((user) => ({
+      _id: user._id.toString(), firstName: user.firstName, lastName: user.lastName, email: user.email,
+      profilePhoto: user.profilePhoto || null, createdAt: user.createdAt,
+      certificateSentCount: user.certificateSentCount || 0, certificatePaid: user.certificatePaid === true,
+      payment: user.payment || null, completedQuizzes: user.completedQuizzes || 0,
+      totalQuizzes: user.totalQuizzes || 7, globalScore: user.globalScore || 0,
+    }));
+
+    return res.json({
+      users,
+      summary,
+      pagination: { page, limit, total, totalPages: total ? Math.ceil(total / limit) : 0, hasNextPage: page * limit < total, hasPreviousPage: page > 1 },
+      filters: { search, scope, ratingMin, ratingMax, completedMin, completedMax },
+    });
+  } catch (error) {
+    console.error('Partner: Error fetching paginated coaching users:', error);
+    return res.status(500).json({ message: 'Server error', error: error.message });
+  }
+};
+
 /**
  * GET /partner/users
  * Returns a paginated, filtered list of users for the partner dashboard.
@@ -607,6 +713,7 @@ const getUserQuizProgress = async (req, res) => {
 
 module.exports = {
   getUsers,
+  getCoachingUsers,
   getUserById,
   getUserPaymentStatus,
   updateUserPaymentStatus,
