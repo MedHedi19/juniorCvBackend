@@ -43,6 +43,9 @@ const createResponse = () => {
 };
 
 const chainableLean = (value) => ({
+  sort: jest.fn(() => ({
+    lean: jest.fn().mockResolvedValue(value),
+  })),
   select: jest.fn(() => ({
     sort: jest.fn(() => ({
       lean: jest.fn().mockResolvedValue(value),
@@ -160,5 +163,45 @@ describe('partnerController domain & catalogVersion exposure', () => {
         }),
       })
     );
+  });
+});
+
+describe('partnerController DISC record consistency', () => {
+  test('getUsers prioritizes a completed DISC record when duplicate records exist', async () => {
+    mockUserAggregate.mockReturnValue({
+      allowDiskUse: jest.fn().mockResolvedValue([{ metadata: [], users: [] }]),
+    });
+
+    const res = createResponse();
+    await getUsers({}, res);
+
+    const pipeline = mockUserAggregate.mock.calls[0][0];
+    const personalityLookup = pipeline.find((stage) => stage.$lookup?.from === 'personalitytests');
+
+    expect(personalityLookup.pipeline).toEqual([
+      { $sort: { completed: -1, completedAt: -1, updatedAt: -1, _id: -1 } },
+      { $limit: 1 },
+    ]);
+  });
+
+  test('getUserById uses the same canonical DISC ordering', async () => {
+    mockUserFindById.mockReturnValue(
+      chainableLean({
+        _id: 'u-1',
+        firstName: 'Test',
+        lastName: 'User',
+        email: 'test@example.com',
+        createdAt: new Date('2026-12-12'),
+        updatedAt: new Date('2026-12-12'),
+      })
+    );
+    mockPersonalityFindOne.mockReturnValue(chainableLean(null));
+
+    const res = createResponse();
+    await getUserById({ params: { id: 'u-1' } }, res);
+
+    expect(mockPersonalityFindOne).toHaveBeenCalledWith({ userId: 'u-1' });
+    const query = mockPersonalityFindOne.mock.results[0].value;
+    expect(query.sort).toHaveBeenCalledWith({ completed: -1, completedAt: -1, updatedAt: -1, _id: -1 });
   });
 });

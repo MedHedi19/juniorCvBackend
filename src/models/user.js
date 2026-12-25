@@ -93,6 +93,27 @@ const userSchema = new mongoose.Schema(
       type: Boolean,
       default: false,
     },
+    // Answers collected by the onboarding Guide.
+    guideSituation: {
+      type: String,
+      enum: ['student', 'graduate', 'career_change', 'junior', 'senior', null],
+      default: null,
+    },
+    guideObjective: {
+      type: String,
+      enum: ['internship', 'job', 'soft_skills', 'career_change', null],
+      default: null,
+    },
+    guideChallenge: {
+      type: String,
+      enum: ['self_knowledge', 'confidence', 'communication', 'interview', null],
+      default: null,
+    },
+    guideTimeInvestment: {
+      type: String,
+      enum: ['10min', '30min', '1h', null],
+      default: null,
+    },
     // number of times a certificate was sent to this user
     certificateSentCount: {
       type: Number,

@@ -1,7 +1,7 @@
 const User = require('../models/user');
 
 const GUIDE_SELECT_FIELDS =
-  'hasGuideShown domaine speciality domainCode specialtyId catalogVersion';
+  'hasGuideShown domaine speciality domainCode specialtyId catalogVersion guideSituation guideObjective guideChallenge guideTimeInvestment';
 
 const formatGuideFields = (user) => ({
   domaine: user.domaine ?? null,
@@ -9,6 +9,10 @@ const formatGuideFields = (user) => ({
   domainCode: user.domainCode ?? null,
   specialtyId: user.specialtyId ?? null,
   catalogVersion: user.catalogVersion ?? null,
+  guideSituation: user.guideSituation ?? null,
+  guideObjective: user.guideObjective ?? null,
+  guideChallenge: user.guideChallenge ?? null,
+  guideTimeInvestment: user.guideTimeInvestment ?? null,
 });
 
 // GET /guide/status
@@ -44,7 +48,10 @@ const getGuideProfile = async (req, res) => {
 // Update domaine/speciality indices and optional 2030 catalog identifiers
 const updateGuideProfile = async (req, res) => {
   try {
-    const { domaine, speciality, domainCode, specialtyId, catalogVersion, hasGuideShown } =
+    const {
+      domaine, speciality, domainCode, specialtyId, catalogVersion, hasGuideShown,
+      guideSituation, guideObjective, guideChallenge, guideTimeInvestment,
+    } = req.body;
       req.body;
     const update = {};
 
@@ -99,6 +106,21 @@ const updateGuideProfile = async (req, res) => {
         return res.status(400).json({ message: 'hasGuideShown must be a boolean' });
       }
       update.hasGuideShown = hasGuideShown;
+    }
+    const guideEnums = [
+      ['guideSituation', ['student', 'graduate', 'career_change', 'junior', 'senior']],
+      ['guideObjective', ['internship', 'job', 'soft_skills', 'career_change']],
+      ['guideChallenge', ['self_knowledge', 'confidence', 'communication', 'interview']],
+      ['guideTimeInvestment', ['10min', '30min', '1h']],
+    ];
+    for (const [field, allowed] of guideEnums) {
+      const value = req.body[field];
+      if (value !== undefined) {
+        if (value !== null && !allowed.includes(value)) {
+          return res.status(400).json({ message: `${field} has an invalid value` });
+        }
+        update[field] = value;
+      }
     }
 
     const user = await User.findByIdAndUpdate(

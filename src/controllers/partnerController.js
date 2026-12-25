@@ -121,13 +121,23 @@ const getEmpoweringUsers = async (req, res) => {
     const scope = ['all', 'certified', 'inProgress'].includes(String(req.query?.scope))
       ? String(req.query?.scope)
       : 'all';
-    const numericQuery = (value) => {
+    const numericQuery = (value, min = 0, max = 21) => {
       if (value === undefined || value === '') return null;
       const parsed = Number(value);
-      return Number.isFinite(parsed) ? Math.max(0, Math.min(21, parsed)) : null;
+      return Number.isFinite(parsed) ? Math.max(min, Math.min(max, parsed)) : null;
     };
     const completedMin = numericQuery(req.query?.completedMin);
     const completedMax = numericQuery(req.query?.completedMax);
+    const coachingMin = numericQuery(req.query?.coachingMin, 0, 100);
+    const coachingMax = numericQuery(req.query?.coachingMax, 0, 100);
+    const normalizeDisc = (value) => ({
+      R: 'R', RED: 'R', ROUGE: 'R',
+      J: 'J', Y: 'J', YELLOW: 'J', JAUNE: 'J',
+      V: 'V', G: 'V', GREEN: 'V', VERT: 'V',
+      B: 'B', BLUE: 'B', BLEU: 'B',
+    })[String(value || '').trim().toUpperCase()] || null;
+    const discColor = normalizeDisc(req.query?.discColor);
+    const discStatus = String(req.query?.discStatus || '').trim().toLowerCase();
     const paymentFilter = (value) => ['paid', 'unpaid'].includes(String(value)) ? String(value) : '';
     const certificatePaidFilter = paymentFilter(req.query?.certificatePaid);
     const empoweringPaidFilter = paymentFilter(req.query?.empoweringPaid);
@@ -144,13 +154,18 @@ const getEmpoweringUsers = async (req, res) => {
     const pipeline = [
       { $match: userMatch },
       { $lookup: { from: 'upskillingprogresses', localField: '_id', foreignField: 'userId', as: 'progressDocs' } },
-      { $lookup: { from: 'personalitytests', localField: '_id', foreignField: 'userId', as: 'personalityDocs' } },
+      { $lookup: { from: 'userprogresses', localField: '_id', foreignField: 'userId', as: 'coachingDocs' } },
+      { $lookup: { from: 'personalitytests', localField: '_id', foreignField: 'userId', pipeline: [{ $sort: { completed: -1, completedAt: -1, updatedAt: -1, _id: -1 } }, { $limit: 1 }], as: 'personalityDocs' } },
       { $set: { progress: { $arrayElemAt: ['$progressDocs', 0] } } },
-      { $set: { personality: { $arrayElemAt: ['$personalityDocs', 0] } } },
+      { $set: { coaching: { $arrayElemAt: ['$coachingDocs', 0] }, personality: { $arrayElemAt: ['$personalityDocs', 0] } } },
       { $set: { challengeEntries: { $ifNull: ['$progress.challenges', []] }, totalChallenges: 21 } },
+      { $set: { coachingEntries: { $ifNull: ['$coaching.quizProgress', []] } } },
       {
         $set: {
           completedChallenges: { $size: { $filter: { input: '$challengeEntries', as: 'challenge', cond: { $eq: ['$$challenge.completed', true] } } } },
+          coachingScore: { $round: [{ $ifNull: [{ $avg: '$coachingEntries.percentage' }, 0] }, 0] },
+          discCompleted: { $eq: [{ $ifNull: ['$personality.completed', false] }, true] },
+          discResultValue: { $switch: { branches: [{ case: { $eq: ['$personality.dominantColor', 'G'] }, then: 'V' }, { case: { $eq: ['$personality.dominantColor', 'Y'] }, then: 'J' }], default: { $ifNull: ['$personality.dominantColor', null] } } },
         },
       },
     ];
@@ -158,6 +173,10 @@ const getEmpoweringUsers = async (req, res) => {
     const computedMatch = {};
     if (completedMin !== null) computedMatch.completedChallenges = { ...(computedMatch.completedChallenges || {}), $gte: completedMin };
     if (completedMax !== null) computedMatch.completedChallenges = { ...(computedMatch.completedChallenges || {}), $lte: completedMax };
+    if (coachingMin !== null) computedMatch.coachingScore = { ...(computedMatch.coachingScore || {}), $gte: coachingMin };
+    if (coachingMax !== null) computedMatch.coachingScore = { ...(computedMatch.coachingScore || {}), $lte: coachingMax };
+    if (discColor) computedMatch.discResultValue = discColor;
+    if (discStatus === 'completed' || discStatus === 'not_completed') computedMatch.discCompleted = discStatus === 'completed';
     if (certificatePaidFilter) computedMatch.certificatePaid = certificatePaidFilter === 'paid';
     if (empoweringPaidFilter) computedMatch.empoweringPaid = empoweringPaidFilter === 'paid';
     const computedStages = Object.keys(computedMatch).length ? [{ $match: computedMatch }] : [];
@@ -183,7 +202,7 @@ const getEmpoweringUsers = async (req, res) => {
             { $sort: { createdAt: -1, _id: 1 } },
             { $skip: (page - 1) * limit },
             { $limit: limit },
-            { $project: { firstName: 1, lastName: 1, email: 1, profilePhoto: 1, createdAt: 1, certificateSentCount: 1, certificatePaid: 1, empoweringPaid: 1, payment: 1, personality: 1, completedChallenges: 1, totalChallenges: 1 } },
+            { $project: { firstName: 1, lastName: 1, email: 1, profilePhoto: 1, createdAt: 1, certificateSentCount: 1, certificatePaid: 1, empoweringPaid: 1, payment: 1, personality: 1, completedChallenges: 1, totalChallenges: 1, coachingScore: 1, discCompleted: 1, discResultValue: 1 } },
           ],
           filteredTotal: [...computedStages, ...scopeStages, { $count: 'total' }],
         },
@@ -197,7 +216,9 @@ const getEmpoweringUsers = async (req, res) => {
       profilePhoto: user.profilePhoto || null, createdAt: user.createdAt,
       certificateSentCount: user.certificateSentCount || 0, certificatePaid: user.certificatePaid === true,
       empoweringPaid: user.empoweringPaid === true, payment: user.payment || null,
-      discColor: user.personality?.dominantColor || null,
+      discColor: user.discCompleted ? (user.discResultValue || null) : null,
+      discCompleted: user.discCompleted === true,
+      coachingScore: user.coachingScore || 0,
       completedChallenges: user.completedChallenges || 0, totalChallenges: user.totalChallenges || 21,
     }));
 
@@ -205,7 +226,7 @@ const getEmpoweringUsers = async (req, res) => {
       users,
       summary,
       pagination: { page, limit, total, totalPages: total ? Math.ceil(total / limit) : 0, hasNextPage: page * limit < total, hasPreviousPage: page > 1 },
-      filters: { search, scope, completedMin, completedMax, certificatePaid: certificatePaidFilter, empoweringPaid: empoweringPaidFilter },
+      filters: { search, scope, completedMin, completedMax, coachingMin, coachingMax, discColor, discStatus, certificatePaid: certificatePaidFilter, empoweringPaid: empoweringPaidFilter },
     });
   } catch (error) {
     console.error('Partner: Error fetching paginated empowering users:', error);
@@ -281,6 +302,13 @@ const getUsers = async (req, res) => {
           from: 'personalitytests',
           localField: '_id',
           foreignField: 'userId',
+          // A legacy data issue can leave more than one DISC document for a
+          // user. Always select the same canonical result as getUserById:
+          // completed results first, then the most recently updated result.
+          pipeline: [
+            { $sort: { completed: -1, completedAt: -1, updatedAt: -1, _id: -1 } },
+            { $limit: 1 },
+          ],
           as: 'personalityDocs',
         },
       },
@@ -524,7 +552,9 @@ const getUserById = async (req, res) => {
       return res.status(404).json({ message: 'User not found' });
     }
 
-    const personalityTest = await PersonalityTest.findOne({ userId: id }).lean();
+    const personalityTest = await PersonalityTest.findOne({ userId: id })
+      .sort({ completed: -1, completedAt: -1, updatedAt: -1, _id: -1 })
+      .lean();
 
     return res.json({
       user: {
