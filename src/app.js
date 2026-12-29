@@ -39,6 +39,9 @@ app.use(cors(corsOptions));
 app.use(bodyParser.json({ limit: '10mb' })); // Reduced limit since no file uploads
 app.use(bodyParser.urlencoded({ extended: true, limit: '10mb' }));
 
+// Public assets used by email clients, including the welcome-email logo.
+app.use('/email-assets', express.static(path.join(__dirname, '../public')));
+
 // Session middleware - required for Facebook data deletion API
 app.use(
   session({

@@ -44,6 +44,15 @@ const register = async (req, res) => {
     // This prevents the registration response from being delayed
     setImmediate(async () => {
       try {
+        const result = await sendWelcomeEmail(email, firstName);
+        if (result.success) {
+          console.log(`Welcome email sent successfully to ${email}`);
+        } else {
+          console.error(`Failed to send welcome email to ${email}:`, result.error);
+        }
+        return;
+
+        /* Legacy inline email implementation retained below only for reference.
         // Try with direct nodemailer call
         const nodemailer = require('nodemailer');
         const transporter = nodemailer.createTransport({
@@ -69,6 +78,7 @@ const register = async (req, res) => {
           console.log('⚠️ First email method failed, trying fallback...');
           await sendWelcomeEmail(email, firstName);
         }
+        */
       } catch (error) {
         console.error(`❌ Failed to send welcome email to ${email}:`, error.message);
         // Don't fail registration if email fails

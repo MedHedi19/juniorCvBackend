@@ -110,7 +110,7 @@ const sendPasswordResetEmail = async (email, resetPin, firstName) => {
 };
 
 // Send welcome email
-const sendWelcomeEmail = async (email, firstName) => {
+const sendLegacyWelcomeEmail = async (email, firstName) => {
   try {
     // Validate inputs
     if (!email) {
@@ -206,7 +206,7 @@ const sendWelcomeEmail = async (email, firstName) => {
 };
 
 // Send social login welcome email
-const sendSocialWelcomeEmail = async (email, firstName, provider) => {
+const sendLegacySocialWelcomeEmail = async (email, firstName, provider) => {
   try {
     const transporter = createTransporter();
 
@@ -323,6 +323,54 @@ const sendSocialWelcomeEmail = async (email, firstName, provider) => {
     return { success: false, error: error.message };
   }
 };
+
+const escapeHtml = (value) =>
+  String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#039;');
+
+// Shared welcome email for normal signup and first-time social signup.
+const sendWelcomeEmail = async (email, firstName) => {
+  try {
+    if (!email) return { success: false, error: 'Missing recipient email address' };
+
+    const safeFirstName = escapeHtml(firstName || 'Boostifyer');
+    // Only use a public HTTPS image URL. Do not attach local images: Gmail
+    // displays CID attachments separately and may classify them as spam.
+    const logoUrl = process.env.EMAIL_LOGO_URL;
+    const logoHtml = logoUrl && /^https:\/\//i.test(logoUrl)
+      ? `<img src="${escapeHtml(logoUrl)}" alt="Boostify Skills" width="82" height="82" style="display:block;width:82px;height:82px;border:0;border-radius:18px;margin:0 auto 10px;">`
+      : '';
+    const transporter = createTransporter();
+    const mailOptions = {
+      from: `Boostify Skills <${process.env.EMAIL_USER}>`,
+      to: email,
+      subject: 'Bienvenue chez Boostify Skills !',
+      html: `<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Bienvenue chez Boostify Skills</title></head>
+<body style="margin:0;padding:0;background:#f1f5f7;font-family:Arial,sans-serif;">
+<table width="100%" cellpadding="0" cellspacing="0" style="background:#f1f5f7;padding:30px 10px;"><tr><td align="center">
+<table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border-radius:14px;overflow:hidden;">
+<tr><td align="center" style="padding:25px 20px 38px;background:#18b8b0;background:linear-gradient(135deg,#45cdb7 0%,#0878b5 100%);border-radius:0 0 50% 50% / 0 0 26px 26px;">${logoHtml}<div style="color:#ffffff;font-size:34px;font-weight:bold;line-height:1;">Boostify</div><div style="color:#ffffff;font-size:16px;font-weight:bold;letter-spacing:2px;">Skills</div></td></tr>
+<tr><td style="padding:35px 30px 18px;color:#263746;text-align:center;"><h1 style="color:#087f91;font-size:25px;line-height:1.35;margin:0 0 20px;">Bienvenue dans la communauté<br>des Boostifyers, ${safeFirstName} ! 💚</h1><div style="color:#16aaa9;font-size:24px;letter-spacing:8px;margin:0 0 18px;">— • —</div><div style="width:48px;height:48px;line-height:48px;border-radius:50%;margin:0 auto 18px;background:#e5f8f4;color:#16a96e;font-size:27px;font-weight:bold;">✓</div><p style="font-size:16px;line-height:1.7;margin:0 0 18px;">Ton compte a été créé avec succès.</p><p style="font-size:16px;line-height:1.7;margin:0;">Prêt(e) à booster ton potentiel ?</p></td></tr>
+<tr><td align="center" style="padding:10px 30px 35px;"><a href="https://lnkz.app/jxkuth" style="background:#079b9d;color:#ffffff;text-decoration:none;padding:16px 35px;border-radius:8px;font-size:17px;font-weight:bold;display:inline-block;">LET'S BOOST YOUR SKILLS!</a></td></tr>
+<tr><td style="padding:17px 30px 15px;background:#eefafa;text-align:center;border-radius:22px 22px 0 0;"><div style="font-size:28px;color:#079b9d;line-height:1;margin-bottom:5px;">👥</div><p style="font-size:18px;font-weight:bold;color:#078b91;margin:0 0 3px;">L'équipe Boostify Skills</p><div style="color:#16aaa9;font-size:18px;line-height:1;letter-spacing:6px;margin:0 0 3px;">— • —</div><p style="font-size:17px;font-weight:bold;color:#078b91;line-height:1.25;margin:0;">Learn. Play. Grow. Succeed.</p></td></tr>
+<tr><td align="center" style="background:#075d82;padding:22px;color:#ffffff;"><p style="font-size:13px;margin:0 0 8px;font-weight:bold;">BOOSTIFY SKILLS © 2026</p><p style="font-size:12px;margin:0;color:#d9eeee;">Powered by Juniors CV | Passerelle des professionnels</p></td></tr>
+</table></td></tr></table></body></html>`,
+    };
+
+    const info = await transporter.sendMail(mailOptions);
+    return { success: true, messageId: info.messageId };
+  } catch (error) {
+    return { success: false, error: error.message, code: error.code };
+  }
+};
+
+// Compatibility wrapper for any remaining callers.
+const sendSocialWelcomeEmail = (email, firstName) => sendWelcomeEmail(email, firstName);
 
 // Send a certificate email with PDF attachment
 const sendCertificateEmail = async (email, firstName, pdfBuffer) => {
