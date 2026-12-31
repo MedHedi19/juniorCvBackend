@@ -51,6 +51,7 @@ describe('appleMobileLogin', () => {
     const res = makeRes();
 
     await appleMobileLogin(req, res);
+    await new Promise(setImmediate);
 
     expect(res.status).toHaveBeenCalledWith(400);
     expect(res.json).toHaveBeenCalledWith({ message: 'Apple identity token is required' });
@@ -64,6 +65,7 @@ describe('appleMobileLogin', () => {
     const res = makeRes();
 
     await appleMobileLogin(req, res);
+    await new Promise(setImmediate);
 
     expect(res.status).toHaveBeenCalledWith(500);
     expect(res.json).toHaveBeenCalledWith({ message: 'Apple Sign-In is not configured on server' });
@@ -98,6 +100,7 @@ describe('appleMobileLogin', () => {
     const res = makeRes();
 
     await appleMobileLogin(req, res);
+    await new Promise(setImmediate);
 
     expect(appleSigninAuth.verifyIdToken).toHaveBeenCalledWith('valid-token', {
       audience: 'com.JuniorsCV.app',
@@ -136,6 +139,7 @@ describe('appleMobileLogin', () => {
     const res = makeRes();
 
     await appleMobileLogin(req, res);
+    await new Promise(setImmediate);
 
     expect(User).toHaveBeenCalledWith(
       expect.objectContaining({

@@ -21,6 +21,7 @@ const accountDeletionRoutes = require('./routes/accountDeletion');
 const guideRoutes = require('./routes/guide');
 const partnerRoutes = require('./routes/partnerRoutes');
 const diagnosticRoutes = require('./routes/diagnostic');
+const openAppRoutes = require('./routes/openApp');
 
 // Initialize Passport
 require('./config/passport')(app);
@@ -40,7 +41,7 @@ app.use(bodyParser.json({ limit: '10mb' })); // Reduced limit since no file uplo
 app.use(bodyParser.urlencoded({ extended: true, limit: '10mb' }));
 
 // Public assets used by email clients, including the welcome-email logo.
-app.use('/email-assets', express.static(path.join(__dirname, '../public')));
+app.use('/email-assets', express.static(path.join(__dirname, '../public'), { maxAge: '1d' }));
 
 // Session middleware - required for Facebook data deletion API
 app.use(
@@ -143,6 +144,7 @@ app.use('/vark', varkRoutes);
 app.use('/guide', guideRoutes);
 app.use('/partner', partnerRoutes);
 app.use('/diagnostic', diagnosticRoutes);
+app.use('/open-app', openAppRoutes);
 
 // Public Account Deletion Routes (Google Play Compliance)
 // URL to declare: https://yourdomain.com/account-deletion

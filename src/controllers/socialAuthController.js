@@ -47,15 +47,21 @@ const socialLoginCallback = async (req, res) => {
     await user.save();
     console.log(`[Social Auth] Refresh token saved to user`);
 
-    // Send welcome email for new users
+    // Send welcome email asynchronously for new users (don't delay login response)
     if (isNewUser) {
-      try {
-        await sendSocialWelcomeEmail(user.email, user.firstName, provider);
-        console.log(`[Social Auth] Welcome email sent to ${user.email}`);
-      } catch (emailError) {
-        console.warn(`[Social Auth] Welcome email failed:`, emailError.message);
-        // Don't fail login if email fails
-      }
+      setImmediate(async () => {
+        try {
+          const result = await sendSocialWelcomeEmail(user.email, user.firstName, provider);
+          if (result && result.success === false) {
+            console.warn(`[Social Auth] Welcome email failed for ${user.email}:`, result.error);
+          } else {
+            console.log(`[Social Auth] Welcome email sent to ${user.email}`);
+          }
+        } catch (emailError) {
+          console.warn(`[Social Auth] Welcome email failed:`, emailError.message);
+          // Don't fail login if email fails
+        }
+      });
     }
 
     // Prepare user data to return (exclude sensitive fields)
@@ -235,11 +241,18 @@ const appleMobileLogin = async (req, res) => {
     await user.save();
 
     if (isNewUser) {
-      try {
-        await sendSocialWelcomeEmail(user.email, user.firstName, 'apple');
-      } catch (emailError) {
-        console.warn('[Apple Auth] Welcome email failed:', emailError.message);
-      }
+      setImmediate(async () => {
+        try {
+          const result = await sendSocialWelcomeEmail(user.email, user.firstName, 'apple');
+          if (result && result.success === false) {
+            console.warn(`[Apple Auth] Welcome email failed for ${user.email}:`, result.error);
+          } else {
+            console.log(`[Apple Auth] Welcome email sent to ${user.email}`);
+          }
+        } catch (emailError) {
+          console.warn('[Apple Auth] Welcome email failed:', emailError.message);
+        }
+      });
     }
 
     return res.status(200).json({
